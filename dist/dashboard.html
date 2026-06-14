@@ -51,6 +51,12 @@
     .hdr-title { font-size: 14px; font-weight: 500; }
     .hdr-meta  { font-size: 12px; color: var(--dim); margin-top: 1px; }
     .hdr-tags  { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+    .hdr-explore {
+      font-size: 12px; font-weight: 500; color: var(--amber);
+      border: 1px solid rgba(200,150,46,.4); border-radius: 4px;
+      padding: 6px 12px; white-space: nowrap; transition: all .15s; flex-shrink: 0;
+    }
+    .hdr-explore:hover { color: var(--bg); background: var(--amber); border-color: var(--amber); }
     .tag {
       font-size: 11px; font-family: var(--mono);
       color: var(--muted); border: 1px solid var(--border);
@@ -229,6 +235,17 @@
       margin-bottom: 20px;
     }
     .conced-note strong { color: var(--text); font-family: var(--mono); font-size: 11px; }
+    .soe-explore-cta {
+      display: flex; align-items: center; gap: 16px; justify-content: space-between;
+      background: linear-gradient(100deg, rgba(200,150,46,.10), rgba(90,143,130,.06));
+      border: 1px solid rgba(200,150,46,.32); border-radius: 6px;
+      padding: 16px 20px; margin-bottom: 20px; transition: all .18s;
+    }
+    .soe-explore-cta:hover { border-color: var(--amber); background: linear-gradient(100deg, rgba(200,150,46,.16), rgba(90,143,130,.09)); }
+    .soe-explore-cta .cta-t { font-size: 13px; font-weight: 500; color: var(--amber2); margin-bottom: 3px; }
+    .soe-explore-cta .cta-s { font-size: 11.5px; color: var(--muted); line-height: 1.5; max-width: 720px; }
+    .soe-explore-cta .cta-arr { font-family: var(--mono); font-size: 22px; color: var(--amber); flex-shrink: 0; transition: transform .18s; }
+    .soe-explore-cta:hover .cta-arr { transform: translateX(4px); }
 
     /* ── methodology ─────────────────────────────── */
     .method { border-top: 1px solid var(--border); padding: 32px 0 48px; }
@@ -305,6 +322,7 @@
         <span class="tag">13,3 % green</span>
         <span class="tag">6,0 % digital</span>
       </div>
+      <a class="hdr-explore" href="./esploratore.html">Esploratore Capitalismo di Stato →</a>
     </div>
   </div>
 </header>
@@ -555,6 +573,14 @@
     <div class="conced-note">
       <strong>NB · Concedenti, non beneficiari.</strong> Due grandi partecipate <abbr title="Servizi Assicurativi del Commercio Estero">SACE</abbr> (€ 76,6 mld erogati in garanzia) e <abbr title="Gestore Servizi Energetici">GSE</abbr> (€ 17,1 mld in incentivi green) ricevono pochissimo: <em>distribuiscono</em> aiuti, non li incassano. Vedi i focus rispettivi.
     </div>
+
+    <a href="./esploratore.html" class="soe-explore-cta">
+      <div>
+        <div class="cta-t">Esploratore interattivo — Capitalismo di Stato</div>
+        <div class="cta-s">Naviga l'albero di controllo completo: 247 entità, 251 legami diretti e indiretti, quote e ESL · zoom, ricerca, filtri per gruppo</div>
+      </div>
+      <span class="cta-arr">→</span>
+    </a>
 
     <div class="g2">
       <div class="card">
