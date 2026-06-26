@@ -8,21 +8,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12/dist/d3-sankey.min.js"></script>
   <style>
     /* ── tokens ─────────────────────────────────── */
     :root {
-      --bg:      #111110;
-      --surface: #1c1b1a;
-      --card:    #201f1e;
-      --border:  #302e2c;
-      --text:    #e8e5e0;
-      --muted:   #8a8580;
-      --dim:     #56524e;
-      --amber:   #c8962e;
-      --amber2:  #e0b84a;
-      --teal:    #5a8f82;
-      --steel:   #6e90aa;
+      --bg:      #FBFAF6;
+      --surface: #F3EFE7;
+      --card:    #FFFFFF;
+      --border:  #E4E0D7;
+      --text:    #1A1A17;
+      --muted:   #56524C;
+      --dim:     #8C867B;
+      --amber:   #1F5673;
+      --amber2:  #1F5673;
+      --teal:    #4E8A6B;
+      --steel:   #7F97A6;
       --sans:    'DM Sans', system-ui, sans-serif;
+      --serif:   Georgia, 'Times New Roman', Times, serif;
       --mono:    'DM Mono', monospace;
     }
 
@@ -45,7 +48,7 @@
     .hdr { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
     .hdr-badge {
       font-family: var(--mono); font-size: 11px; font-weight: 400;
-      color: var(--amber); border: 1px solid rgba(200,150,46,.35);
+      color: var(--amber); border: 1px solid rgba(31,86,115,.35);
       padding: 3px 10px; border-radius: 3px; letter-spacing: .06em; flex-shrink: 0;
     }
     .hdr-title { font-size: 14px; font-weight: 500; }
@@ -53,7 +56,7 @@
     .hdr-tags  { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
     .hdr-explore {
       font-size: 12px; font-weight: 500; color: var(--amber);
-      border: 1px solid rgba(200,150,46,.4); border-radius: 4px;
+      border: 1px solid rgba(31,86,115,.4); border-radius: 4px;
       padding: 6px 12px; white-space: nowrap; transition: all .15s; flex-shrink: 0;
     }
     .hdr-explore:hover { color: var(--bg); background: var(--amber); border-color: var(--amber); }
@@ -65,7 +68,9 @@
 
     /* ── page intro ──────────────────────────────── */
     .intro { margin-bottom: 52px; }
+    
     .intro h1 {
+      font-family: var(--serif);
       font-size: 28px; font-weight: 300; letter-spacing: -.03em;
       color: var(--text); line-height: 1.2; max-width: 640px;
     }
@@ -112,7 +117,7 @@
       padding-bottom: 12px; border-bottom: 1px solid var(--border);
       margin-bottom: 22px;
     }
-    .sec-hd h2 { font-size: 13px; font-weight: 500; color: var(--text); }
+    .sec-hd h2 { font-family: var(--serif); font-size: 16px; font-weight: 700; color: var(--text); letter-spacing: -.01em; }
     .sec-note  { font-size: 11px; color: var(--dim); }
 
     /* ── chart card ──────────────────────────────── */
@@ -216,7 +221,7 @@
       padding: 8px 8px 8px 0; border-bottom: 1px solid var(--border); color: var(--muted);
       vertical-align: top;
     }
-    .tbl-soe tbody tr:hover td { color: var(--text); background: rgba(200,150,46,.03); }
+    .tbl-soe tbody tr:hover td { color: var(--text); background: rgba(31,86,115,.03); }
     .tbl-soe .num { font-family: var(--mono); font-size: 11px; color: var(--amber); text-align: right; white-space: nowrap; }
     .tbl-soe .nm  { color: var(--text); font-weight: 500; }
     .tbl-soe .tr-tag {
@@ -224,9 +229,9 @@
       border: 1px solid var(--border); border-radius: 3px;
       padding: 1px 5px; white-space: nowrap;
     }
-    .tbl-soe .tr-tag.diretta { color: var(--amber); border-color: rgba(200,150,46,.35); }
-    .tbl-soe .tr-tag.mista   { color: var(--teal); border-color: rgba(90,143,130,.4); }
-    .tbl-soe .tr-tag.indiretta { color: var(--steel); border-color: rgba(110,144,170,.4); }
+    .tbl-soe .tr-tag.diretta { color: var(--amber); border-color: rgba(31,86,115,.35); }
+    .tbl-soe .tr-tag.mista   { color: var(--teal); border-color: rgba(78,138,107,.4); }
+    .tbl-soe .tr-tag.indiretta { color: var(--steel); border-color: rgba(127,151,166,.4); }
     .tbl-soe-wrap { overflow-x: auto; }
     .conced-note {
       background: var(--surface); border: 1px solid var(--border);
@@ -237,11 +242,11 @@
     .conced-note strong { color: var(--text); font-family: var(--mono); font-size: 11px; }
     .soe-explore-cta {
       display: flex; align-items: center; gap: 16px; justify-content: space-between;
-      background: linear-gradient(100deg, rgba(200,150,46,.10), rgba(90,143,130,.06));
-      border: 1px solid rgba(200,150,46,.32); border-radius: 6px;
+      background: linear-gradient(100deg, rgba(31,86,115,.10), rgba(78,138,107,.06));
+      border: 1px solid rgba(31,86,115,.32); border-radius: 6px;
       padding: 16px 20px; margin-bottom: 20px; transition: all .18s;
     }
-    .soe-explore-cta:hover { border-color: var(--amber); background: linear-gradient(100deg, rgba(200,150,46,.16), rgba(90,143,130,.09)); }
+    .soe-explore-cta:hover { border-color: var(--amber); background: linear-gradient(100deg, rgba(31,86,115,.16), rgba(78,138,107,.09)); }
     .soe-explore-cta .cta-t { font-size: 13px; font-weight: 500; color: var(--amber2); margin-bottom: 3px; }
     .soe-explore-cta .cta-s { font-size: 11.5px; color: var(--muted); line-height: 1.5; max-width: 720px; }
     .soe-explore-cta .cta-arr { font-family: var(--mono); font-size: 22px; color: var(--amber); flex-shrink: 0; transition: transform .18s; }
@@ -267,14 +272,25 @@
       min-height: 30px;
     }
     .yr-btn:hover { color: var(--text); border-color: var(--dim); }
-    .yr-btn.yr-active { color: var(--amber); border-color: var(--amber); background: rgba(200,150,46,.08); }
+    .metric-sel { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+    .metric-lab { font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--dim); margin-right: 2px; }
+    .mt-btn {
+      font-size: 12px; color: var(--muted); background: none;
+      border: 1px solid var(--border); border-radius: 4px; padding: 6px 13px;
+      cursor: pointer; transition: color .15s, border-color .15s, background .15s; min-height: 32px;
+    }
+    .mt-btn:hover { color: var(--text); border-color: var(--dim); }
+    .mt-btn.mt-active { color: #fff; background: var(--amber); border-color: var(--amber); }
+    .metric-hint { font-size: 11px; color: var(--dim); margin-left: 4px; }
+    .year-sel.disabled { opacity: .4; pointer-events: none; }
+    .yr-btn.yr-active { color: var(--amber); border-color: var(--amber); background: rgba(31,86,115,.08); }
     .yr-play {
-      font-size: 12px; color: var(--amber); background: rgba(200,150,46,.1);
-      border: 1px solid rgba(200,150,46,.3); border-radius: 3px;
+      font-size: 12px; color: var(--amber); background: rgba(31,86,115,.1);
+      border: 1px solid rgba(31,86,115,.3); border-radius: 3px;
       padding: 5px 12px; cursor: pointer; margin-left: 4px;
       transition: all .15s; min-width: 44px; min-height: 30px;
     }
-    .yr-play:hover { background: rgba(200,150,46,.2); }
+    .yr-play:hover { background: rgba(31,86,115,.2); }
     .yr-kpi { font-size: 12px; color: var(--dim); margin-bottom: 16px; min-height: 18px; }
     .yr-kpi strong { font-family: var(--mono); color: var(--amber2); }
 
@@ -304,14 +320,78 @@
       .kpi + .kpi { border-top: 1px solid var(--border); }
       .kpi-val { font-size: 26px; }
     }
+
+    /* ── sticky topbar (KPI + section nav on scroll) ─────────── */
+    .topbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 60;
+      background: rgba(251,250,246,.92); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      transform: translateY(-100%); transition: transform .26s cubic-bezier(.16,1,.3,1);
+    }
+    .topbar.show { transform: translateY(0); }
+    .topbar-in { max-width: 1240px; margin: 0 auto; padding: 8px 36px; display: flex; align-items: center; gap: 16px; }
+    .tb-badge { font-family: var(--mono); font-size: 10px; color: var(--amber); border: 1px solid rgba(31,86,115,.35); padding: 2px 7px; border-radius: 3px; flex-shrink: 0; }
+    .tb-kpis { display: flex; gap: 14px; flex-shrink: 0; }
+    .tb-kpi { font-size: 11px; color: var(--dim); white-space: nowrap; }
+    .tb-kpi b { font-family: var(--mono); color: var(--amber2); font-weight: 400; }
+    .tb-nav { margin-left: auto; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .tb-nav::-webkit-scrollbar { display: none; }
+    .tb-nav a { font-size: 11px; color: var(--muted); padding: 5px 9px; border-radius: 4px; white-space: nowrap; transition: color .15s, background .15s; }
+    .tb-nav a:hover { color: var(--text); background: rgba(0,0,0,.05); }
+    .tb-nav a.active { color: var(--amber); }
+    h2[id], section[id] { scroll-margin-top: 58px; }
+    @media (max-width: 760px) { .tb-kpis { display: none; } .topbar-in { padding: 8px 16px; } }
+
+    /* ── collapsible glossary ────────────────────────────────── */
+    details.glossary > summary {
+      cursor: pointer; list-style: none; display: flex; align-items: center; gap: 8px;
+    }
+    details.glossary > summary::-webkit-details-marker { display: none; }
+    details.glossary > summary::before { content: '▸'; color: var(--amber); font-size: 9px; transition: transform .15s; }
+    details.glossary[open] > summary::before { content: '▾'; }
+    details.glossary .glossary-title { margin-bottom: 0; }
+    details.glossary[open] .glossary-grid { margin-top: 14px; }
+    .gl-hint { color: var(--dim); font-size: 9px; text-transform: none; letter-spacing: 0; margin-left: 4px; }
+
+    /* ── SOE drill-down panel ────────────────────────────────── */
+    .soe-drill { display: none; margin-top: 12px; background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--amber); border-radius: 5px; padding: 14px 16px; }
+    .soe-drill.show { display: block; animation: drillin .2s ease; }
+    .drill-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .drill-head b { color: var(--text); }
+    .drill-head button { background: none; border: 1px solid var(--border); color: var(--muted); border-radius: 4px; padding: 2px 9px; cursor: pointer; font-size: 13px; line-height: 1.2; flex-shrink: 0; }
+    .drill-head button:hover { color: var(--text); border-color: var(--dim); }
+    @keyframes drillin { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
   </style>
 </head>
 <body>
 
+<div class="topbar" id="topbar">
+  <div class="topbar-in">
+    <span class="tb-badge">RNA</span>
+    <div class="tb-kpis">
+      <span class="tb-kpi"><b>€ 509,7 mld</b> ESL</span>
+      <span class="tb-kpi"><b>24,4 M</b> concessioni</span>
+      <span class="tb-kpi"><b>13 %</b> green</span>
+    </div>
+    <nav class="tb-nav" id="tb-nav">
+      <a href="./index.html" style="font-weight:500;">← Temi</a>
+      <a href="#s-mappa">Mappa</a>
+      <a href="#s-tempo">Tempo</a>
+      <a href="#s-tipologie">Tipologie</a>
+      <a href="#s-settori">Settori</a>
+      <a href="#s-soe">Partecipate</a>
+      <a href="#s-green">Green</a>
+      <a href="#s-digitale">Digitale</a>
+      <a href="./esploratore.html" style="color:var(--amber);">Esploratore ↗</a>
+    </nav>
+  </div>
+</div>
+
 <header>
   <div class="wrap">
+    <a href="./index.html" class="page-back" style="display:inline-block;margin-bottom:14px;font-weight:500;">← Tutti i temi</a>
     <div class="hdr">
-      <span class="hdr-badge">RNA</span>
+      <a href="./index.html" class="hdr-badge" style="text-decoration:none;">RNA</a>
       <div>
         <div class="hdr-title">Registro Nazionale Aiuti di Stato</div>
         <div class="hdr-meta">Analisi aggregata · Maggio 2016 – Marzo 2026 · 119 file mensili</div>
@@ -331,13 +411,13 @@
 <div class="wrap">
 
   <div class="intro">
-    <h1>Distribuzione degli <strong>aiuti di Stato</strong><br>in Italia, 2023–2026</h1>
+    <h1>Distribuzione degli <strong>aiuti di Stato</strong><br>in Italia, 2016–2026</h1>
     <p class="intro-meta">Elaborazione propria su dati <abbr title="Registro Nazionale Aiuti di Stato — banca dati pubblica gestita dall'AGCM che raccoglie tutte le misure di aiuto di Stato notificate e concesse in Italia">RNA</abbr> · rna.gov.it · <abbr title="Autorità Garante della Concorrenza e del Mercato">AGCM</abbr></p>
   </div>
 
-  <!-- Glossario acronimi -->
-  <div class="glossary">
-    <div class="glossary-title">Glossario acronimi</div>
+  <!-- Glossario acronimi (collassabile) -->
+  <details class="glossary" id="glossary">
+    <summary class="glossary-title">Glossario acronimi<span class="gl-hint">clicca per espandere · 12 termini</span></summary>
     <div class="glossary-grid">
       <div class="gl-item"><strong>RNA</strong> — Registro Nazionale Aiuti di Stato: banca dati pubblica di tutte le misure di aiuto concesse in Italia</div>
       <div class="gl-item"><strong>ESL</strong> — Equivalente Sovvenzione Lorda: misura standardizzata UE del vantaggio economico netto per il beneficiario</div>
@@ -352,7 +432,7 @@
       <div class="gl-item"><strong>CUP</strong> — Codice Unico di Progetto: codice che identifica ogni progetto di investimento pubblico in Italia</div>
       <div class="gl-item"><strong>ZES</strong> — Zone Economiche Speciali: aree geografiche del Mezzogiorno con agevolazioni fiscali per attrarre investimenti</div>
     </div>
-  </div>
+  </details>
 
   <!-- KPI -->
   <div class="kpi-row">
@@ -381,8 +461,15 @@
   <!-- MAPPA -->
   <section>
     <div class="sec-hd">
-      <h2>Mappa coropletica regionale</h2>
+      <h2 id="s-mappa">Mappa coropletica regionale</h2>
       <span class="sec-note"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> per regione · hover/tap per dettaglio</span>
+    </div>
+    <div class="metric-sel">
+      <span class="metric-lab">Vista:</span>
+      <button class="mt-btn mt-active" data-metric="esl">€ totale</button>
+      <button class="mt-btn" data-metric="percap">€ pro capite</button>
+      <button class="mt-btn" data-metric="hhi">Concentrazione</button>
+      <span class="metric-hint" id="metric-hint"></span>
     </div>
     <div class="year-sel">
       <button class="yr-btn yr-active" data-year="all">Tutto</button>
@@ -408,7 +495,7 @@
                preserveAspectRatio="xMidYMid meet"></svg>
         </div>
         <div style="margin-top:14px;">
-          <div style="font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;">
+          <div style="font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;" id="legend-title">
             Quintili <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> — 5 fasce per intensità
           </div>
           <div class="legend-bins" id="legend-bins"></div>
@@ -425,7 +512,7 @@
   <!-- ANNO SU ANNO -->
   <section>
     <div class="sec-hd">
-      <h2>Anno per anno</h2>
+      <h2 id="s-tempo">Anno per anno</h2>
       <span class="sec-note"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> totale · green · digitale · 2023 parziale (Apr–Dic) · 2026 parziale (Gen–Mar)</span>
     </div>
     <div class="card">
@@ -438,7 +525,7 @@
   <!-- TIPOLOGIA AIUTI: BASE GIURIDICA + STRUMENTO -->
   <section>
     <div class="sec-hd">
-      <h2>Tipologia degli aiuti</h2>
+      <h2 id="s-tipologie">Tipologia degli aiuti</h2>
       <span class="sec-note">Base giuridica UE · forma finanziaria · 2016–2026 · mld €</span>
     </div>
     <p class="note" style="margin:0 0 18px 0; max-width:780px;">
@@ -468,76 +555,40 @@
     </div>
   </section>
 
-  <!-- SACE — Servizi Assicurativi del Commercio Estero -->
+  <!-- SETTORI -->
   <section>
     <div class="sec-hd">
-      <h2>Focus: <abbr title="Servizi Assicurativi del Commercio Estero — agenzia statale di garanzia, 100 % Ministero dell'Economia e delle Finanze">SACE</abbr> SpA</h2>
-      <span class="sec-note">Concessioni dove SOGGETTO_CONCEDENTE contiene «SACE» · garanzie pubbliche su prestiti</span>
+      <h2 id="s-settori">Dove vanno gli aiuti: i settori</h2>
+      <span class="sec-note">Settore <abbr title="Classificazione delle Attività Economiche">ATECO</abbr> prevalente del beneficiario · <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> cumulato</span>
     </div>
-
-    <p class="note" style="margin:0 0 18px 0; max-width:820px;">
-      <abbr title="Servizi Assicurativi del Commercio Estero">SACE</abbr> SpA è l'agenzia statale di garanzia (100 % MEF dal 2022).
-      Eroga <strong>garanzie</strong>, non sovvenzioni dirette: lo Stato si impegna a coprire il prestito bancario in caso
-      di default del beneficiario. L'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> qui riportato è dunque il
-      <strong>valore teorico</strong> del vantaggio, non un trasferimento di cassa effettivo.
-      Tre programmi dominano: <strong>Garanzia Italia</strong> (COVID-19, 2020), <strong>SupportItalia</strong> (crisi Ucraina, 2022)
-      e i prodotti standard di credito all'export.
+    <p class="note" style="margin:0 0 18px 0; max-width:880px;">
+      La <strong>manifattura</strong> guida (€ 160 mld) ma quasi tutto è <strong>garanzia anticrisi</strong>: il grosso degli aiuti settoriali è la risposta a COVID e crisi energetica, non politica industriale ordinaria. L'unico grande settore prevalentemente <strong>strutturale</strong> è l'<strong>energia</strong> (<abbr title="Temporary Crisis and Transition Framework">TCTF</abbr> e incentivi). Il diagramma di flusso mostra come l'aiuto passa da <em>base giuridica</em> → <em>strumento</em> → <em>settore</em>.
     </p>
-
-    <div class="kpi-row" style="margin-bottom:24px;">
-      <div class="kpi">
-        <div class="kpi-label"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> totale SACE</div>
-        <div class="kpi-val" id="sace-esl">— mld</div>
-        <div class="kpi-sub" id="sace-pct"></div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Concessioni</div>
-        <div class="kpi-val" id="sace-n">—</div>
-        <div class="kpi-sub">atti di garanzia</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Beneficiari distinti</div>
-        <div class="kpi-val" id="sace-nbene">—</div>
-        <div class="kpi-sub">top 10 = grandi corporates, lunga coda <abbr title="Piccole e Medie Imprese">PMI</abbr></div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Quota green</div>
-        <div class="kpi-val" id="sace-green">—</div>
-        <div class="kpi-sub" id="sace-green-sub"></div>
-      </div>
-    </div>
 
     <div class="g2">
       <div class="card">
-        <div class="card-title">Top 15 beneficiari di garanzie SACE</div>
-        <div class="card-sub"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld €</div>
-        <div class="chart-h" style="height:380px;"><canvas id="saceBeneChart"></canvas></div>
+        <div class="card-title">Macro-settori per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr></div>
+        <div class="card-sub">Scomposto tra <span style="color:#C0622E;">risposta alle crisi</span> e <span style="color:#1F5673;">aiuti strutturali</span> · mld €</div>
+        <div class="chart-h" style="height:380px;"><canvas id="settChart"></canvas></div>
       </div>
       <div class="card">
-        <div class="card-title">Distribuzione per anno</div>
-        <div class="card-sub">Picco 2020–2021 (COVID) · 2022–2023 (Ucraina) · mld €</div>
-        <div class="chart-h" style="height:380px;"><canvas id="saceYearChart"></canvas></div>
+        <div class="card-title">Settori <abbr title="Classificazione delle Attività Economiche">ATECO</abbr> di dettaglio (divisioni)</div>
+        <div class="card-sub">Prime 15 divisioni per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> · mld €</div>
+        <ul class="ob-list" id="ateco-list" style="margin-top:4px;"></ul>
       </div>
     </div>
 
-    <div class="g2" style="margin-top:12px;">
-      <div class="card">
-        <div class="card-title">Programmi SACE (<abbr title="Codice Aiuto Registro">CAR</abbr>) per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr></div>
-        <div class="card-sub">Top 10 misure · prevalenza COVID-19 + crisi Ucraina</div>
-        <ul class="misura-list" id="sace-misura-list" style="margin-top:8px;"></ul>
-      </div>
-      <div class="card">
-        <div class="card-title">Settori beneficiari (<abbr title="Classificazione delle Attività Economiche">ATECO</abbr>)</div>
-        <div class="card-sub">Top 10 divisioni · <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld €</div>
-        <div class="chart-h" style="height:340px;"><canvas id="saceAtecoChart"></canvas></div>
-      </div>
+    <div class="card" style="margin-top:12px;">
+      <div class="card-title">Flusso degli aiuti · base giuridica → strumento → settore</div>
+      <div class="card-sub">Spessore = <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · <span style="color:var(--amber);">passa il mouse su un nodo o un flusso per evidenziarlo</span></div>
+      <div id="sankey-wrap" style="overflow-x:auto;"><svg id="sankey" width="1180" height="520" style="min-width:900px;"></svg></div>
     </div>
   </section>
 
   <!-- SOE — Partecipate statali -->
   <section>
     <div class="sec-hd">
-      <h2>Focus: Imprese a partecipazione statale</h2>
+      <h2 id="s-soe">Focus: Imprese a partecipazione statale</h2>
       <span class="sec-note">Perimetro ufficiale del Gruppo <abbr title="Ministero dell'Economia e delle Finanze">MEF</abbr> · partecipate di I, II e III livello incrociate con i beneficiari <abbr title="Registro Nazionale Aiuti">RNA</abbr></span>
     </div>
 
@@ -585,7 +636,7 @@
     <div class="g2">
       <div class="card">
         <div class="card-title">Top 15 partecipate per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> ricevuto</div>
-        <div class="card-sub"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · barra orizzontale</div>
+        <div class="card-sub"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · <span style="color:var(--amber);">clicca una barra per il dettaglio annuale ↓</span></div>
         <div class="chart-h" style="height:420px;"><canvas id="soeBeneChart"></canvas></div>
       </div>
       <div class="card">
@@ -594,6 +645,8 @@
         <div class="chart-h" style="height:420px;"><canvas id="soeTramChart"></canvas></div>
       </div>
     </div>
+
+    <div class="soe-drill" id="soe-drill"></div>
 
     <div class="card" style="margin-top:12px;">
       <div class="card-title">Evoluzione e composizione · <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> annuale per catena di controllo</div>
@@ -690,39 +743,19 @@
           <div class="chart-h" style="height:200px;"><canvas id="atecoChart"></canvas></div>
         </div>
         <div class="card">
-          <div class="card-title">Obiettivi di policy — escluse risposte alle crisi</div>
-          <div class="card-sub">Top obiettivi <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · COVID + Ucraina (€ 352 mld, 69 %) esclusi per leggibilità</div>
+          <div class="card-title">Obiettivi di policy — 7 macro-aree</div>
+          <div class="card-sub">I 16 obiettivi <abbr title="Registro Nazionale Aiuti">RNA</abbr> riorganizzati · <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · cumulato</div>
           <ul class="ob-list">
-            <li class="ob-item"><span class="ob-name">Ambiente · energia rinnovabile · efficienza</span><span class="ob-val">€ 34,6</span></li>
-            <li class="ob-item"><span class="ob-name">Aiuti regionali · sviluppo locale · <abbr title="Zone Economiche Speciali — aree del Mezzogiorno con agevolazioni fiscali">ZES</abbr></span><span class="ob-val">€ 23,2</span></li>
-            <li class="ob-item"><span class="ob-name"><abbr title="Piccole e Medie Imprese">PMI</abbr> · accesso ai finanziamenti</span><span class="ob-val">€ 21,6</span></li>
-            <li class="ob-item"><span class="ob-name">Ricerca, sviluppo e innovazione</span><span class="ob-val">€ 12,8</span></li>
-            <li class="ob-item"><span class="ob-name">Formazione</span><span class="ob-val">€ 9,3</span></li>
-            <li class="ob-item"><span class="ob-name">Banda larga (Open Fiber/TIM)</span><span class="ob-val">€ 7,2</span></li>
-            <li class="ob-item"><span class="ob-name">Occupazione · lavoratori svantaggiati</span><span class="ob-val">€ 7,2</span></li>
-            <li class="ob-item"><span class="ob-name">Cultura · audiovisivo · patrimonio</span><span class="ob-val">€ 6,0</span></li>
+            <li class="ob-item"><span class="ob-name">Risposta alle crisi <span style="color:var(--dim);font-size:10px;">COVID + Ucraina</span></span><span class="ob-val">€ 352,2 · 69%</span></li>
+            <li class="ob-item"><span class="ob-name">Ambiente ed energia <span style="color:var(--dim);font-size:10px;">incl. mercato capacità</span></span><span class="ob-val">€ 48,8</span></li>
+            <li class="ob-item"><span class="ob-name">Imprese, innovazione, digitale</span><span class="ob-val">€ 42,0</span></li>
+            <li class="ob-item"><span class="ob-name">Coesione territoriale e calamità</span><span class="ob-val">€ 26,7</span></li>
+            <li class="ob-item"><span class="ob-name">Lavoro e capitale umano</span><span class="ob-val">€ 16,5</span></li>
+            <li class="ob-item"><span class="ob-name">Settoriale e residuo</span><span class="ob-val">€ 12,0</span></li>
+            <li class="ob-item"><span class="ob-name">Cultura, sport e servizi (<abbr title="Servizi di Interesse Economico Generale">SIEG</abbr>)</span><span class="ob-val">€ 11,6</span></li>
           </ul>
+          <p class="note" style="margin-top:10px;">Il «mercato della capacità» (€ 14 mld) è classificato in <strong>Ambiente ed energia</strong> (sicurezza del sistema elettrico), non più come residuo. I veri <abbr title="Important Projects of Common European Interest">IPCEI</abbr> strategici confluiscono in Imprese/Ambiente.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- REGIONI -->
-  <section>
-    <div class="sec-hd">
-      <h2>Distribuzione regionale</h2>
-      <span class="sec-note">Top 15 regioni per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr></span>
-    </div>
-    <div class="g2">
-      <div class="card">
-        <div class="card-title"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> per regione</div>
-        <div class="card-sub">Mld €</div>
-        <div class="chart-h" style="height:380px;"><canvas id="regioniChart"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Quota % sul totale nazionale</div>
-        <div class="card-sub">Peso percentuale dell'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> regionale</div>
-        <div class="chart-h" style="height:380px;"><canvas id="regioniPctChart"></canvas></div>
       </div>
     </div>
   </section>
@@ -730,7 +763,7 @@
   <!-- GREEN FOCUS -->
   <section>
     <div class="sec-hd">
-      <h2>Focus: Transizione energetica e green</h2>
+      <h2 id="s-green">Focus: Transizione energetica e green</h2>
       <span class="sec-note"><abbr title="Classificazione delle Attività Economiche">ATECO</abbr> D.35 ∪ obiettivo keyword ∪ <abbr title="Temporary Crisis and Transition Framework — regime UE per aiuti a imprese energivore 2022–2024">TCTF</abbr></span>
     </div>
 
@@ -791,7 +824,7 @@
   <!-- DIGITAL FOCUS -->
   <section>
     <div class="sec-hd">
-      <h2>Focus: Transizione digitale &amp; Industria 4.0</h2>
+      <h2 id="s-digitale">Focus: Transizione digitale &amp; Industria 4.0</h2>
       <span class="sec-note"><abbr title="Classificazione delle Attività Economiche">ATECO</abbr> J.58–63, M.72 ∪ keyword obiettivo</span>
     </div>
 
@@ -954,25 +987,25 @@
 
 <script>
 /* ── Chart.js defaults ───────────────────────────── */
-Chart.defaults.color          = '#56524e';
+Chart.defaults.color          = '#9A938A';
 Chart.defaults.font.family    = "'DM Sans', system-ui, sans-serif";
 Chart.defaults.font.size      = 11;
-Chart.defaults.plugins.tooltip.backgroundColor = '#201f1e';
-Chart.defaults.plugins.tooltip.borderColor     = '#302e2c';
+Chart.defaults.plugins.tooltip.backgroundColor = '#FBFAF6';
+Chart.defaults.plugins.tooltip.borderColor     = '#E4E0D7';
 Chart.defaults.plugins.tooltip.borderWidth     = 1;
 Chart.defaults.plugins.tooltip.padding         = 10;
 Chart.defaults.plugins.tooltip.cornerRadius    = 4;
-Chart.defaults.plugins.tooltip.titleColor      = '#e8e5e0';
-Chart.defaults.plugins.tooltip.bodyColor       = '#8a8580';
+Chart.defaults.plugins.tooltip.titleColor      = '#1A1A17';
+Chart.defaults.plugins.tooltip.bodyColor       = '#56524C';
 
 /* ── color helpers ───────────────────────────────── */
-const GRID = 'rgba(48,46,44,.7)';
+const GRID = 'rgba(205,199,188,.7)';
 // Amber gradient: strong → faded (single hue for all bar charts)
-const CA = (i, n) => `rgba(200,150,46,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
+const CA = (i, n) => `rgba(31,86,115,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
 // Teal for green section
-const CT = (i, n) => `rgba(90,143,130,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
+const CT = (i, n) => `rgba(78,138,107,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
 // Steel for digital section
-const CS = (i, n) => `rgba(110,144,170,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
+const CS = (i, n) => `rgba(127,151,166,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
 
 /* ── DATA ────────────────────────────────────────── */
 const D_BENE = {
@@ -1115,35 +1148,19 @@ ITALY_REGIONS.forEach(reg => {
   path.setAttribute('data-rid', reg.id);
   pathEls[reg.id] = path;
 
-  const showTip = (esl, pct, rank, x, y) => {
+  const showTip = (x, y, dy) => {
+    const d = currentData();
+    const v = d.vals[reg.id] || 0;
+    const tot = Object.values(d.vals).reduce((s, z) => s + z, 0);
     mapTip.style.display = 'block';
-    mapTip.innerHTML = `<strong>${reg.name}</strong>
-      <div class="tt-esl">€ ${esl.toFixed(2)} mld</div>
-      <div class="tt-sub">${pct.toFixed(2)} % · Rank #${rank}</div>`;
-    mapTip.style.left = Math.min(x + 14, window.innerWidth - 190) + 'px';
-    mapTip.style.top  = Math.max(y - 8, 10) + 'px';
+    mapTip.innerHTML = METRICS[activeMetric].tip(reg, v, tot, d.ranks[reg.id] || '—');
+    mapTip.style.left = Math.min(x + 14, window.innerWidth - 210) + 'px';
+    mapTip.style.top  = Math.max(y - 8 + (dy || 0), 10) + 'px';
   };
-  path.addEventListener('mouseenter', e => {
-    const d = currentYearData();
-    const v = d.vals[reg.id] || 0;
-    const tot = Object.values(d.vals).reduce((s, x) => s + x, 0);
-    showTip(v, tot ? v / tot * 100 : 0, d.ranks[reg.id] || '—', e.clientX, e.clientY);
-  });
-  path.addEventListener('mousemove', e => {
-    const d = currentYearData();
-    const v = d.vals[reg.id] || 0;
-    const tot = Object.values(d.vals).reduce((s, x) => s + x, 0);
-    showTip(v, tot ? v / tot * 100 : 0, d.ranks[reg.id] || '—', e.clientX, e.clientY);
-  });
+  path.addEventListener('mouseenter', e => showTip(e.clientX, e.clientY));
+  path.addEventListener('mousemove', e => showTip(e.clientX, e.clientY));
   path.addEventListener('mouseleave', () => { mapTip.style.display = 'none'; });
-  path.addEventListener('touchstart', e => {
-    e.preventDefault();
-    const d = currentYearData();
-    const v = d.vals[reg.id] || 0;
-    const tot = Object.values(d.vals).reduce((s, x) => s + x, 0);
-    const t = e.touches[0];
-    showTip(v, tot ? v / tot * 100 : 0, d.ranks[reg.id] || '—', t.clientX, t.clientY - 60);
-  }, { passive: false });
+  path.addEventListener('touchstart', e => { e.preventDefault(); const t = e.touches[0]; showTip(t.clientX, t.clientY, -60); }, { passive: false });
   path.addEventListener('touchend', () => setTimeout(() => mapTip.style.display = 'none', 2000));
   mapSvg.appendChild(path);
 
@@ -1154,7 +1171,7 @@ ITALY_REGIONS.forEach(reg => {
   lbl.setAttribute('y', cy.toFixed(1));
   lbl.setAttribute('text-anchor', 'middle');
   lbl.setAttribute('dominant-baseline', 'middle');
-  lbl.setAttribute('fill', 'rgba(232,229,224,.85)');
+  lbl.setAttribute('fill', 'rgba(26,26,23,.85)');
   lbl.setAttribute('font-size', '7.5');
   lbl.setAttribute('font-family', "'DM Sans', sans-serif");
   lbl.setAttribute('font-weight', '500');
@@ -1164,8 +1181,37 @@ ITALY_REGIONS.forEach(reg => {
 });
 
 /* ── DYNAMIC MAP UPDATE — quintile bins ─────────── */
-const QUINTILE_COLORS = ['#2d2620', '#5d4220', '#9b6e22', '#cf972c', '#f0c350'];
+const QUINTILE_COLORS = ['#DCE6EC', '#A9C2D2', '#6E9BB5', '#3A7593', '#1F5673'];
 let activeYear = 'all';
+let activeMetric = 'esl';
+
+// per-region concentration / relativization metrics (cumulative 2016–2026, by sede legale)
+const D_REG_CONC = {"LAZ":{"esl_mld":58.822,"n_firms":460039,"hhi":509.1,"top1":20.4,"percap":10302},"PIE":{"esl_mld":40.473,"n_firms":358349,"hhi":310.6,"top1":15.8,"percap":9523},"LOM":{"esl_mld":105.063,"n_firms":802211,"hhi":41,"top1":3.8,"percap":10559},"VEN":{"esl_mld":47.193,"n_firms":416744,"hhi":30.7,"top1":5.1,"percap":9730},"SIC":{"esl_mld":25.58,"n_firms":339777,"hhi":91,"top1":9.2,"percap":5329},"FVG":{"esl_mld":13.879,"n_firms":95489,"hhi":229.3,"top1":14.3,"percap":11663},"LIG":{"esl_mld":10.771,"n_firms":132013,"hhi":144.2,"top1":10.5,"percap":7133},"CAM":{"esl_mld":42.858,"n_firms":468152,"hhi":6,"top1":1.6,"percap":7626},"SAR":{"esl_mld":9.918,"n_firms":125620,"hhi":62.3,"top1":6.7,"percap":6277},"EMR":{"esl_mld":40.043,"n_firms":386494,"hhi":6.3,"top1":1.3,"percap":9060},"TAA":{"esl_mld":11.664,"n_firms":114664,"hhi":34,"top1":3.8,"percap":10901},"UMB":{"esl_mld":7.265,"n_firms":73736,"hhi":50.6,"top1":4.9,"percap":8547},"VDA":{"esl_mld":1.737,"n_firms":14317,"hhi":370.2,"top1":16.9,"percap":14475},"TOS":{"esl_mld":28.726,"n_firms":351011,"hhi":4.6,"top1":0.8,"percap":7849},"MAR":{"esl_mld":13.355,"n_firms":145000,"hhi":6.2,"top1":0.9,"percap":9024},"CAL":{"esl_mld":8.064,"n_firms":143526,"hhi":8.6,"top1":1.4,"percap":4383},"PUG":{"esl_mld":25.354,"n_firms":295699,"hhi":3.2,"top1":0.4,"percap":6484},"ABR":{"esl_mld":10.194,"n_firms":119287,"hhi":9.3,"top1":1,"percap":7964},"BAS":{"esl_mld":4.352,"n_firms":49983,"hhi":22.7,"top1":1.9,"percap":8059},"MOL":{"esl_mld":2.047,"n_firms":26691,"hhi":58.4,"top1":3.6,"percap":7058}};
+
+const POP = {PIE:4.25,LOM:9.95,LIG:1.51,VEN:4.85,FVG:1.19,EMR:4.42,TOS:3.66,MAR:1.48,UMB:0.85,LAZ:5.71,ABR:1.28,MOL:0.29,CAM:5.62,BAS:0.54,PUG:3.91,CAL:1.84,SIC:4.80,SAR:1.58,VDA:0.12,TAA:1.07};
+const D_REG_CONC_YEAR = {"all":{"SIC":{"hhi":96.8,"top1":9.1},"PUG":{"hhi":4.5,"top1":1.2},"EMR":{"hhi":7.8,"top1":1.3},"VEN":{"hhi":32.1,"top1":5.3},"PIE":{"hhi":332.4,"top1":16.3},"LOM":{"hhi":25.5,"top1":3.0},"TAA":{"hhi":38.0,"top1":3.7},"LAZ":{"hhi":519.7,"top1":21.0},"CAM":{"hhi":3.0,"top1":0.5},"MAR":{"hhi":6.5,"top1":0.9},"TOS":{"hhi":7.5,"top1":1.4},"SAR":{"hhi":70.5,"top1":6.6},"CAL":{"hhi":44.6,"top1":6.1},"BAS":{"hhi":28.4,"top1":2.8},"LIG":{"hhi":158.1,"top1":11.5},"ABR":{"hhi":8.7,"top1":1.0},"FVG":{"hhi":242.4,"top1":14.7},"UMB":{"hhi":50.7,"top1":4.8},"VDA":{"hhi":392.1,"top1":17.8},"MOL":{"hhi":43.0,"top1":2.8}},"by_year":{"2016":{"LOM":{"hhi":57.4,"top1":3.8},"UMB":{"hhi":919.7,"top1":13.1},"TOS":{"hhi":562.5,"top1":17.4},"SAR":{"hhi":550.0,"top1":13.8},"FVG":{"hhi":4865.3,"top1":69.5},"PUG":{"hhi":938.3,"top1":18.1},"PIE":{"hhi":5242.1,"top1":72.0},"VEN":{"hhi":813.3,"top1":24.9},"SIC":{"hhi":1659.6,"top1":26.5},"EMR":{"hhi":3140.5,"top1":53.4},"LIG":{"hhi":2781.2,"top1":42.3},"CAL":{"hhi":1482.4,"top1":21.9},"LAZ":{"hhi":3063.1,"top1":52.4},"CAM":{"hhi":3160.2,"top1":41.0},"TAA":{"hhi":4792.5,"top1":68.6},"ABR":{"hhi":9888.5,"top1":99.4},"MAR":{"hhi":8097.2,"top1":89.4},"BAS":{"hhi":10000.0,"top1":100.0},"VDA":{"hhi":7669.5,"top1":86.5}},"2017":{"PIE":{"hhi":102.7,"top1":6.0},"TOS":{"hhi":1163.6,"top1":26.9},"FVG":{"hhi":97.9,"top1":7.1},"LOM":{"hhi":1330.1,"top1":35.6},"PUG":{"hhi":98.3,"top1":4.6},"SIC":{"hhi":2816.8,"top1":52.9},"MAR":{"hhi":21.1,"top1":3.3},"LAZ":{"hhi":1505.5,"top1":38.3},"LIG":{"hhi":442.2,"top1":16.5},"CAL":{"hhi":105.8,"top1":9.1},"VEN":{"hhi":1380.9,"top1":36.5},"UMB":{"hhi":43.1,"top1":2.2},"TAA":{"hhi":190.2,"top1":10.8},"EMR":{"hhi":1274.4,"top1":35.5},"CAM":{"hhi":81.3,"top1":4.4},"VDA":{"hhi":1210.2,"top1":20.7},"MOL":{"hhi":163.2,"top1":5.4},"ABR":{"hhi":131.3,"top1":10.0},"SAR":{"hhi":145.5,"top1":6.6},"BAS":{"hhi":424.1,"top1":17.4}},"2018":{"SIC":{"hhi":56.8,"top1":5.7},"PUG":{"hhi":41.1,"top1":2.9},"TAA":{"hhi":52.9,"top1":3.6},"PIE":{"hhi":54.4,"top1":3.1},"SAR":{"hhi":83.7,"top1":8.4},"LOM":{"hhi":194.7,"top1":13.0},"LIG":{"hhi":74.0,"top1":5.5},"BAS":{"hhi":221.5,"top1":10.4},"TOS":{"hhi":512.8,"top1":22.3},"VEN":{"hhi":29.3,"top1":2.6},"CAM":{"hhi":23.2,"top1":1.8},"VDA":{"hhi":2114.4,"top1":43.7},"ABR":{"hhi":726.5,"top1":25.5},"MAR":{"hhi":28.8,"top1":3.1},"LAZ":{"hhi":41.5,"top1":3.4},"FVG":{"hhi":115.5,"top1":6.2},"EMR":{"hhi":45.2,"top1":5.3},"UMB":{"hhi":230.9,"top1":13.1},"MOL":{"hhi":103.7,"top1":8.0},"CAL":{"hhi":147.4,"top1":8.7}},"2019":{"SIC":{"hhi":48.3,"top1":3.3},"MAR":{"hhi":65.5,"top1":7.0},"BAS":{"hhi":350.0,"top1":14.2},"TOS":{"hhi":2011.4,"top1":44.6},"SAR":{"hhi":490.5,"top1":14.8},"PUG":{"hhi":69.0,"top1":5.7},"PIE":{"hhi":59.2,"top1":3.6},"TAA":{"hhi":44.1,"top1":2.5},"CAM":{"hhi":57.5,"top1":3.5},"EMR":{"hhi":115.2,"top1":9.6},"ABR":{"hhi":279.8,"top1":14.1},"CAL":{"hhi":355.6,"top1":17.9},"FVG":{"hhi":54.6,"top1":3.5},"LOM":{"hhi":25.4,"top1":2.4},"LIG":{"hhi":21.8,"top1":2.2},"LAZ":{"hhi":82.6,"top1":6.1},"UMB":{"hhi":123.5,"top1":9.8},"VEN":{"hhi":20.5,"top1":1.7},"MOL":{"hhi":57.1,"top1":3.0},"VDA":{"hhi":1698.1,"top1":39.6}},"2020":{"MAR":{"hhi":5.6,"top1":0.5},"SAR":{"hhi":7.1,"top1":0.5},"BAS":{"hhi":15.5,"top1":1.1},"PIE":{"hhi":3.1,"top1":0.4},"PUG":{"hhi":3.4,"top1":0.7},"FVG":{"hhi":19.8,"top1":2.7},"TAA":{"hhi":11.3,"top1":1.9},"CAL":{"hhi":7.8,"top1":1.9},"SIC":{"hhi":3.6,"top1":0.8},"LIG":{"hhi":13.9,"top1":1.8},"LOM":{"hhi":2.2,"top1":1.0},"TOS":{"hhi":2.3,"top1":0.4},"CAM":{"hhi":2.2,"top1":0.2},"VEN":{"hhi":2.0,"top1":0.4},"VDA":{"hhi":128.1,"top1":7.7},"UMB":{"hhi":19.8,"top1":2.8},"ABR":{"hhi":7.8,"top1":0.4},"LAZ":{"hhi":15.0,"top1":3.6},"EMR":{"hhi":3.2,"top1":0.9},"MOL":{"hhi":60.5,"top1":6.2}},"2021":{"TOS":{"hhi":14.9,"top1":2.6},"PIE":{"hhi":1650.5,"top1":36.5},"PUG":{"hhi":8.3,"top1":1.5},"SIC":{"hhi":39.6,"top1":4.4},"ABR":{"hhi":15.0,"top1":1.7},"LOM":{"hhi":61.2,"top1":6.7},"LAZ":{"hhi":403.0,"top1":17.6},"LIG":{"hhi":437.7,"top1":19.3},"CAM":{"hhi":7.7,"top1":1.0},"CAL":{"hhi":11.0,"top1":1.2},"SAR":{"hhi":386.6,"top1":19.5},"MAR":{"hhi":9.8,"top1":1.2},"TAA":{"hhi":37.4,"top1":3.1},"VDA":{"hhi":517.4,"top1":19.7},"EMR":{"hhi":16.8,"top1":1.8},"VEN":{"hhi":15.1,"top1":2.1},"UMB":{"hhi":50.0,"top1":4.1},"MOL":{"hhi":66.4,"top1":5.4},"FVG":{"hhi":1192.4,"top1":34.0},"BAS":{"hhi":336.3,"top1":18.0}},"2022":{"SIC":{"hhi":49.8,"top1":6.1},"PUG":{"hhi":55.2,"top1":6.9},"EMR":{"hhi":95.8,"top1":8.1},"VEN":{"hhi":9.7,"top1":1.0},"PIE":{"hhi":54.5,"top1":5.0},"LOM":{"hhi":199.1,"top1":11.1},"TAA":{"hhi":671.1,"top1":19.7},"LAZ":{"hhi":432.8,"top1":17.1},"CAM":{"hhi":24.5,"top1":2.9},"MAR":{"hhi":33.6,"top1":3.5},"TOS":{"hhi":82.2,"top1":6.1},"SAR":{"hhi":693.5,"top1":19.7},"CAL":{"hhi":1016.2,"top1":31.8},"BAS":{"hhi":207.6,"top1":12.6},"LIG":{"hhi":273.6,"top1":15.2},"ABR":{"hhi":46.7,"top1":5.6},"FVG":{"hhi":116.4,"top1":6.6},"UMB":{"hhi":308.9,"top1":17.0},"VDA":{"hhi":872.7,"top1":27.0},"MOL":{"hhi":85.8,"top1":4.4}},"2023":{"CAL":{"hhi":31.7,"top1":4.4},"SIC":{"hhi":75.2,"top1":7.8},"VEN":{"hhi":37.1,"top1":5.2},"LAZ":{"hhi":4318.3,"top1":65.7},"LOM":{"hhi":59.3,"top1":6.8},"CAM":{"hhi":7.8,"top1":1.5},"LIG":{"hhi":227.7,"top1":10.5},"PUG":{"hhi":14.0,"top1":1.8},"PIE":{"hhi":11.3,"top1":1.1},"SAR":{"hhi":20.8,"top1":1.8},"MAR":{"hhi":28.3,"top1":3.4},"ABR":{"hhi":36.5,"top1":3.8},"MOL":{"hhi":283.7,"top1":9.7},"UMB":{"hhi":47.4,"top1":4.3},"FVG":{"hhi":910.0,"top1":29.6},"VDA":{"hhi":1722.6,"top1":40.9},"TOS":{"hhi":22.4,"top1":3.0},"EMR":{"hhi":22.0,"top1":2.1},"TAA":{"hhi":35.1,"top1":3.4},"BAS":{"hhi":46.9,"top1":3.0}},"2024":{"VDA":{"hhi":396.6,"top1":10.6},"PIE":{"hhi":16.6,"top1":2.8},"LOM":{"hhi":466.2,"top1":21.4},"TOS":{"hhi":17.1,"top1":3.6},"SIC":{"hhi":119.3,"top1":10.0},"VEN":{"hhi":28.3,"top1":4.5},"MAR":{"hhi":48.4,"top1":6.2},"LAZ":{"hhi":15.7,"top1":2.4},"CAM":{"hhi":3.9,"top1":0.7},"PUG":{"hhi":5.8,"top1":0.9},"EMR":{"hhi":32.6,"top1":3.1},"ABR":{"hhi":14.1,"top1":2.5},"SAR":{"hhi":108.0,"top1":10.1},"UMB":{"hhi":90.1,"top1":9.1},"CAL":{"hhi":45.3,"top1":5.8},"FVG":{"hhi":93.3,"top1":6.7},"TAA":{"hhi":12.8,"top1":2.3},"LIG":{"hhi":63.6,"top1":4.9},"MOL":{"hhi":122.6,"top1":8.8},"BAS":{"hhi":36.9,"top1":3.3}},"2025":{"PUG":{"hhi":24.2,"top1":2.2},"LOM":{"hhi":62.1,"top1":5.1},"TOS":{"hhi":85.8,"top1":8.4},"SAR":{"hhi":80.6,"top1":7.7},"FVG":{"hhi":221.1,"top1":8.9},"CAM":{"hhi":14.0,"top1":1.9},"EMR":{"hhi":103.0,"top1":3.7},"VEN":{"hhi":2624.8,"top1":51.0},"PIE":{"hhi":117.1,"top1":5.2},"ABR":{"hhi":59.2,"top1":7.1},"CAL":{"hhi":88.9,"top1":8.4},"MAR":{"hhi":36.5,"top1":4.2},"LIG":{"hhi":519.6,"top1":19.0},"TAA":{"hhi":215.9,"top1":12.4},"MOL":{"hhi":152.3,"top1":8.9},"LAZ":{"hhi":38.1,"top1":3.0},"SIC":{"hhi":1303.4,"top1":35.5},"BAS":{"hhi":223.6,"top1":14.1},"UMB":{"hhi":1492.8,"top1":37.6},"VDA":{"hhi":957.4,"top1":20.7}},"2026":{"CAL":{"hhi":212.5,"top1":13.6},"CAM":{"hhi":43.1,"top1":1.9},"EMR":{"hhi":60.4,"top1":6.6},"LOM":{"hhi":465.3,"top1":15.2},"LIG":{"hhi":3128.8,"top1":55.3},"SIC":{"hhi":120.3,"top1":10.3},"MAR":{"hhi":361.0,"top1":13.7},"BAS":{"hhi":397.7,"top1":11.5},"FVG":{"hhi":32.8,"top1":1.9},"SAR":{"hhi":249.3,"top1":12.5},"VEN":{"hhi":35.8,"top1":3.5},"TOS":{"hhi":50.1,"top1":5.6},"ABR":{"hhi":60.9,"top1":4.5},"LAZ":{"hhi":1265.3,"top1":25.5},"PUG":{"hhi":80.6,"top1":6.2},"PIE":{"hhi":439.9,"top1":20.4},"UMB":{"hhi":66.1,"top1":6.3},"MOL":{"hhi":148.1,"top1":7.9},"TAA":{"hhi":460.7,"top1":15.6},"VDA":{"hhi":3246.0,"top1":55.8}}}};
+const PAL = {
+  esl:    ['#DCE6EC','#A9C2D2','#6E9BB5','#3A7593','#1F5673'],
+  percap: ['#E2EDE7','#B9D4C6','#86B49B','#54956F','#2E7D55'],
+  hhi:    ['#F6E7DB','#E6C2A2','#D2926A','#C0622E','#984B1C'],
+};
+const METRICS = {
+  esl: { legendTitle:'Quintili ESL — € mld per regione',
+    yearData: y => getYearVals(y),
+    legFmt:v => v<1?`€${v.toFixed(2)}`:v<10?`€${v.toFixed(1)}`:`€${v.toFixed(0)}`,
+    listFmt:v => `€ ${v.toFixed(2)}`,
+    tip:(reg,v,tot,rank)=>`<strong>${reg.name}</strong><div class="tt-esl">€ ${v.toFixed(2)} mld</div><div class="tt-sub">${tot?(v/tot*100).toFixed(2):0} % del totale · Rank #${rank}</div>` },
+  percap: { legendTitle:'Quintili ESL per residente (€, popolazione ISTAT)',
+    yearData: y => { const v=getYearVals(y), o={}; for (const id in v) if (POP[id]) o[id]=v[id]/POP[id]*1000; return o; },
+    legFmt:v => `€${Math.round(v/1000)}k`,
+    listFmt:v => `€ ${Math.round(v).toLocaleString('it-IT')}`,
+    tip:(reg,v,tot,rank)=>`<strong>${reg.name}</strong><div class="tt-esl">€ ${Math.round(v).toLocaleString('it-IT')}</div><div class="tt-sub">ESL per abitante · Rank #${rank}</div>` },
+  hhi: { legendTitle:'Concentrazione (indice HHI) — alto = una sola impresa domina',
+    yearData: y => { const src=(y==='all')?D_REG_CONC_YEAR.all:(D_REG_CONC_YEAR.by_year[y]||{}), o={}; for (const id in src) o[id]=src[id].hhi; return o; },
+    legFmt:v => `${Math.round(v)}`,
+    listFmt:v => `HHI ${Math.round(v)}`,
+    tip:(reg,v,tot,rank)=>{const src=(activeYear==='all')?D_REG_CONC_YEAR.all:(D_REG_CONC_YEAR.by_year[activeYear]||{}),c=src[reg.id]||{};return `<strong>${reg.name}</strong><div class="tt-esl">HHI ${Math.round(v)}</div><div class="tt-sub">1ª impresa: ${c.top1||0} % · Rank #${rank}</div>`;} },
+};
 
 function getYearVals(year) {
   if (year === 'all') return {...D_REG_ALL};
@@ -1179,8 +1225,8 @@ function getYearVals(year) {
   return out;
 }
 
-function currentYearData() {
-  const vals = getYearVals(activeYear);
+function currentData() {
+  const vals = METRICS[activeMetric].yearData(activeYear);
   const sorted = Object.entries(vals).sort((a, b) => b[1] - a[1]);
   const ranks = Object.fromEntries(sorted.map(([id], i) => [id, i + 1]));
   return { vals, ranks };
@@ -1199,54 +1245,50 @@ function binIdx(v, bins) {
 }
 
 function updateMap(year) {
-  activeYear = year;
-  const vals = getYearVals(year);
+  if (year !== undefined) activeYear = year;
+  const M = METRICS[activeMetric];
+  const pal = PAL[activeMetric];
+  const { vals } = currentData();
   const values = Object.values(vals).filter(v => v > 0);
   const bins = quintileBins(values);
 
   // Update path fills
   Object.entries(pathEls).forEach(([id, p]) => {
     const v = vals[id] || 0;
-    p.setAttribute('fill', v > 0 ? QUINTILE_COLORS[binIdx(v, bins)] : '#1c1b1a');
+    p.setAttribute('fill', v > 0 ? pal[binIdx(v, bins)] : '#EDE9E0');
   });
 
-  // Legend swatches + thresholds
+  // Legend title + swatches + thresholds
+  const lt = document.getElementById('legend-title'); if (lt) lt.textContent = M.legendTitle;
   document.getElementById('legend-bins').innerHTML =
-    QUINTILE_COLORS.map(c => `<div class="legend-bin" style="background:${c}"></div>`).join('');
-  const fmt = v => v < 1 ? `€${v.toFixed(2)}` : v < 10 ? `€${v.toFixed(1)}` : `€${v.toFixed(0)}`;
+    pal.map(c => `<div class="legend-bin" style="background:${c}"></div>`).join('');
   const maxV = Math.max(...values);
-  const labels = [
-    `≤${fmt(bins[0])}`,
-    `≤${fmt(bins[1])}`,
-    `≤${fmt(bins[2])}`,
-    `≤${fmt(bins[3])}`,
-    `≤${fmt(maxV)}`
-  ];
-  document.getElementById('legend-labels').innerHTML =
-    labels.map(l => `<span>${l}</span>`).join('');
+  const labels = [`≤${M.legFmt(bins[0])}`, `≤${M.legFmt(bins[1])}`, `≤${M.legFmt(bins[2])}`, `≤${M.legFmt(bins[3])}`, `≤${M.legFmt(maxV)}`];
+  document.getElementById('legend-labels').innerHTML = labels.map(l => `<span>${l}</span>`).join('');
 
   // Top-10 ranking
   const sorted = Object.entries(vals).sort((a, b) => b[1] - a[1]).slice(0, 10);
-  document.getElementById('map-top-list').innerHTML = sorted.map(([id, esl], i) =>
-    `<div class="map-row">
-      <span class="map-rank">${i + 1}</span>
-      <span class="map-name">${REGION_NAME[id] || id}</span>
-      <span class="map-val">€ ${esl.toFixed(2)}</span>
-    </div>`
+  document.getElementById('map-top-list').innerHTML = sorted.map(([id, v], i) =>
+    `<div class="map-row"><span class="map-rank">${i + 1}</span><span class="map-name">${REGION_NAME[id] || id}</span><span class="map-val">${M.listFmt(v)}</span></div>`
   ).join('');
 
-  // KPI strip
-  const m = YEAR_META[year];
-  document.getElementById('yr-kpi').innerHTML =
-    `<strong>€ ${m.esl.toFixed(1)} mld</strong> ESL &nbsp;·&nbsp; ` +
-    `<strong>${(m.n / 1e6).toFixed(1)} M</strong> concessioni &nbsp;·&nbsp; ` +
-    `<strong>€ ${m.green.toFixed(1)} mld</strong> green &nbsp;·&nbsp; ` +
-    `<strong>€ ${m.digital.toFixed(1)} mld</strong> digitale &nbsp;·&nbsp; ` +
-    `<span>${m.label}</span>`;
-
-  document.querySelectorAll('.yr-btn').forEach(b =>
-    b.classList.toggle('yr-active', b.dataset.year === String(year)));
+  // KPI strip + year selector (all metrics time-aware)
+  const m = YEAR_META[activeYear];
+  document.getElementById('yr-kpi').innerHTML = `<strong>€ ${m.esl.toFixed(1)} mld</strong> ESL &nbsp;·&nbsp; <strong>${(m.n / 1e6).toFixed(1)} M</strong> concessioni &nbsp;·&nbsp; <strong>€ ${m.green.toFixed(1)} mld</strong> green &nbsp;·&nbsp; <strong>€ ${m.digital.toFixed(1)} mld</strong> digitale &nbsp;·&nbsp; <span>${m.label}</span>`;
+  const ys = document.querySelector('.year-sel'); if (ys) ys.classList.remove('disabled');
+  document.querySelectorAll('.yr-btn').forEach(b => b.classList.toggle('yr-active', b.dataset.year === String(activeYear)));
 }
+
+// Metric selector
+document.querySelectorAll('.mt-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    stopPlay();
+    activeMetric = btn.dataset.metric;
+    document.querySelectorAll('.mt-btn').forEach(b => b.classList.toggle('mt-active', b === btn));
+    const mh = document.getElementById('metric-hint'); if (mh) mh.textContent = '';
+    updateMap();
+  });
+});
 
 // Year selector events
 document.querySelectorAll('.yr-btn').forEach(btn => {
@@ -1294,7 +1336,7 @@ requestAnimationFrame(() => setTimeout(() =>
   document.querySelectorAll('.m-bar').forEach(b => b.style.width = b.dataset.w + '%'), 200));
 
 /* ── CHART HELPERS ────────────────────────────────── */
-function horizBar(id, labels, vals, colorFn, fmtFn) {
+function horizBar(id, labels, vals, colorFn, fmtFn, onClick) {
   return new Chart(document.getElementById(id), {
     type: 'bar',
     data: { labels, datasets: [{ data: vals,
@@ -1303,13 +1345,15 @@ function horizBar(id, labels, vals, colorFn, fmtFn) {
     options: {
       indexAxis: 'y', responsive: true, maintainAspectRatio: false,
       animation: { duration: 700 },
+      onClick: onClick ? (e, els) => { if (els && els.length) onClick(els[0].index); } : undefined,
+      onHover: onClick ? (e, els) => { e.native.target.style.cursor = els.length ? 'pointer' : 'default'; } : undefined,
       plugins: {
         legend: { display: false },
         tooltip: { callbacks: { label: fmtFn || (c => `€ ${c.parsed.x.toFixed(2)} mld`) } }
       },
       scales: {
-        x: { grid: { color: GRID }, ticks: { color: '#56524e', callback: v => `${v}` }, border: { display: false } },
-        y: { grid: { display: false }, ticks: { color: '#8a8580', font: { size: 10 } }, border: { display: false } }
+        x: { grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => `${v}` }, border: { display: false } },
+        y: { grid: { display: false }, ticks: { color: '#56524C', font: { size: 10 } }, border: { display: false } }
       }
     }
   });
@@ -1338,8 +1382,8 @@ function lineChart(id, labels, vals, color, fmtFn) {
       plugins: { legend: { display: false },
         tooltip: { callbacks: { label: fmtFn || (c => `€ ${c.parsed.y.toFixed(3)} mld`) } } },
       scales: {
-        x: { grid: { color: GRID }, ticks: { color: '#56524e', maxTicksLimit: 10, maxRotation: 35, font: { size: 10 } }, border: { display: false } },
-        y: { grid: { color: GRID }, ticks: { color: '#56524e', callback: v => `${v}` }, border: { display: false } }
+        x: { grid: { color: GRID }, ticks: { color: '#9A938A', maxTicksLimit: 10, maxRotation: 35, font: { size: 10 } }, border: { display: false } },
+        y: { grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => `${v}` }, border: { display: false } }
       }
     }
   });
@@ -1355,24 +1399,20 @@ new Chart(document.getElementById('atecoChart'), {
   type: 'doughnut',
   data: { labels: D_ATECO.labels, datasets: [{
     data: D_ATECO.vals,
-    backgroundColor: ['#c8962e','#a07828','#7a5c1e','#564014','#382a0c','#23201c'],
-    borderColor: '#201f1e', borderWidth: 2, hoverOffset: 6
+    backgroundColor: ['#1F5673','#3A7593','#6E9BB5','#A9C2D2','#CFE0EA','#E4E0D7'],
+    borderColor: '#FBFAF6', borderWidth: 2, hoverOffset: 6
   }] },
   options: {
     responsive: true, maintainAspectRatio: false, cutout: '62%',
     plugins: {
-      legend: { position: 'bottom', labels: { color: '#8a8580', font: { size: 10 }, padding: 8, boxWidth: 8, boxHeight: 8 } },
+      legend: { position: 'bottom', labels: { color: '#56524C', font: { size: 10 }, padding: 8, boxWidth: 8, boxHeight: 8 } },
       tooltip: { callbacks: { label: c => `${c.label}: € ${c.raw.toFixed(2)} mld (${(c.raw/166.23*100).toFixed(1)} %)` } }
     }
   }
 });
 
-// 3–4. Regioni — amber
-horizBar('regioniChart',    D_REG.labels, D_REG.vals, CA);
-horizBar('regioniPctChart', D_REG.labels, D_REG.pct,  CA, c => `${c.parsed.x.toFixed(2)} %`);
-
 // 5. Green time series — teal
-lineChart('energyTimeChart', D_TIME.labels, D_TIME.vals, [90,143,130]);
+lineChart('energyTimeChart', D_TIME.labels, D_TIME.vals, [78,138,107]);
 
 // 6. Green beneficiari — teal
 horizBar('greenBeneChart', D_GREEN_BENE.labels, D_GREEN_BENE.vals, CT, c => `€ ${c.parsed.x.toFixed(3)} mld`);
@@ -1384,7 +1424,7 @@ horizBar('concedentiChart', D_CONC.labels, D_CONC.vals, CT);
 horizBar('greenRegionChart', D_GREG.labels, D_GREG.vals, CT);
 
 // 9. Digital time series — steel blue
-lineChart('digitalTimeChart', D_DIGITAL_TIME.labels, D_DIGITAL_TIME.vals, [110,144,170]);
+lineChart('digitalTimeChart', D_DIGITAL_TIME.labels, D_DIGITAL_TIME.vals, [127,151,166]);
 
 // 10. Digital beneficiari — steel blue
 horizBar('digitalBeneChart', D_DIGITAL_BENE.labels, D_DIGITAL_BENE.vals, CS, c => `€ ${(c.parsed.x*1000).toFixed(0)} M`);
@@ -1395,33 +1435,33 @@ new Chart(document.getElementById('yoyChart'), {
   data: {
     labels: ["'16",'2017','2018','2019','2020','2021','2022','2023','2024','2025',"'26 Q1"],
     datasets: [
-      { label: 'ESL Totale', data: [0.2,4.6,8.7,7.5,106.4,123.4,80.0,83.2,45.1,43.0,7.6], backgroundColor: 'rgba(200,150,46,.78)', borderRadius: 3 },
-      { label: 'Green',      data: [0.0,0.6,1.9,1.6,8.4,20.0,12.1,7.5,5.7,7.6,2.5],        backgroundColor: 'rgba(90,143,130,.78)',  borderRadius: 3 },
-      { label: 'Digitale',   data: [0.0,0.3,1.1,0.8,3.4,3.4,11.2,4.0,3.1,2.5,0.9],         backgroundColor: 'rgba(110,144,170,.78)', borderRadius: 3 },
+      { label: 'ESL Totale', data: [0.2,4.6,8.7,7.5,106.4,123.4,80.0,83.2,45.1,43.0,7.6], backgroundColor: 'rgba(31,86,115,.78)', borderRadius: 3 },
+      { label: 'Green',      data: [0.0,0.6,1.9,1.6,8.4,20.0,12.1,7.5,5.7,7.6,2.5],        backgroundColor: 'rgba(78,138,107,.78)',  borderRadius: 3 },
+      { label: 'Digitale',   data: [0.0,0.3,1.1,0.8,3.4,3.4,11.2,4.0,3.1,2.5,0.9],         backgroundColor: 'rgba(127,151,166,.78)', borderRadius: 3 },
     ]
   },
   options: {
     responsive: true, maintainAspectRatio: false,
     animation: { duration: 600 },
     plugins: {
-      legend: { labels: { color: '#8a8580', font: { size: 10 }, padding: 12, boxWidth: 10, boxHeight: 10 } },
+      legend: { labels: { color: '#56524C', font: { size: 10 }, padding: 12, boxWidth: 10, boxHeight: 10 } },
       tooltip: { callbacks: { label: c => `${c.dataset.label}: € ${c.parsed.y.toFixed(1)} mld` } }
     },
     scales: {
-      x: { grid: { color: GRID }, ticks: { color: '#56524e', font: { size: 10 } }, border: { display: false } },
-      y: { grid: { color: GRID }, ticks: { color: '#56524e', callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#56524e', font: { size: 10 } } }
+      x: { grid: { color: GRID }, ticks: { color: '#9A938A', font: { size: 10 } }, border: { display: false } },
+      y: { grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#9A938A', font: { size: 10 } } }
     }
   }
 });
 
 /* ── 12. Legal base donut ───────────────────────── */
 const D_LEGAL = [
-  {bucket:'COVID_TF',       label:'Quadro Temporaneo COVID-19',                       esl:277.4, n:16856800, color:'rgba(200,150,46,.85)'},
-  {bucket:'UKRAINE_TF',     label:'Quadro Temporaneo di Crisi (Ucraina)',             esl:73.4,  n:1552648,  color:'rgba(167,121,38,.82)'},
-  {bucket:'OTHER_NOTIFIED', label:'Aiuti notificati (altri)',                         esl:67.5,  n:465506,   color:'rgba(134,97,30,.80)'},
-  {bucket:'GBER',           label:'Reg. 651/2014 — Esenzione per categoria (GBER)',   esl:54.7,  n:1596680,  color:'rgba(90,143,130,.78)'},
-  {bucket:'DE_MINIMIS',     label:'De minimis (Reg. 1407/2013, 2831/2023 e ss.)',     esl:33.8,  n:4718761,  color:'rgba(110,144,170,.78)'},
-  {bucket:'SIEG',           label:'Servizi d\'Interesse Economico Generale (SIEG)',   esl:2.9,   n:3022,     color:'rgba(86,82,78,.72)'},
+  {bucket:'COVID_TF',       label:'Quadro Temporaneo COVID-19',                       esl:277.4, n:16856800, color:'rgba(31,86,115,.85)'},
+  {bucket:'UKRAINE_TF',     label:'Quadro Temporaneo di Crisi (Ucraina)',             esl:73.4,  n:1552648,  color:'rgba(31,86,115,.82)'},
+  {bucket:'OTHER_NOTIFIED', label:'Aiuti notificati (altri)',                         esl:67.5,  n:465506,   color:'rgba(20,62,86,.80)'},
+  {bucket:'GBER',           label:'Reg. 651/2014 — Esenzione per categoria (GBER)',   esl:54.7,  n:1596680,  color:'rgba(78,138,107,.78)'},
+  {bucket:'DE_MINIMIS',     label:'De minimis (Reg. 1407/2013, 2831/2023 e ss.)',     esl:33.8,  n:4718761,  color:'rgba(127,151,166,.78)'},
+  {bucket:'SIEG',           label:'Servizi d\'Interesse Economico Generale (SIEG)',   esl:2.9,   n:3022,     color:'rgba(150,144,134,.72)'},
 ];
 const totLegal = D_LEGAL.reduce((s,x)=>s+x.esl, 0);
 new Chart(document.getElementById('legalChart'), {
@@ -1429,13 +1469,13 @@ new Chart(document.getElementById('legalChart'), {
   data: { labels: D_LEGAL.map(d=>d.label), datasets: [{
     data: D_LEGAL.map(d=>d.esl),
     backgroundColor: D_LEGAL.map(d=>d.color),
-    borderColor: '#201f1e', borderWidth: 2, hoverOffset: 8
+    borderColor: '#FBFAF6', borderWidth: 2, hoverOffset: 8
   }] },
   options: {
     responsive: true, maintainAspectRatio: false, cutout: '58%',
     animation: { duration: 700 },
     plugins: {
-      legend: { position: 'right', labels: { color: '#8a8580', font: { size: 10 }, padding: 8, boxWidth: 8, boxHeight: 8 } },
+      legend: { position: 'right', labels: { color: '#56524C', font: { size: 10 }, padding: 8, boxWidth: 8, boxHeight: 8 } },
       tooltip: { callbacks: { label: c => {
         const d = D_LEGAL[c.dataIndex];
         return `€ ${d.esl.toFixed(1)} mld (${(d.esl/totLegal*100).toFixed(1)} %) · ${d.n.toLocaleString('it-IT')} concessioni`;
@@ -1446,11 +1486,11 @@ new Chart(document.getElementById('legalChart'), {
 
 /* ── 13. Instrument donut ──────────────────────── */
 const D_INSTR = [
-  {bucket:'GUARANTEE',    label:'Garanzia pubblica',                 esl:294.0, n:4561681, color:'rgba(200,150,46,.85)'},
-  {bucket:'GRANT',        label:'Sovvenzione / contributo a fondo',  esl:128.2, n:9711777, color:'rgba(90,143,130,.78)'},
-  {bucket:'TAX_CREDIT',   label:"Agevolazione fiscale / credito d'imposta", esl:75.7, n:8477730, color:'rgba(110,144,170,.78)'},
-  {bucket:'RISK_FINANCE', label:'Finanziamento del rischio (equity)',esl:7.6,   n:2260586, color:'rgba(140,110,80,.72)'},
-  {bucket:'LOAN',         label:'Prestito / anticipo rimborsabile',  esl:4.2,   n:181643,  color:'rgba(86,82,78,.72)'},
+  {bucket:'GUARANTEE',    label:'Garanzia pubblica',                 esl:294.0, n:4561681, color:'rgba(31,86,115,.85)'},
+  {bucket:'GRANT',        label:'Sovvenzione / contributo a fondo',  esl:128.2, n:9711777, color:'rgba(78,138,107,.78)'},
+  {bucket:'TAX_CREDIT',   label:"Agevolazione fiscale / credito d'imposta", esl:75.7, n:8477730, color:'rgba(127,151,166,.78)'},
+  {bucket:'RISK_FINANCE', label:'Finanziamento del rischio (equity)',esl:7.6,   n:2260586, color:'rgba(192,98,46,.72)'},
+  {bucket:'LOAN',         label:'Prestito / anticipo rimborsabile',  esl:4.2,   n:181643,  color:'rgba(150,144,134,.72)'},
 ];
 const totInstr = D_INSTR.reduce((s,x)=>s+x.esl, 0);
 new Chart(document.getElementById('instrChart'), {
@@ -1458,13 +1498,13 @@ new Chart(document.getElementById('instrChart'), {
   data: { labels: D_INSTR.map(d=>d.label), datasets: [{
     data: D_INSTR.map(d=>d.esl),
     backgroundColor: D_INSTR.map(d=>d.color),
-    borderColor: '#201f1e', borderWidth: 2, hoverOffset: 8
+    borderColor: '#FBFAF6', borderWidth: 2, hoverOffset: 8
   }] },
   options: {
     responsive: true, maintainAspectRatio: false, cutout: '58%',
     animation: { duration: 700 },
     plugins: {
-      legend: { position: 'right', labels: { color: '#8a8580', font: { size: 10 }, padding: 8, boxWidth: 8, boxHeight: 8 } },
+      legend: { position: 'right', labels: { color: '#56524C', font: { size: 10 }, padding: 8, boxWidth: 8, boxHeight: 8 } },
       tooltip: { callbacks: { label: c => {
         const d = D_INSTR[c.dataIndex];
         return `€ ${d.esl.toFixed(1)} mld (${(d.esl/totInstr*100).toFixed(1)} %) · ${d.n.toLocaleString('it-IT')} concessioni`;
@@ -1477,11 +1517,11 @@ new Chart(document.getElementById('instrChart'), {
 const INSTR_YEAR = {"2017":{"GRANT":3.532,"RISK_FINANCE":0.094,"LOAN":0.045,"GUARANTEE":0.294,"TAX_CREDIT":0.622},"2018":{"LOAN":0.1,"GRANT":6.413,"GUARANTEE":1.005,"RISK_FINANCE":0.09,"TAX_CREDIT":1.118},"2019":{"LOAN":0.081,"GRANT":5.315,"GUARANTEE":0.982,"TAX_CREDIT":1.011,"RISK_FINANCE":0.113},"2020":{"GRANT":7.174,"LOAN":0.647,"GUARANTEE":94.145,"RISK_FINANCE":0.153,"TAX_CREDIT":4.291},"2021":{"GRANT":20.95,"LOAN":0.647,"GUARANTEE":95.688,"RISK_FINANCE":0.027,"TAX_CREDIT":6.059},"2022":{"LOAN":0.619,"GRANT":20.107,"TAX_CREDIT":12.494,"GUARANTEE":46.663,"RISK_FINANCE":0.151},"2023":{"GRANT":15.802,"TAX_CREDIT":13.368,"LOAN":0.513,"RISK_FINANCE":6.48,"GUARANTEE":47.002},"2024":{"GRANT":26.237,"RISK_FINANCE":0.237,"GUARANTEE":5.591,"LOAN":0.675,"TAX_CREDIT":12.364},"2025":{"LOAN":0.721,"GRANT":17.849,"GUARANTEE":2.104,"TAX_CREDIT":22.109,"RISK_FINANCE":0.253},"2026":{"GRANT":4.627,"LOAN":0.171,"GUARANTEE":0.517,"TAX_CREDIT":2.246,"RISK_FINANCE":0.008}};
 const INSTR_YEARS = Object.keys(INSTR_YEAR).sort();
 const INSTR_KEYS = [
-  {k:'GUARANTEE',    label:'Garanzia',           color:'rgba(200,150,46,.7)'},
-  {k:'GRANT',        label:'Sovvenzione',        color:'rgba(90,143,130,.7)'},
-  {k:'TAX_CREDIT',   label:'Credito d\'imposta', color:'rgba(110,144,170,.7)'},
-  {k:'RISK_FINANCE', label:'Finanz. rischio',    color:'rgba(140,110,80,.7)'},
-  {k:'LOAN',         label:'Prestito',           color:'rgba(86,82,78,.7)'},
+  {k:'GUARANTEE',    label:'Garanzia',           color:'rgba(31,86,115,.7)'},
+  {k:'GRANT',        label:'Sovvenzione',        color:'rgba(78,138,107,.7)'},
+  {k:'TAX_CREDIT',   label:'Credito d\'imposta', color:'rgba(127,151,166,.7)'},
+  {k:'RISK_FINANCE', label:'Finanz. rischio',    color:'rgba(192,98,46,.7)'},
+  {k:'LOAN',         label:'Prestito',           color:'rgba(150,144,134,.7)'},
 ];
 new Chart(document.getElementById('instrEvolChart'), {
   type: 'bar',
@@ -1499,99 +1539,15 @@ new Chart(document.getElementById('instrEvolChart'), {
     responsive: true, maintainAspectRatio: false,
     animation: { duration: 600 },
     plugins: {
-      legend: { labels: { color: '#8a8580', font: { size: 10 }, padding: 12, boxWidth: 10, boxHeight: 10 } },
+      legend: { labels: { color: '#56524C', font: { size: 10 }, padding: 12, boxWidth: 10, boxHeight: 10 } },
       tooltip: { callbacks: { label: c => `${c.dataset.label}: € ${c.parsed.y.toFixed(1)} mld` } }
     },
     scales: {
-      x: { stacked: true, grid: { color: GRID }, ticks: { color: '#56524e', font: { size: 10 } }, border: { display: false } },
-      y: { stacked: true, grid: { color: GRID }, ticks: { color: '#56524e', callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#56524e', font: { size: 10 } } }
+      x: { stacked: true, grid: { color: GRID }, ticks: { color: '#9A938A', font: { size: 10 } }, border: { display: false } },
+      y: { stacked: true, grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#9A938A', font: { size: 10 } } }
     }
   }
 });
-
-/* ── 15-18. SACE — Servizi Assicurativi del Commercio Estero ───── */
-const D_SACE = {"totals":{"esl_mld":76.619,"n_grants":11735,"n_bene":5525,"esl_green_mld":7.425,"pct_green":9.69},"top_bene":[{"cf":"00811720580","denom":"ENEL - SPA","esl_mld":12.0,"n":1,"regione":"Lazio","ateco":"M.70"},{"cf":"07973780013","denom":"FCA ITALY S.P.A., IN FORMA ESTESA FIAT CHRYSLER AUTOMOBILES ITALY S.P.A., E IN FORMA ABBREVIATA FIAT GROUP AUTOMOBILES S.P.A. E FIAT AUTO S.P.A.","esl_mld":6.3,"n":1,"regione":"Piemonte","ateco":"C.29"},{"cf":"00488410010","denom":"TELECOM ITALIA SPA O TIM S.P.A.","esl_mld":2.0,"n":1,"regione":"Lombardia","ateco":"J.61"},{"cf":"00397130584","denom":"FINCANTIERI S.P.A.","esl_mld":1.95,"n":2,"regione":"Friuli-Venezia Giulia","ateco":"C.30"},{"cf":"13271390158","denom":"SNAM  S.P.A.","esl_mld":1.8,"n":1,"regione":"Lombardia","ateco":"M.70"},{"cf":"00825790157","denom":"SAIPEM S.P.A.","esl_mld":1.239,"n":2,"regione":"Lombardia","ateco":"C.33"},{"cf":"06722600019","denom":"EDISON S.P.A.","esl_mld":1.0,"n":1,"regione":"Lombardia","ateco":"M.70"},{"cf":"00051570893","denom":"ITALIANA PETROLI S.P.A.","esl_mld":0.68,"n":2,"regione":"Lazio","ateco":"C.19"},{"cf":"00136440922","denom":"SARAS S.P.A. O IN FORMA ESTESA SARAS S.P.A. - RAFFINERIE SARDE","esl_mld":0.662,"n":2,"regione":"Sardegna","ateco":"C.19"},{"cf":"07673571001","denom":"\"MAIRE TECNIMONT S.P.A.\", IN FORMA ABBREVIATA \"MAIRE S.P.A.\"","esl_mld":0.555,"n":3,"regione":"Lazio","ateco":"K.64"},{"cf":"10354890963","denom":"ACCIAIERIE D'ITALIA S.P.A.","esl_mld":0.55,"n":2,"regione":"Lombardia","ateco":"C.24"},{"cf":"02545900108","denom":"\"COSTA CROCIERE S.P.A.\"","esl_mld":0.5,"n":1,"regione":"Liguria","ateco":"H.50"},{"cf":"02467550204","denom":"MARCEGAGLIA STEEL S.P.A.","esl_mld":0.474,"n":3,"regione":"Lombardia","ateco":"M.70"},{"cf":"04245520376","denom":"HERA S.P.A.","esl_mld":0.45,"n":1,"regione":"Emilia-Romagna","ateco":"E.36"},{"cf":"02858310218","denom":"ALPERIA SPA","esl_mld":0.44,"n":1,"regione":"Provincia Autonoma di Bolzano/Bozen","ateco":"M.70"}],"by_misura":[{"car":"16978","titolo":"Garanzia Italia","esl_mld":42.069,"n":6433},{"car":"24682","titolo":"Garanzia SupportItalia","esl_mld":29.407,"n":4256},{"car":"23404","titolo":"Garanzia SupportItalia","esl_mld":5.064,"n":982},{"car":"24677","titolo":"Riassicurazione Crediti Commerciali ex art. 35 DL 34 2020","esl_mld":0.071,"n":45},{"car":"24680","titolo":"Garanzia SupportItalia","esl_mld":0.008,"n":5},{"car":"24678","titolo":"Riassicurazione Caro Energia ex art. 8 DL 21 2022","esl_mld":0.0,"n":14}],"by_year":{"2021":{"esl_mld":31.024,"n":4215,"green_mld":2.135},"2022":{"esl_mld":16.281,"n":3219,"green_mld":3.159},"2023":{"esl_mld":26.88,"n":4239,"green_mld":1.756},"2024":{"esl_mld":2.433,"n":37,"green_mld":0.375},"2025":{"esl_mld":0.002,"n":21,"green_mld":0.0},"2026":{"esl_mld":0.0,"n":4,"green_mld":0.0}},"by_ateco":[{"ateco":"M.70","esl_mld":18.694,"n":212},{"ateco":"C.29","esl_mld":6.949,"n":150},{"ateco":"G.46","esl_mld":4.3,"n":1393},{"ateco":"C.10","esl_mld":3.231,"n":949},{"ateco":"D.35","esl_mld":3.133,"n":415},{"ateco":"G.47","esl_mld":2.633,"n":635},{"ateco":"C.30","esl_mld":2.536,"n":105},{"ateco":"C.28","esl_mld":2.349,"n":603},{"ateco":"C.24","esl_mld":2.305,"n":349},{"ateco":"C.19","esl_mld":2.141,"n":41}]};
-
-// KPI
-document.getElementById('sace-esl').textContent  = `€ ${D_SACE.totals.esl_mld.toFixed(1)}`;
-document.getElementById('sace-pct').textContent  = `miliardi · ${(D_SACE.totals.esl_mld/509.7*100).toFixed(1)} % del totale RNA`;
-document.getElementById('sace-n').textContent    = D_SACE.totals.n_grants.toLocaleString('it-IT');
-document.getElementById('sace-nbene').textContent= D_SACE.totals.n_bene.toLocaleString('it-IT');
-document.getElementById('sace-green').textContent= `${D_SACE.totals.pct_green.toFixed(1)} %`;
-document.getElementById('sace-green-sub').textContent = `€ ${D_SACE.totals.esl_green_mld.toFixed(2)} mld nel perimetro green`;
-
-// 15. Top beneficiari
-const sBene = D_SACE.top_bene.slice(0, 15);
-const shortDenom = s => {
-  s = s.replace(/^"|"$/g, '').replace(/, IN FORMA.*/i, '').replace(/ O IN FORMA.*/i, '');
-  return s.length > 32 ? s.slice(0, 30) + '…' : s;
-};
-horizBar('saceBeneChart',
-  sBene.map(b => shortDenom(b.denom)),
-  sBene.map(b => b.esl_mld),
-  CA,
-  c => `€ ${c.parsed.x.toFixed(3)} mld · ${sBene[c.dataIndex].ateco}`);
-
-// 16. By year
-const sYrs = Object.keys(D_SACE.by_year).sort();
-new Chart(document.getElementById('saceYearChart'), {
-  type: 'bar',
-  data: { labels: sYrs, datasets: [{
-    data: sYrs.map(y => D_SACE.by_year[y].esl_mld),
-    backgroundColor: sYrs.map(y => {
-      const v = D_SACE.by_year[y].esl_mld;
-      const t = Math.min(v / 31, 1);
-      return `rgba(200,150,46,${0.35 + 0.55 * t})`;
-    }),
-    borderRadius: 3
-  }] },
-  options: {
-    responsive: true, maintainAspectRatio: false, animation: { duration: 600 },
-    plugins: {
-      legend: { display: false },
-      tooltip: { callbacks: { label: c => `€ ${c.parsed.y.toFixed(2)} mld · ${D_SACE.by_year[c.label].n.toLocaleString('it-IT')} concessioni` } }
-    },
-    scales: {
-      x: { grid: { color: GRID }, ticks: { color: '#56524e', font: { size: 10 } }, border: { display: false } },
-      y: { grid: { color: GRID }, ticks: { color: '#56524e', callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#56524e', font: { size: 10 } } }
-    }
-  }
-});
-
-// 17. Misure CAR
-const sMs = D_SACE.by_misura.slice(0, 10);
-const sMsMax = sMs[0].esl_mld;
-const sMsEl = document.getElementById('sace-misura-list');
-sMs.forEach((m, i) => {
-  const pct = (m.esl_mld / sMsMax * 100).toFixed(1);
-  const li = document.createElement('li');
-  li.className = 'misura-item';
-  li.innerHTML = `<span class="m-rank">${i+1}</span>
-    <span class="m-name">${m.titolo || '(senza titolo)'} <span style="font-family:var(--mono);font-size:10px;color:var(--dim);">CAR ${m.car}</span></span>
-    <div class="m-bar-wrap"><div class="m-bar" style="width:0%;" data-w="${pct}"></div></div>
-    <span class="m-val">€ ${m.esl_mld.toFixed(2)}</span>`;
-  sMsEl.appendChild(li);
-});
-requestAnimationFrame(() => setTimeout(() =>
-  sMsEl.querySelectorAll('.m-bar').forEach(b => b.style.width = b.dataset.w + '%'), 250));
-
-// 18. ATECO sectors
-const ATECO_FULL = {
-  A:"Agricoltura", B:"Estrazione", C:"Manifatturiero", D:"Energia",
-  E:"Acqua/rifiuti", F:"Costruzioni", G:"Commercio", H:"Trasporti",
-  I:"Alloggio/ristorazione", J:"ICT", K:"Finanziario",
-  L:"Immobiliare", M:"Professionale", N:"Noleggio/supporto",
-  O:"PA", P:"Istruzione", Q:"Sanità", R:"Arte/sport", S:"Altri servizi"
-};
-const sAt = D_SACE.by_ateco.slice(0, 10).map(a => ({
-  ...a,
-  label: `${a.ateco} ${ATECO_FULL[a.ateco.split('.')[0]] || ''}`
-}));
-horizBar('saceAtecoChart',
-  sAt.map(a => a.label),
-  sAt.map(a => a.esl_mld),
-  CA,
-  c => `€ ${c.parsed.x.toFixed(2)} mld · ${sAt[c.dataIndex].n.toLocaleString('it-IT')} concessioni`);
 
 /* ── 19. SOE — Imprese a partecipazione statale (perimetro MEF) ── */
 const D_SOE = {"totals":{"n_soe":124,"esl_mld":27.084,"n_grants":2352,"pct_rna":5.31,"n_lvl1":30,"n_lvl2":84,"n_lvl3":10,"cdp_esl":9.743},"by_tramite":[{"tramite":"Diretta MEF","esl_mld":14.928,"n_firms":23,"n_grants":709},{"tramite":"Gruppo CDP","esl_mld":8.015,"n_firms":12,"n_grants":223},{"tramite":"Mista (MEF + CDP)","esl_mld":1.728,"n_firms":2,"n_grants":440},{"tramite":"Grandi gruppi (capofila)","esl_mld":2.412,"n_firms":82,"n_grants":949},{"tramite":"Altri Ministeri","esl_mld":0.001,"n_firms":5,"n_grants":31}],"top_bene":[{"denom":"Enel","denom_full":"ENEL - SPA","cf":"00811720580","esl_mld":12.0006,"n":7,"regione":"Lazio","ateco":"D.35","quota":"23,59%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"OPEN FIBER HOLDINGS","denom_full":"OPEN FIBER S.P.A.","cf":"09320630966","esl_mld":3.9841,"n":46,"regione":"Lombardia","ateco":"K.61","quota":"60%","via":"via CDP Equity","level":"III","tramite":"Gruppo CDP"},{"denom":"Stm Holding NV","denom_full":"\"STMICROELECTRONICS S.R.L.\"","cf":"09291380153","esl_mld":2.5984,"n":124,"regione":"Lombardia","ateco":"C.26","quota":"50%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"FINCANTIERI","denom_full":"FINCANTIERI S.P.A.","cf":"00397130584","esl_mld":1.9803,"n":50,"regione":"Friuli-Venezia Giulia","ateco":"N.72","quota":"71,32%","via":"via CDP Industria","level":"III","tramite":"Gruppo CDP"},{"denom":"SNAM","denom_full":"SNAM  S.P.A.","cf":"13271390158","esl_mld":1.8114,"n":8,"regione":"Lombardia","ateco":"F.43","quota":"31,35%","via":"via CDP Reti","level":"III","tramite":"Gruppo CDP"},{"denom":"SAIPEM","denom_full":"SAIPEM S.P.A.","cf":"00825790157","esl_mld":1.2408,"n":12,"regione":"Lombardia","ateco":"H.50","quota":"31,19%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Poste italiane","denom_full":"POSTE ITALIANE S.P.A.","cf":"97103880585","esl_mld":0.9965,"n":400,"regione":"Lazio","ateco":"D.35","quota":"29,26%","via":"I Livello — Mista MEF+CDP","level":"I","tramite":"Mista (MEF + CDP)"},{"denom":"ACCIAIERIE D'ITALIA HOLDING","denom_full":"ACCIAIERIE D'ITALIA S.P.A.","cf":"10354890963","esl_mld":0.8311,"n":27,"regione":"Lombardia","ateco":"C.24","quota":"38,1%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Eni","denom_full":"ENI S.P.A.","cf":"00484960588","esl_mld":0.7316,"n":40,"regione":"Lazio","ateco":"D.35","quota":"4,34%","via":"I Livello — Mista MEF+CDP","level":"I","tramite":"Mista (MEF + CDP)"},{"denom":"Leonardo","denom_full":"LEONARDO -  SOCIETA' PER AZIONI","cf":"00401990585","esl_mld":0.1894,"n":116,"regione":"Lazio","ateco":"C.33","quota":"30,20%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ANSALDO ENERGIA","denom_full":"\"ANSALDO ENERGIA S.P.A.\"","cf":"00734630155","esl_mld":0.1863,"n":21,"regione":"Liguria","ateco":"C.28","quota":"88,29%","via":"via CDP Equity","level":"III","tramite":"Gruppo CDP"},{"denom":"Italia Trasporto Aereo","denom_full":"ITALIA TRASPORTO AEREO S.P.A.","cf":"15907661001","esl_mld":0.0915,"n":28,"regione":"Lazio","ateco":"H.51","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"VERSALIS","denom_full":"VERSALIS S.P.A.","cf":"03823300821","esl_mld":0.0818,"n":30,"regione":"Lombardia","ateco":"C.20","quota":"100%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"HOTELTURIST","denom_full":"HOTELTURIST S.P.A.","cf":"01620970903","esl_mld":0.0457,"n":25,"regione":"Veneto","ateco":"N.79","quota":"45,95%","via":"via CDP Equity","level":"III","tramite":"Gruppo CDP"},{"denom":"RAI CINEMA","denom_full":"RAI CINEMA S.P.A.","cf":"05895331006","esl_mld":0.042,"n":153,"regione":"Lazio","ateco":"J.59","quota":"100%","via":"via RAI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"TITAGARH FIREMA","denom_full":"TITAGARH FIREMA S.P.A.","cf":"09135960962","esl_mld":0.0256,"n":22,"regione":"Campania","ateco":"C.30","quota":"30,3%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Banca Monte dei Paschi di Siena","denom_full":"BANCA MONTE DEI PASCHI DI SIENA S.P.A.","cf":"00884060526","esl_mld":0.0244,"n":173,"regione":"Toscana","ateco":"K.64","quota":"64,23%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ENEL GREEN POWER","denom_full":"ENEL GREEN POWER S.P.A.","cf":"10236451000","esl_mld":0.0241,"n":46,"regione":"Lazio","ateco":"N.70","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"AVIO","denom_full":"AVIO S.P.A.","cf":"09105940960","esl_mld":0.0165,"n":42,"regione":"Lazio","ateco":"C.30","quota":"28,61%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"G.E.M. ELETTRONICA","denom_full":"G.E.M. ELETTRONICA S.R.L.","cf":"00360680441","esl_mld":0.0159,"n":27,"regione":"Marche","ateco":"C.26","quota":"30%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"BTX ITALIAN RETAIL AND BRANDS","denom_full":"BTX ITALIAN RETAIL AND BRANDS S.P.A. IN LIQUIDAZIONE","cf":"12148170967","esl_mld":0.0157,"n":7,"regione":"Piemonte","ateco":"G.47","quota":"48,72%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"REITHERA","denom_full":"REITHERA S.R.L.","cf":"05205491219","esl_mld":0.0155,"n":35,"regione":"Lazio","ateco":"C.21","quota":"27%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"SDA EXPRESS COURIER","denom_full":"SDA Express Courier","cf":"02335990541","esl_mld":0.0131,"n":1,"regione":"Campania","ateco":"H.53","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"LNG SHIPPING","denom_full":"LNG SHIPPING S.P.A.","cf":"03224180962","esl_mld":0.0121,"n":3,"regione":"Lombardia","ateco":"H.50","quota":"100%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"NICHE FUSINA ROLLED PRODUCTS","denom_full":"NICHE FUSINA ROLLED PRODUCTS S.R.L.","cf":"11782080961","esl_mld":0.008,"n":8,"regione":"Veneto","ateco":"C.24","quota":"100%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"CERAMICA DOLOMITE","denom_full":"CERAMICA DOLOMITE S.P.A.","cf":"05306030262","esl_mld":0.0079,"n":6,"regione":"Veneto","ateco":"C.23","quota":"46,67%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Ram","denom_full":"RAM S.R.L.","cf":"01111270888","esl_mld":0.0073,"n":77,"regione":"Sicilia","ateco":"G.46","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"CORNELIANI","denom_full":"CORNELIANI S.P.A.","cf":"11762610969","esl_mld":0.0065,"n":9,"regione":"Lombardia","ateco":"C.14","quota":"48,15%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"SICAMB","denom_full":"SICAMB - S.P.A.","cf":"02073250595","esl_mld":0.0058,"n":16,"regione":"Lazio","ateco":"C.30","quota":"30,3%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"SACE BT","denom_full":"SACE BT S.P.A.","cf":"08040071006","esl_mld":0.0056,"n":21,"regione":"Lazio","ateco":"L.65","quota":"100%","via":"via SACE","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"TERNA - RETE ELETTRICA NAZIONALE","denom_full":"\"TERNA - RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI\" (IN FORMA ABBREVIATA \"TERNA S.P.A.\")","cf":"05779661007","esl_mld":0.0051,"n":9,"regione":"Lazio","ateco":"A.01","quota":"29,85%","via":"via CDP Reti","level":"III","tramite":"Gruppo CDP"},{"denom":"INTERPORTO TOSCANO A. VESPUCCI LIVORNO G","denom_full":"INTERPORTO TOSCANO  A. VESPUCCI SPA  LIVORNO - GUASTICCE","cf":"00882050495","esl_mld":0.0048,"n":14,"regione":"Toscana","ateco":"H.52","quota":"31,48%","via":"via AMCO","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Eutalia","denom_full":"EUTALIA S.P.A.","cf":"07444831007","esl_mld":0.0042,"n":4,"regione":"Lazio","ateco":"O.82","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"SERAM","denom_full":"SERAM - SOCIETA' PER AZIONI","cf":"01207690585","esl_mld":0.004,"n":8,"regione":"Lazio","ateco":"H.52","quota":"25%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Gse","denom_full":"GSE S.R.L.","cf":"03708190248","esl_mld":0.0035,"n":61,"regione":"Veneto","ateco":"G.46","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"MARCO POLO","denom_full":"MARCO POLO S.R.L.","cf":"02166140612","esl_mld":0.0034,"n":48,"regione":"Campania","ateco":"G.46","quota":"32,89%","via":"via EUR","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"TELESPAZIO","denom_full":"TELESPAZIO S.P.A.","cf":"01366520284","esl_mld":0.003,"n":19,"regione":"Campania","ateco":"J.61","quota":"67%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ELETTRONICA","denom_full":"ELETTRONICA - SOCIETA PER AZIONI","cf":"00421830589","esl_mld":0.0028,"n":7,"regione":"Lazio","ateco":"N.72","quota":"31,33%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"TEKLA","denom_full":"TEKLA S.R.L.","cf":"03530070659","esl_mld":0.0028,"n":49,"regione":"Campania","ateco":"C.33","quota":"26,33%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"TRENITALIA","denom_full":"TRENITALIA S.P.A.","cf":"05403151003","esl_mld":0.0027,"n":8,"regione":"Lazio","ateco":"N.72","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ANAS","denom_full":"ANAS - SOCIETA' PER AZIONI","cf":"80208450587","esl_mld":0.0023,"n":10,"regione":"Lazio","ateco":"M.72","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Ferrovie dello Stato Italiane","denom_full":"FERROVIE DELLO STATO ITALIANE S.P.A.","cf":"06359501001","esl_mld":0.0022,"n":2,"regione":"Lazio","ateco":"M.72","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ALEA","denom_full":"ALEA S.R.L.","cf":"01636650531","esl_mld":0.0018,"n":59,"regione":"Toscana","ateco":"F.42","quota":"69,97%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Eur","denom_full":"EUR S.P.A.","cf":"80045870583","esl_mld":0.0018,"n":16,"regione":"Lazio","ateco":"M.68","quota":"90%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"RAI WAY","denom_full":"RAI WAY S.P.A.","cf":"05820021003","esl_mld":0.0017,"n":6,"regione":"Marche","ateco":"G.47","quota":"65,07%","via":"via RAI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Enav","denom_full":"ENAV S.P.A.","cf":"97016000586","esl_mld":0.0017,"n":8,"regione":"Lazio","ateco":"H.52","quota":"53,28%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ALFIERE","denom_full":"ALFIERE S.R.L.","cf":"01245780398","esl_mld":0.0017,"n":47,"regione":"Emilia-Romagna","ateco":"N.77","quota":"100%","via":"via CDP Immobiliare","level":"III","tramite":"Gruppo CDP"},{"denom":"ENEL X","denom_full":"ENEL X S.R.L.","cf":"09945270966","esl_mld":0.0016,"n":12,"regione":"Lazio","ateco":"N.70","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ENI REWIND","denom_full":"ENI REWIND S.P.A.","cf":"09702540155","esl_mld":0.0015,"n":5,"regione":"Puglia","ateco":"N.72","quota":"100%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ENEL GRIDS","denom_full":"ENEL GRIDS S.R.L.","cf":"07019511000","esl_mld":0.0012,"n":7,"regione":"Lazio","ateco":"A.01","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"LEONARDO GLOBAL SOLUTIONS","denom_full":"LEONARDO GLOBAL SOLUTIONS SPA","cf":"08436391000","esl_mld":0.0012,"n":5,"regione":"Lazio","ateco":"L.68","quota":"100%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"SITA","denom_full":"SITA SRL","cf":"03118190580","esl_mld":0.001,"n":33,"regione":"Abruzzo","ateco":"I.55","quota":"55%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ENEL ITALIA","denom_full":"ENEL ITALIA S.P.A.","cf":"06377691008","esl_mld":0.0009,"n":23,"regione":"Lazio","ateco":"D.35","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ITALFERR","denom_full":"ITALFERR S.P.A.","cf":"06770620588","esl_mld":0.0008,"n":4,"regione":"Lazio","ateco":"M.72","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Sport e salute","denom_full":"SPORT E SALUTE S.P.A.","cf":"07207761003","esl_mld":0.0008,"n":23,"regione":"Lazio","ateco":"S.93","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"SACE","denom_full":"SACE S.R.L.","cf":"08240040157","esl_mld":0.0008,"n":10,"regione":"Lombardia","ateco":"G.46","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"FLOATERS","denom_full":"FLOATERS","cf":"08440280967","esl_mld":0.0007,"n":4,"regione":"Lombardia","ateco":"B.09","quota":"100%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"FS SISTEMI URBANI","denom_full":"FS SISTEMI URBANI S.P.A.","cf":"06356181005","esl_mld":0.0007,"n":3,"regione":"Lazio","ateco":"M.72","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"IMMOBILIARE NOVOLI","denom_full":"IMMOBILIARE NOVOLI S.P.A.","cf":"03690040013","esl_mld":0.0006,"n":5,"regione":"Toscana","ateco":"L.68","quota":"50%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"POSTEPAY","denom_full":"POSTEPAY S.P.A.","cf":"06874351007","esl_mld":0.0005,"n":2,"regione":"Lazio","ateco":"J.61","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Anpal Servizi","denom_full":"ANPAL SERVIZI SPA","cf":"01530510542","esl_mld":0.0005,"n":5,"regione":"Lazio","ateco":"N.82","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ALES - ARTE LAVORO E SERVIZI","denom_full":"ALES - ARTE LAVORO E SERVIZI S.P.A.","cf":"05656701009","esl_mld":0.0005,"n":7,"regione":"Piemonte","ateco":"R.91","quota":"100%","via":"Min. Cultura","level":"I","tramite":"Altri Ministeri"},{"denom":"IDS AIRNAV","denom_full":"IDS AIRNAV S.R.L.","cf":"02338300508","esl_mld":0.0004,"n":5,"regione":"Lazio","ateco":"K.62","quota":"100%","via":"via ENAV","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"SENNDER ITALIA","denom_full":"SENNDER ITALIA S.R.L.","cf":"10933700964","esl_mld":0.0004,"n":22,"regione":"Lombardia","ateco":"K.62","quota":"65%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"FERROVIE APPULO LUCANE","denom_full":"FERROVIE APPULO LUCANE SRL","cf":"05538100727","esl_mld":0.0004,"n":4,"regione":"Puglia","ateco":"H.52","quota":"100%","via":"Min. Infrastrutture (MIT)","level":"I","tramite":"Altri Ministeri"},{"denom":"ENEL GLOBAL SERVICES","denom_full":"ENEL GLOBAL SERVICES S.R.L.","cf":"15416261004","esl_mld":0.0003,"n":6,"regione":"Lazio","ateco":"K.62","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"FSTECHNOLOGY","denom_full":"FSTECHNOLOGY S.P.A.","cf":"15032391003","esl_mld":0.0003,"n":2,"regione":"Lazio","ateco":"M.72","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Sogei","denom_full":"SOGEI SRL","cf":"11883811009","esl_mld":0.0003,"n":13,"regione":"Lazio","ateco":"L.68","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ITALIA TURISMO","denom_full":"ITALIA TURISMO S.P.A.","cf":"05711140581","esl_mld":0.0003,"n":3,"regione":"Lazio","ateco":"I.55","quota":"100%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"POSTEL","denom_full":"POSTEL - S.P.A.","cf":"04839740489","esl_mld":0.0003,"n":5,"regione":"Lazio","ateco":"C.18","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Consip","denom_full":"\"CONSIP S.P.A.\"","cf":"05359681003","esl_mld":0.0002,"n":7,"regione":"Lazio","ateco":"K.62","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"Cdp","denom_full":"CDP S.R.L.","cf":"03829041205","esl_mld":0.0002,"n":8,"regione":"Emilia-Romagna","ateco":"G.46","quota":"82,77%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ENEL GLOBAL TRADING","denom_full":"ENEL GLOBAL TRADING S.P.A.","cf":"05918271007","esl_mld":0.0002,"n":6,"regione":"Lazio","ateco":"D.35","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"UNIRELAB","denom_full":"UNIRELAB S.R.L.","cf":"07535401009","esl_mld":0.0002,"n":5,"regione":"Lazio","ateco":"Q.86","quota":"100%","via":"Min. Agricoltura","level":"I","tramite":"Altri Ministeri"},{"denom":"AMCO","denom_full":"AMCO S.R.L.","cf":"01202350029","esl_mld":0.0001,"n":7,"regione":"Piemonte","ateco":"C.28","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"POSTE AIR CARGO","denom_full":"POSTE AIR CARGO S.R.L.","cf":"06287590159","esl_mld":0.0001,"n":3,"regione":"Lazio","ateco":"H.51","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"EUROPA GESTIONI IMMOBILIARI","denom_full":"\"EUROPA GESTIONI IMMOBILIARI - SOCIETA' PER AZIONI\"","cf":"03027410152","esl_mld":0.0001,"n":5,"regione":"Lazio","ateco":"M.68","quota":"55%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"PagoPa","denom_full":"PAGOPA S.P.A.","cf":"15376371009","esl_mld":0.0001,"n":6,"regione":"Lazio","ateco":"K.62","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"D-FLIGHT","denom_full":"D- FLIGHT S.P.A.","cf":"14996981008","esl_mld":0.0001,"n":1,"regione":"Lazio","ateco":"H.52","quota":"60%","via":"via ENAV","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"DIFESA SERVIZI","denom_full":"DIFESA SERVIZI S.P.A.","cf":"11345641002","esl_mld":0.0001,"n":2,"regione":"Lazio","ateco":"M.70","quota":"100%","via":"Min. Difesa","level":"I","tramite":"Altri Ministeri"},{"denom":"ROTORSIM","denom_full":"ROTORSIM SRL","cf":"02428340026","esl_mld":0.0001,"n":2,"regione":"Lombardia","ateco":"H.52","quota":"50%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"AUDITEL","denom_full":"AUDITEL S.R.L.","cf":"07483650151","esl_mld":0.0001,"n":17,"regione":"Lombardia","ateco":"O.82","quota":"33%","via":"via RAI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"RAI PUBBLICITA'","denom_full":"RAI PUBBLICITA' S.P.A.","cf":"00471300012","esl_mld":0.0001,"n":3,"regione":"Piemonte","ateco":"M.73","quota":"100%","via":"via RAI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"FERSERVIZI","denom_full":"FERSERVIZI S.P.A.","cf":"04207001001","esl_mld":0.0001,"n":10,"regione":"Lazio","ateco":"M.69","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"RAI COM","denom_full":"RAI COM S.P.A.","cf":"12865250158","esl_mld":0.0001,"n":1,"regione":"Lazio","ateco":"J.59","quota":"100%","via":"via RAI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"CANEPA","denom_full":"CANEPA - S.R.L.","cf":"00981560105","esl_mld":0.0001,"n":11,"regione":"Liguria","ateco":"F.43","quota":"30%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"POSTE WELFARE SERVIZI","denom_full":"POSTE WELFARE SERVIZI S.R.L.","cf":"08516940585","esl_mld":0.0001,"n":1,"regione":"Lazio","ateco":"J.62","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"FIDI TOSCANA","denom_full":"FIDI TOSCANA - S.P.A.","cf":"01062640485","esl_mld":0.0001,"n":2,"regione":"Toscana","ateco":"K.64","quota":"27,46%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"LEONARDO CAE ADVANCED JET TRAINING","denom_full":"LEONARDO CAE ADVANCED JET TRAINING S.R.L.","cf":"03901310924","esl_mld":0.0001,"n":2,"regione":"Sardegna","ateco":"C.33","quota":"50%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"LARIMART","denom_full":"LARIMART S.P.A.","cf":"00400420584","esl_mld":0.0001,"n":1,"regione":"Lazio","ateco":"C.26","quota":"60%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Infrastrutture Milano Cortina 2020-2026","denom_full":"SOCIETA' INFRASTRUTTURE MILANO CORTINA 2020-2026 S.P.A.","cf":"16406341004","esl_mld":0.0001,"n":5,"regione":"Lazio","ateco":"F.42","quota":"35%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"POSTE VITA","denom_full":"POSTE VITA S.P.A.","cf":"07066630638","esl_mld":0.0001,"n":3,"regione":"Lazio","ateco":"L.65","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ITSART","denom_full":"ITSART S.P.A. IN LIQUIDAZIONE","cf":"11513240967","esl_mld":0.0001,"n":4,"regione":"Lombardia","ateco":"J.59","quota":"51%","via":"via CDP","level":"II","tramite":"Gruppo CDP"},{"denom":"MLK DELIVERIES","denom_full":"MLK DELIVERIES S.P.A.","cf":"11224520962","esl_mld":0.0,"n":6,"regione":"Lombardia","ateco":"H.52","quota":"70%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"POLO STRATEGICO NAZIONALE","denom_full":"POLO STRATEGICO NAZIONALE S.P.A.","cf":"16825251008","esl_mld":0.0,"n":1,"regione":"Lazio","ateco":"J.63","quota":"25%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"MAGAZZINI GENERALI FIDUCIARI DI MANTOVA","denom_full":"MAGAZZINI GENERALI FIDUCIARI DI MANTOVA - SOCIETA' PER AZIONI","cf":"00153700208","esl_mld":0.0,"n":3,"regione":"Lombardia","ateco":"H.52","quota":"100%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ENIPOWER","denom_full":"ENIPOWER SPA","cf":"12958270154","esl_mld":0.0,"n":1,"regione":"Lombardia","ateco":"D.35","quota":"100%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ENEL X WAY","denom_full":"ENEL X WAY S.R.L.","cf":"16645661006","esl_mld":0.0,"n":3,"regione":"Lazio","ateco":"H.52","quota":"100%","via":"via ENEL","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"FINTECNA","denom_full":"FINTECNA S.R.L.","cf":"02741550756","esl_mld":0.0,"n":10,"regione":"Puglia","ateco":"N.71","quota":"100%","via":"via CDP","level":"II","tramite":"Gruppo CDP"},{"denom":"NEXIVE NETWORK","denom_full":"NEXIVE NETWORK S.R.L.","cf":"11261130964","esl_mld":0.0,"n":3,"regione":"Lombardia","ateco":"H.53","quota":"100%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"CONSORZIO LOGISTICA PACCHI","denom_full":"CONSORZIO LOGISTICA PACCHI S.C.P.A.","cf":"06112461006","esl_mld":0.0,"n":1,"regione":"Lazio","ateco":"H.52","quota":"51%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"BUONITALIA","denom_full":"BUONITALIA SRL","cf":"01798470199","esl_mld":0.0,"n":13,"regione":"Lombardia","ateco":"G.47","quota":"70%","via":"Min. Agricoltura","level":"I","tramite":"Altri Ministeri"},{"denom":"BUSITALIA SITA NORD","denom_full":"BUSITALIA - SITA NORD S.R.L.","cf":"06473721006","esl_mld":0.0,"n":4,"regione":"Toscana","ateco":"H.49","quota":"100%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ECOFUEL","denom_full":"ECOFUEL S.R.L.","cf":"02468831207","esl_mld":0.0,"n":3,"regione":"Emilia-Romagna","ateco":"G.47","quota":"100%","via":"via ENI","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Sogesid","denom_full":"SOGESID S.P.A.","cf":"04681091007","esl_mld":0.0,"n":3,"regione":"Lazio","ateco":"E.36","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"GREENIT","denom_full":"GREENIT S.R.L.","cf":"04164520266","esl_mld":0.0,"n":1,"regione":"Veneto","ateco":"F.41","quota":"49%","via":"via CDP Equity","level":"III","tramite":"Gruppo CDP"},{"denom":"ITALGAS","denom_full":"ITALGAS S.P.A.","cf":"09540420966","esl_mld":0.0,"n":1,"regione":"Lombardia","ateco":"M.70","quota":"26%","via":"via CDP Reti","level":"III","tramite":"Gruppo CDP"},{"denom":"MONTE PASCHI FIDUCIARIA","denom_full":"MONTE PASCHI FIDUCIARIA SPA","cf":"00788520013","esl_mld":0.0,"n":1,"regione":"Toscana","ateco":"K.66","quota":"100%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Equitalia giustizia","denom_full":"EQUITALIA GIUSTIZIA S.P.A.","cf":"09982061005","esl_mld":0.0,"n":2,"regione":"Lazio","ateco":"P.84","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"ITALCERTIFER","denom_full":"ITALCERTIFER SPA","cf":"05127870482","esl_mld":0.0,"n":1,"regione":"Toscana","ateco":"M.71","quota":"55,67%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"AGILEPOWER","denom_full":"AGILEPOWER S.R.L.","cf":"02729580189","esl_mld":0.0,"n":3,"regione":"Lombardia","ateco":"M.70","quota":"70%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"G.IMM.ASTOR","denom_full":"G.IMM.ASTOR SRL","cf":"00339490757","esl_mld":0.0,"n":1,"regione":"Puglia","ateco":"L.68","quota":"52%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"Consap","denom_full":"CONSAP S.R.L.","cf":"05888491213","esl_mld":0.0,"n":4,"regione":"Campania","ateco":"F.41","quota":"100%","via":"I Livello — Diretta MEF","level":"I","tramite":"Diretta MEF"},{"denom":"NEXIVE","denom_full":"NEXIVE S.C.A.R.L.","cf":"07868190963","esl_mld":0.0,"n":1,"regione":"Lombardia","ateco":"H.53","quota":"82,14%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"TOSCANA LIFE SCIENCES SVILUPPO","denom_full":"TOSCANA LIFE SCIENCES SVILUPPO S.R.L.","cf":"01519900524","esl_mld":0.0,"n":2,"regione":"Toscana","ateco":"M.72","quota":"30%","via":"via Invitalia","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"ORIZZONTE - SISTEMI NAVALI","denom_full":"ORIZZONTE - SISTEMI NAVALI S.P.A.","cf":"04764891000","esl_mld":0.0,"n":1,"regione":"Liguria","ateco":"C.25","quota":"49%","via":"via Leonardo","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"M.T. MANIFATTURA TABACCHI","denom_full":"M.T. - MANIFATTURA TABACCHI S.P.A.","cf":"08613251001","esl_mld":0.0,"n":1,"regione":"Toscana","ateco":"L.68","quota":"40%","via":"via CDP Immobiliare","level":"III","tramite":"Gruppo CDP"},{"denom":"GRANDI STAZIONI IMMOBILIARE","denom_full":"GRANDI STAZIONI IMMOBILIARE S.P.A.","cf":"13925521000","esl_mld":0.0,"n":1,"regione":"Lazio","ateco":"L.68","quota":"60%","via":"via FS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"PARCO SPORTIVO FORO ITALICO S.s.d.a.r.l.","denom_full":"PARCO SPORTIVO FORO ITALICO SSDARL","cf":"08584251006","esl_mld":0.0,"n":1,"regione":"Lazio","ateco":"R.93","quota":"100%","via":"via Sport e Salute","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"CONSORZIO PER I SERVIZI DI TELEFONIA MOB","denom_full":"\"CONSORZIO PER I SERVIZI DI TELEFONIA MOBILE S.C.P.A.\"","cf":"09764231008","esl_mld":0.0,"n":1,"regione":"Lazio","ateco":"J.61","quota":"51%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"PATENTIVIAPOSTE","denom_full":"PATENTIVIAPOSTE S.C.P.A.","cf":"12157551008","esl_mld":0.0,"n":1,"regione":"Lazio","ateco":"H.53","quota":"69,65%","via":"via Poste","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"MPS COVERED BOND 2","denom_full":"MPS COVERED BOND 2 S.R.L.","cf":"04508680263","esl_mld":0.0,"n":1,"regione":"Veneto","ateco":"K.64","quota":"90%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"MPS COVERED BOND","denom_full":"MPS COVERED BOND S.R.L.","cf":"04323680266","esl_mld":0.0,"n":1,"regione":"Veneto","ateco":"K.64","quota":"90%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"},{"denom":"CIRENE FINANCE","denom_full":"CIRENE FINANCE S.R.L.","cf":"03991500269","esl_mld":0.0,"n":1,"regione":"Veneto","ateco":"K.64","quota":"60%","via":"via MPS","level":"II","tramite":"Grandi gruppi (capofila)"}]};
@@ -1608,13 +1564,13 @@ document.getElementById('soe-cdp-sub').textContent= `€ ${D_SOE.totals.cdp_esl.
 
 // palette per bucket
 const SOE_BUCKETS = [
-  {key:'Diretta MEF',              label:'Diretta MEF / Tesoro',          color:'rgba(200,150,46,.80)'},
-  {key:'Gruppo CDP',               label:'Gruppo CDP (Equity/Reti/Ind.)', color:'rgba(90,143,130,.82)'},
-  {key:'Mista (MEF + CDP)',        label:'Mista MEF + CDP (ENI/Poste)',   color:'rgba(64,112,100,.80)'},
-  {key:'Grandi gruppi (capofila)', label:'Controllate dei grandi gruppi', color:'rgba(110,144,170,.74)'},
-  {key:'Altri Ministeri',          label:'Altri Ministeri',               color:'rgba(140,110,80,.70)'},
+  {key:'Diretta MEF',              label:'Diretta MEF / Tesoro',          color:'rgba(31,86,115,.80)'},
+  {key:'Gruppo CDP',               label:'Gruppo CDP (Equity/Reti/Ind.)', color:'rgba(78,138,107,.82)'},
+  {key:'Mista (MEF + CDP)',        label:'Mista MEF + CDP (ENI/Poste)',   color:'rgba(46,100,78,.80)'},
+  {key:'Grandi gruppi (capofila)', label:'Controllate dei grandi gruppi', color:'rgba(127,151,166,.74)'},
+  {key:'Altri Ministeri',          label:'Altri Ministeri',               color:'rgba(192,98,46,.70)'},
 ];
-const SOE_COL = k => (SOE_BUCKETS.find(b=>b.key===k)||{}).color || 'rgba(86,82,78,.7)';
+const SOE_COL = k => (SOE_BUCKETS.find(b=>b.key===k)||{}).color || 'rgba(150,144,134,.7)';
 
 // 19a. Top 15 beneficiari
 const soeTop = D_SOE.top_bene.slice(0, 15);
@@ -1622,7 +1578,36 @@ horizBar('soeBeneChart',
   soeTop.map(b => b.denom),
   soeTop.map(b => b.esl_mld),
   CA,
-  c => { const b = soeTop[c.dataIndex]; return `€ ${b.esl_mld.toFixed(3)} mld · ${b.regione} · ${b.via}`; });
+  c => { const b = soeTop[c.dataIndex]; return `€ ${b.esl_mld.toFixed(3)} mld · ${b.regione} · ${b.via}`; },
+  idx => drillSOE(soeTop[idx]));
+
+// SOE drill-down: click a top bar → year-by-year ESL for that firm (top-8 have year data)
+function drillSOE(b) {
+  const fy = D_SOE_DIMS.firm;
+  const norm = s => (s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const nb = norm(b.denom);
+  const j = fy.firms_clean.findIndex(fc => { const n = norm(fc); return n === nb || nb.includes(n) || n.includes(nb); });
+  const panel = document.getElementById('soe-drill');
+  const head = `<div class="drill-head"><span>Dettaglio · <b>${b.denom}</b> — € ${b.esl_mld.toFixed(3)} mld · ${b.via}${b.quota ? ' · '+b.quota : ''}</span><button id="drill-x" aria-label="Chiudi">✕</button></div>`;
+  if (j < 0) {
+    panel.innerHTML = head + `<p class="note" style="margin:2px 0 0;">Ripartizione annuale disponibile solo per le prime 8 partecipate per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr>. Questa impresa riceve € ${b.esl_mld.toFixed(3)} mld in ${b.n.toLocaleString('it-IT')} concessioni (regione: ${b.regione}, ATECO ${b.ateco}).</p>`;
+  } else {
+    const key = fy.firms[j], ys = fy.years;
+    panel.innerHTML = head + `<div class="card-sub" style="margin-bottom:8px;"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> per anno di concessione · mld €</div><div class="chart-h" style="height:200px;"><canvas id="drillCanvas"></canvas></div>`;
+    if (window._drill) window._drill.destroy();
+    window._drill = new Chart(document.getElementById('drillCanvas'), {
+      type: 'bar',
+      data: { labels: ys.map(y => y === '2026' ? "'26*" : y), datasets: [{ data: ys.map(y => fy.by_year[y][key] || 0), backgroundColor: 'rgba(31,86,115,.78)', borderRadius: 3 }] },
+      options: { responsive: true, maintainAspectRatio: false, animation: { duration: 450 },
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `€ ${c.parsed.y.toFixed(3)} mld` } } },
+        scales: { x: { grid: { color: GRID }, ticks: { color: '#9A938A', font: { size: 10 } }, border: { display: false } },
+          y: { grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => `€${v}` }, border: { display: false } } } }
+    });
+  }
+  panel.classList.add('show');
+  document.getElementById('drill-x').onclick = () => { panel.classList.remove('show'); if (window._drill) { window._drill.destroy(); window._drill = null; } };
+  panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
 
 // 19b. Catena di controllo (bucket)
 const tramData = D_SOE.by_tramite.slice().sort((a,b)=>b.esl_mld-a.esl_mld);
@@ -1633,8 +1618,8 @@ new Chart(document.getElementById('soeTramChart'), {
   options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, animation: { duration: 600 },
     plugins: { legend: { display: false },
       tooltip: { callbacks: { label: c => { const t = tramData[c.dataIndex]; return `€ ${t.esl_mld.toFixed(2)} mld · ${t.n_firms} imprese · ${t.n_grants.toLocaleString('it-IT')} concessioni`; } } } },
-    scales: { x: { grid: { color: GRID }, ticks: { color: '#56524e', font: { size: 10 }, callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#56524e', font: { size: 10 } } },
-              y: { grid: { display: false }, ticks: { color: '#8a8580', font: { size: 11 } }, border: { display: false } } } }
+    scales: { x: { grid: { color: GRID }, ticks: { color: '#9A938A', font: { size: 10 }, callback: v => `€${v}` }, border: { display: false }, title: { display: true, text: 'mld €', color: '#9A938A', font: { size: 10 } } },
+              y: { grid: { display: false }, ticks: { color: '#56524C', font: { size: 11 } }, border: { display: false } } } }
 });
 
 // shared stacked-bar builder over years
@@ -1644,11 +1629,11 @@ function soeStack(canvasId, years, segs, getVal, pct) {
     data: { labels: years.map(y => y === '2026' ? "'26*" : y),
       datasets: segs.map(s => ({ label: s.label, data: years.map(y => getVal(y, s)), backgroundColor: s.color, borderRadius: 2, stack: 's' })) },
     options: { responsive: true, maintainAspectRatio: false, animation: { duration: 600 },
-      plugins: { legend: { labels: { color: '#8a8580', font: { size: 10 }, padding: 9, boxWidth: 10, boxHeight: 10 } },
+      plugins: { legend: { labels: { color: '#56524C', font: { size: 10 }, padding: 9, boxWidth: 10, boxHeight: 10 } },
         tooltip: { callbacks: { label: c => `${c.dataset.label}: ${pct ? c.parsed.y.toFixed(1)+' %' : '€ '+c.parsed.y.toFixed(2)+' mld'}`,
           footer: pct ? undefined : items => `Totale: € ${items.reduce((s,i)=>s+i.parsed.y,0).toFixed(2)} mld` } } },
-      scales: { x: { stacked: true, grid: { color: GRID }, ticks: { color: '#56524e', font: { size: 10 } }, border: { display: false } },
-        y: { stacked: true, max: pct ? 100 : undefined, grid: { color: GRID }, ticks: { color: '#56524e', callback: v => pct ? v+'%' : `€${v}` }, border: { display: false }, title: { display: !pct, text: 'mld €', color: '#56524e', font: { size: 10 } } } } }
+      scales: { x: { stacked: true, grid: { color: GRID }, ticks: { color: '#9A938A', font: { size: 10 } }, border: { display: false } },
+        y: { stacked: true, max: pct ? 100 : undefined, grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => pct ? v+'%' : `€${v}` }, border: { display: false }, title: { display: !pct, text: 'mld €', color: '#9A938A', font: { size: 10 } } } } }
   });
 }
 
@@ -1666,31 +1651,31 @@ soeStack('soeEvolPctChart', SOE_Y_PCT, segTram, (y,s) => {
 
 // 19e. Evoluzione per singola impresa (top 8 + Altre)
 const FY = D_SOE_DIMS.firm;
-const firmPal = ['rgba(200,150,46,.82)','rgba(90,143,130,.82)','rgba(110,144,170,.78)','rgba(224,184,74,.7)','rgba(122,170,156,.7)','rgba(140,110,80,.72)','rgba(150,130,170,.66)','rgba(180,90,70,.6)'];
+const firmPal = ['rgba(31,86,115,.82)','rgba(78,138,107,.82)','rgba(127,151,166,.78)','rgba(74,128,166,.7)','rgba(120,165,140,.7)','rgba(192,98,46,.72)','rgba(123,90,166,.66)','rgba(166,58,80,.6)'];
 const segFirm = FY.firms.map((f,i)=>({label:FY.firms_clean[i], color:firmPal[i%firmPal.length], key:f}))
-  .concat([{label:'Altre partecipate', color:'rgba(86,82,78,.6)', key:'__other__'}]);
+  .concat([{label:'Altre partecipate', color:'rgba(150,144,134,.6)', key:'__other__'}]);
 soeStack('soeFirmChart', FY.years, segFirm, (y,s) => s.key==='__other__' ? (FY.other_by_year[y]||0) : (FY.by_year[y][s.key]||0), false);
 
 // 19f. Evoluzione per base giuridica
 const LY = D_SOE_DIMS.legal;
 const segLegal = [
-  {label:'Quadro Ucraina (TCTF)', key:'UKRAINE_TF', color:'rgba(200,150,46,.80)'},
-  {label:'Quadro COVID-19',       key:'COVID_TF',   color:'rgba(224,184,74,.62)'},
-  {label:'GBER 651/2014',         key:'GBER',       color:'rgba(90,143,130,.78)'},
-  {label:'De minimis',            key:'DE_MINIMIS', color:'rgba(110,144,170,.72)'},
-  {label:'SIEG',                  key:'SIEG',       color:'rgba(140,110,80,.66)'},
-  {label:'Altri notificati',      key:'OTHER_NOTIFIED', color:'rgba(86,82,78,.6)'},
+  {label:'Quadro Ucraina (TCTF)', key:'UKRAINE_TF', color:'rgba(31,86,115,.80)'},
+  {label:'Quadro COVID-19',       key:'COVID_TF',   color:'rgba(74,128,166,.62)'},
+  {label:'GBER 651/2014',         key:'GBER',       color:'rgba(78,138,107,.78)'},
+  {label:'De minimis',            key:'DE_MINIMIS', color:'rgba(127,151,166,.72)'},
+  {label:'SIEG',                  key:'SIEG',       color:'rgba(192,98,46,.66)'},
+  {label:'Altri notificati',      key:'OTHER_NOTIFIED', color:'rgba(150,144,134,.6)'},
 ];
 soeStack('soeLegalChart', LY.years, segLegal, (y,s) => LY.by_year[y][s.key] || 0, false);
 
 // 19g. Evoluzione per strumento
 const IY = D_SOE_DIMS.instr;
 const segInstr = [
-  {label:'Garanzia',          key:'GUARANTEE',    color:'rgba(200,150,46,.80)'},
-  {label:'Sovvenzione',       key:'GRANT',        color:'rgba(90,143,130,.78)'},
-  {label:"Credito d'imposta", key:'TAX_CREDIT',   color:'rgba(110,144,170,.74)'},
-  {label:'Finanz. rischio',   key:'RISK_FINANCE', color:'rgba(140,110,80,.66)'},
-  {label:'Prestito',          key:'LOAN',         color:'rgba(86,82,78,.6)'},
+  {label:'Garanzia',          key:'GUARANTEE',    color:'rgba(31,86,115,.80)'},
+  {label:'Sovvenzione',       key:'GRANT',        color:'rgba(78,138,107,.78)'},
+  {label:"Credito d'imposta", key:'TAX_CREDIT',   color:'rgba(127,151,166,.74)'},
+  {label:'Finanz. rischio',   key:'RISK_FINANCE', color:'rgba(192,98,46,.66)'},
+  {label:'Prestito',          key:'LOAN',         color:'rgba(150,144,134,.6)'},
 ];
 soeStack('soeInstrChart', IY.years, segInstr, (y,s) => IY.by_year[y][s.key] || 0, false);
 
@@ -1705,7 +1690,7 @@ const geoN = D_SOE_GEO.slice().sort((a,b) => b.n_firms - a.n_firms);
 horizBar('soeGeoNChart',
   geoN.map(r => r.regione),
   geoN.map(r => r.n_firms),
-  (i,n) => `rgba(90,143,130,${Math.max(0.22, 0.82 - i*0.6/n)})`,
+  (i,n) => `rgba(78,138,107,${Math.max(0.22, 0.82 - i*0.6/n)})`,
   c => { const r = geoN[c.dataIndex]; return `${r.n_firms} imprese · € ${r.esl_mld.toFixed(2)} mld · ${r.n_grants.toLocaleString('it-IT')} concessioni`; });
 
 // 19i. Tabella completa
@@ -1726,6 +1711,77 @@ D_SOE.top_bene.forEach(r => {
   tbody.appendChild(tr);
 });
 
+/* ── SETTORI: macro-sector chart + ATECO list + Sankey ─────────── */
+const D_SECT = {"sect":[{"name":"Manifattura","esl":159.72,"crisis":114.8,"struct":44.91},{"name":"Commercio","esl":80.08,"crisis":69.36,"struct":10.72},{"name":"Servizi","esl":64.05,"crisis":51.99,"struct":12.05},{"name":"Costruzioni","esl":43.18,"crisis":32.08,"struct":11.11},{"name":"Energia","esl":36.88,"crisis":5.08,"struct":31.79},{"name":"Turismo","esl":35.48,"crisis":26.81,"struct":8.66},{"name":"Trasporti","esl":27.16,"crisis":16.04,"struct":11.12},{"name":"ICT/Media","esl":23.96,"crisis":9.23,"struct":14.73},{"name":"Altri","esl":23.76,"crisis":15.75,"struct":8.01},{"name":"Sanità","esl":9.13,"crisis":6.43,"struct":2.7},{"name":"Agricoltura","esl":6.35,"crisis":3.15,"struct":3.2}],"ateco":[{"div":"G.46","name":"Commercio all'ingrosso","esl":41.53},{"div":"D.35","name":"Energia elettrica e gas","esl":36.88},{"div":"G.47","name":"Commercio al dettaglio","esl":28.06},{"div":"C.25","name":"Prodotti in metallo","esl":23.27},{"div":"M.70","name":"Holding e direzione aziendale","esl":22.43},{"div":"I.56","name":"Ristorazione","esl":20.88},{"div":"F.41","name":"Costruzione di edifici","esl":20.34},{"div":"C.10","name":"Industrie alimentari","esl":18.82},{"div":"F.43","name":"Costruzioni specializzate","esl":16.5},{"div":"C.28","name":"Macchinari e apparecchi","esl":15.33},{"div":"I.55","name":"Alberghi e alloggio","esl":14.6},{"div":"H.49","name":"Trasporto terrestre","esl":13.62},{"div":"C.24","name":"Metallurgia","esl":11.01},{"div":"G.45","name":"Commercio autoveicoli","esl":10.48},{"div":"L.68","name":"Attività immobiliari","esl":10.16}]};
+const D_SANKEY = {"nodes":[{"name":"De minimis","col":0},{"name":"Prestito","col":1},{"name":"GBER","col":0},{"name":"Sovvenzione","col":1},{"name":"Quadro COVID","col":0},{"name":"Credito d'imposta","col":1},{"name":"Garanzia","col":1},{"name":"Altri notificati","col":0},{"name":"SIEG","col":0},{"name":"Finanz. rischio","col":1},{"name":"Quadro Ucraina","col":0},{"name":"Turismo","col":2},{"name":"Manifattura","col":2},{"name":"Altri","col":2},{"name":"Commercio","col":2},{"name":"Trasporti","col":2},{"name":"Costruzioni","col":2},{"name":"Sanità","col":2},{"name":"Servizi","col":2},{"name":"ICT/Media","col":2},{"name":"Agricoltura","col":2},{"name":"Energia","col":2}],"links":[{"source":0,"target":1,"value":1.39},{"source":2,"target":3,"value":34.27},{"source":0,"target":3,"value":16.16},{"source":4,"target":5,"value":22.06},{"source":0,"target":6,"value":10.25},{"source":7,"target":3,"value":47.03},{"source":4,"target":3,"value":25.78},{"source":2,"target":1,"value":1.22},{"source":8,"target":3,"value":2.91},{"source":0,"target":5,"value":4.75},{"source":0,"target":9,"value":1.26},{"source":4,"target":6,"value":221.71},{"source":2,"target":6,"value":1.42},{"source":10,"target":6,"value":60.53},{"source":2,"target":5,"value":17.64},{"source":7,"target":5,"value":20.16},{"source":4,"target":9,"value":6.44},{"source":4,"target":1,"value":1.39},{"source":10,"target":5,"value":11.05},{"source":10,"target":3,"value":1.7},{"source":1,"target":11,"value":0.54},{"source":3,"target":12,"value":26.56},{"source":3,"target":13,"value":8.81},{"source":3,"target":14,"value":7.41},{"source":3,"target":15,"value":7.01},{"source":5,"target":12,"value":24.96},{"source":5,"target":13,"value":4.57},{"source":5,"target":11,"value":8.36},{"source":5,"target":16,"value":6.26},{"source":5,"target":14,"value":9.59},{"source":5,"target":17,"value":2.36},{"source":5,"target":18,"value":6.32},{"source":5,"target":15,"value":6.84},{"source":5,"target":19,"value":6.11},{"source":3,"target":18,"value":12.19},{"source":3,"target":11,"value":11.39},{"source":3,"target":20,"value":3.46},{"source":3,"target":16,"value":7.96},{"source":1,"target":12,"value":1.9},{"source":6,"target":12,"value":104.72},{"source":3,"target":19,"value":9.42},{"source":6,"target":19,"value":8.1},{"source":6,"target":15,"value":12.97},{"source":6,"target":14,"value":60.62},{"source":3,"target":17,"value":1.91},{"source":6,"target":16,"value":27.49},{"source":1,"target":14,"value":0.46},{"source":6,"target":13,"value":9.35},{"source":1,"target":16,"value":0.33},{"source":6,"target":20,"value":2.5},{"source":6,"target":18,"value":44.45},{"source":9,"target":11,"value":0.98},{"source":3,"target":21,"value":31.74},{"source":6,"target":17,"value":4.68},{"source":6,"target":11,"value":14.2},{"source":9,"target":18,"value":0.8},{"source":9,"target":16,"value":1.15},{"source":9,"target":14,"value":1.99},{"source":6,"target":21,"value":4.92},{"source":9,"target":12,"value":1.57},{"source":9,"target":13,"value":0.74}]};
+
+// macro-sector stacked bar
+(function(){
+  const S = D_SECT.sect;
+  new Chart(document.getElementById('settChart'), {
+    type: 'bar',
+    data: { labels: S.map(s=>s.name), datasets: [
+      { label:'Risposta alle crisi', data:S.map(s=>s.crisis), backgroundColor:'rgba(192,98,46,.85)', borderRadius:2, stack:'s' },
+      { label:'Aiuti strutturali', data:S.map(s=>s.struct), backgroundColor:'rgba(31,86,115,.85)', borderRadius:2, stack:'s' } ] },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, animation:{duration:600},
+      plugins:{ legend:{display:false},
+        tooltip:{ callbacks:{ label:c=>`${c.dataset.label}: € ${c.parsed.x.toFixed(1)} mld`,
+          footer:items=>`Totale: € ${S[items[0].dataIndex].esl.toFixed(1)} mld` } } },
+      scales:{ x:{stacked:true,grid:{color:GRID},ticks:{color:'#9A938A',callback:v=>`€${v}`},border:{display:false}},
+        y:{stacked:true,grid:{display:false},ticks:{color:'#56524C',font:{size:11}},border:{display:false}} } }
+  });
+  // ATECO list
+  const max = D_SECT.ateco[0].esl;
+  document.getElementById('ateco-list').innerHTML = D_SECT.ateco.map(a=>
+    `<li class="ob-item"><span class="ob-name">${a.name} <span style="font-family:var(--mono);font-size:10px;color:var(--dim);">${a.div}</span></span><span class="ob-val">€ ${a.esl.toFixed(1)}</span></li>`).join('');
+})();
+
+// Sankey (d3-sankey)
+(function(){
+  const svg = d3.select('#sankey'); if (!svg.node() || !window.d3 || !d3.sankey) return;
+  const W = 1120, H = 520, COL=['#1F5673','#C0622E','#4E8A6B'];
+  svg.attr('width', W).attr('viewBox', `0 0 ${W} ${H}`);
+  const sankey = d3.sankey().nodeWidth(13).nodePadding(11).extent([[8,14],[W-8,H-8]]);
+  const graph = sankey({ nodes: D_SANKEY.nodes.map(d=>({...d})), links: D_SANKEY.links.map(d=>({...d})) });
+  const g = svg.append('g');
+  const link = g.append('g').attr('fill','none').selectAll('path').data(graph.links).join('path')
+    .attr('d', d3.sankeyLinkHorizontal())
+    .attr('stroke', d=>COL[d.source.col]).attr('stroke-opacity',.30)
+    .attr('stroke-width', d=>Math.max(1,d.width))
+    .style('transition','stroke-opacity .15s');
+  link.append('title').text(d=>`${d.source.name} → ${d.target.name}: € ${d.value.toFixed(1)} mld`);
+  const node = g.append('g').selectAll('g').data(graph.nodes).join('g');
+  node.append('rect').attr('x',d=>d.x0).attr('y',d=>d.y0).attr('height',d=>Math.max(1,d.y1-d.y0)).attr('width',d=>d.x1-d.x0)
+    .attr('fill',d=>COL[d.col]).attr('rx',2)
+    .append('title').text(d=>`${d.name}: € ${d.value.toFixed(1)} mld`);
+  node.append('text').attr('x',d=>d.col===2?d.x0-6:d.x1+6).attr('y',d=>(d.y0+d.y1)/2)
+    .attr('dy','0.35em').attr('text-anchor',d=>d.col===2?'end':'start')
+    .attr('font-size','11px').attr('fill','#1A1A17').attr('font-family',"'DM Sans',sans-serif")
+    .text(d=>d.name);
+  // hover highlight
+  node.on('mouseenter',(e,n)=>{
+    link.attr('stroke-opacity',l=>(l.source===n||l.target===n)?.6:.06);
+  }).on('mouseleave',()=>link.attr('stroke-opacity',.30));
+  link.on('mouseenter',function(){d3.select(this).attr('stroke-opacity',.65);})
+      .on('mouseleave',function(){d3.select(this).attr('stroke-opacity',.30);});
+})();
+
+/* ── sticky topbar: show on scroll past hero + active-section highlight ── */
+(function () {
+  const tb = document.getElementById('topbar');
+  const hero = document.querySelector('.kpi-row');
+  if (tb && hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      tb.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0);
+    }, { threshold: 0 }).observe(hero);
+
+    const links = {};
+    tb.querySelectorAll('a').forEach(a => links[a.getAttribute('href').slice(1)] = a);
+    const setActive = id => { Object.values(links).forEach(a => a.classList.remove('active')); if (links[id]) links[id].classList.add('active'); };
+    const so = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) setActive(e.target.id); }); }, { rootMargin: '-56px 0px -72% 0px', threshold: 0 });
+    Object.keys(links).forEach(id => { const el = document.getElementById(id); if (el) so.observe(el); });
+  }
+})();
 </script>
 </body>
 </html>
