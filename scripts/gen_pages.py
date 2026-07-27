@@ -20,11 +20,12 @@ NUTS3_TPL = r'''
   <section id="s-nuts3">
     <div class="sec-hd">
       <h2>Dettaglio provinciale · NUTS3</h2>
-      <span class="sec-note">Sede del beneficiario · 88,8% dell'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> geolocalizzato</span>
+      <span class="sec-note">Sede del beneficiario · 86,8% dell'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> sulla mappa</span>
     </div>
     <p class="note" style="margin:0 0 16px; max-width:880px;">
       Mappa a livello di <strong>provincia (NUTS3)</strong>, ottenuta incrociando ~1,58 mln di beneficiari
-      con i codici Orbis (BvD): copre l'<strong>88,8%</strong> dell'ESL totale. <strong>Milano</strong>
+      con i codici Orbis (BvD): l'aggancio copre l'88,8% dell'ESL totale, e le province mappate
+      l'<strong>86,8%</strong> (€ 10,2 mld sono agganciati ma senza provincia). <strong>Milano</strong>
       (€ 44,6 mld) e <strong>Roma</strong> (€ 39,5 mld) staccano nettamente. Con «media per impresa»
       emergono invece le province dove pochi grandi beneficiari concentrano il valore. La sede legale
       non coincide sempre con il luogo dell'investimento.
@@ -89,7 +90,7 @@ NUTS3_TPL = r'''
       if(!d){ tip.innerHTML = '<strong>'+c+'</strong><div class="tt-sub">dato non disponibile</div>'; return; }
       tip.innerHTML = '<strong>'+d.nm+'</strong>'+
         '<div class="tt-esl">€ '+it(d.esl,2)+' mld</div>'+
-        '<div class="tt-sub">'+it(d.pct,2)+'% del totale · '+d.nf.toLocaleString('it-IT')+' imprese · '+
+        '<div class="tt-sub">'+it(d.pct,2)+"% dell'ESL geolocalizzato · "+d.nf.toLocaleString('it-IT')+' imprese · '+
         Math.round(d.esl*1e6/d.nf).toLocaleString('it-IT')+' k€/impresa</div>';
     }
     function quantiles(){

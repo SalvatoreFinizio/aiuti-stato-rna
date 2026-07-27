@@ -25,7 +25,7 @@ for zi,Z in enumerate(zips):
                 cf=a.findtext(NS+'CODICE_FISCALE_BENEFICIARIO')
                 if cf in CF:
                     yr=(a.findtext(NS+'DATA_CONCESSIONE') or '')[:4]
-                    if yr.isdigit() and 2016<=int(yr)<=2025:
+                    if yr.isdigit() and 2016<=int(yr)<=2026:
                         for st in a.iter(NS+'STRUMENTO_AIUTO'):
                             try: e=float(st.findtext(NS+'ELEMENTO_DI_AIUTO') or 0)
                             except: e=0.0

@@ -22,6 +22,8 @@ MASTER = {
  'PIL':   'Prodotto Interno Lordo',
  'GSE':   'Gestore Servizi Energetici — ente pubblico che eroga incentivi per le rinnovabili',
  'PATSTAT':'Database statistico mondiale dei brevetti dell\'EPO (Ufficio Europeo dei Brevetti)',
+ 'DOCDB': 'Famiglia brevettuale semplice dell\'EPO — tutti i depositi della stessa invenzione nei vari paesi',
+ 'IEA':   'International Energy Agency — la sua Clean Energy Technology Guide definisce il perimetro cleantech',
 }
 PAGE_ACROS = {
  'index.html':           ['RNA','ESL'],
@@ -30,7 +32,7 @@ PAGE_ACROS = {
  'controllate.html':     ['ESL','MEF','CDP','RNA','ATECO'],
  'quadro-giuridico.html':['ESL','GBER','TCTF','SIEG','IPCEI','GSE','RNA'],
  'green-digitale.html':  ['ESL','RNA','GSE'],
- 'innovazione.html':     ['ESL','CPC','BvD','PATSTAT','RNA','MEF','CDP','ATECO'],
+ 'innovazione.html':     ['ESL','CPC','BvD','PATSTAT','DOCDB','IEA','RNA','MEF','CDP','ATECO'],
  'esploratore.html':     ['MEF','CDP','RNA','ESL'],
 }
 

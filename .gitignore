@@ -21,6 +21,9 @@ corporate_structure_*
 # these two datamarts carry a raw `bvdid` field — strip it before publishing
 data/generated/beneficiari_top.json
 data/generated/region_top_firm.json
+# the patterns above also match filenames like scripts/build_patstat_metrics.py;
+# code that READS licensed data is not licensed data, so keep scripts versioned
+!scripts/*.py
 
 # python
 __pycache__/

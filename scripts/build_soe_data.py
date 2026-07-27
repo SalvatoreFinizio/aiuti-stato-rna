@@ -32,9 +32,11 @@ cnt = collections.Counter(); bv_fams = collections.defaultdict(set)
 for line in open('/tmp/soe_pairs.csv'):
     bv, fa = line.strip().split(','); cnt[bv] += 1; bv_fams[bv].add(fa)
 ent = []
-for bv, fc in cnt.items():
+for bv in cnt:
     lab, br, esl = bv2[bv]
-    ent.append({"bv": bv, "nm": CLEAN.get(lab, lab), "fam": fc, "esl": round(esl, 3), "grp": GRP.get(br, br.title())})
+    # unique families, not raw pair-line count (duplicate rows in the
+    # correspondence file would otherwise inflate the count)
+    ent.append({"bv": bv, "nm": CLEAN.get(lab, lab), "fam": len(bv_fams[bv]), "esl": round(esl, 3), "grp": GRP.get(br, br.title())})
 ent.sort(key=lambda e: -e["fam"])
 
 # 3. trends: SOE families by earliest filing year (needs /tmp/soe_appln.csv)

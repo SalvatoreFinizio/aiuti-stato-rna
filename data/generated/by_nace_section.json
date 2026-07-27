@@ -1,0 +1,156 @@
+[
+  {
+    "section": "N/D",
+    "esl_mld": 152.6942,
+    "pct": 33.743,
+    "n_firms": 215259,
+    "n_concessioni": 2160220
+  },
+  {
+    "section": "C",
+    "esl_mld": 90.4526,
+    "pct": 19.989,
+    "n_firms": 172726,
+    "n_concessioni": 1884126
+  },
+  {
+    "section": "G",
+    "esl_mld": 41.926,
+    "pct": 9.265,
+    "n_firms": 278756,
+    "n_concessioni": 1951373
+  },
+  {
+    "section": "D",
+    "esl_mld": 26.7557,
+    "pct": 5.913,
+    "n_firms": 8029,
+    "n_concessioni": 31671
+  },
+  {
+    "section": "F",
+    "esl_mld": 25.3311,
+    "pct": 5.598,
+    "n_firms": 180500,
+    "n_concessioni": 1186264
+  },
+  {
+    "section": "I",
+    "esl_mld": 20.1519,
+    "pct": 4.453,
+    "n_firms": 142497,
+    "n_concessioni": 1347785
+  },
+  {
+    "section": "J",
+    "esl_mld": 19.128,
+    "pct": 4.227,
+    "n_firms": 63106,
+    "n_concessioni": 414946
+  },
+  {
+    "section": "H",
+    "esl_mld": 15.7916,
+    "pct": 3.49,
+    "n_firms": 43629,
+    "n_concessioni": 431962
+  },
+  {
+    "section": "M",
+    "esl_mld": 14.8911,
+    "pct": 3.291,
+    "n_firms": 98755,
+    "n_concessioni": 535734
+  },
+  {
+    "section": "L",
+    "esl_mld": 9.9411,
+    "pct": 2.197,
+    "n_firms": 138932,
+    "n_concessioni": 488201
+  },
+  {
+    "section": "N",
+    "esl_mld": 9.077,
+    "pct": 2.006,
+    "n_firms": 64721,
+    "n_concessioni": 456920
+  },
+  {
+    "section": "Q",
+    "esl_mld": 5.317,
+    "pct": 1.175,
+    "n_firms": 31531,
+    "n_concessioni": 282337
+  },
+  {
+    "section": "E",
+    "esl_mld": 4.6066,
+    "pct": 1.018,
+    "n_firms": 5868,
+    "n_concessioni": 64359
+  },
+  {
+    "section": "A",
+    "esl_mld": 4.2473,
+    "pct": 0.939,
+    "n_firms": 28367,
+    "n_concessioni": 94291
+  },
+  {
+    "section": "R",
+    "esl_mld": 3.2742,
+    "pct": 0.724,
+    "n_firms": 33352,
+    "n_concessioni": 218239
+  },
+  {
+    "section": "K",
+    "esl_mld": 2.2795,
+    "pct": 0.504,
+    "n_firms": 18134,
+    "n_concessioni": 79781
+  },
+  {
+    "section": "P",
+    "esl_mld": 2.2319,
+    "pct": 0.493,
+    "n_firms": 16931,
+    "n_concessioni": 126461
+  },
+  {
+    "section": "S",
+    "esl_mld": 1.9969,
+    "pct": 0.441,
+    "n_firms": 32816,
+    "n_concessioni": 199809
+  },
+  {
+    "section": "B",
+    "esl_mld": 1.6934,
+    "pct": 0.374,
+    "n_firms": 1362,
+    "n_concessioni": 14645
+  },
+  {
+    "section": "O",
+    "esl_mld": 0.7234,
+    "pct": 0.16,
+    "n_firms": 346,
+    "n_concessioni": 2583
+  },
+  {
+    "section": "U",
+    "esl_mld": 0.0072,
+    "pct": 0.002,
+    "n_firms": 42,
+    "n_concessioni": 348
+  },
+  {
+    "section": "T",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 7,
+    "n_concessioni": 45
+  }
+]

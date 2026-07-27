@@ -1,0 +1,6410 @@
+[
+  {
+    "nace": "N/D",
+    "section": "N/D",
+    "esl_mld": 152.6942,
+    "pct": 33.743,
+    "n_firms": 215259,
+    "n_concessioni": 2160220
+  },
+  {
+    "nace": "3511",
+    "section": "D",
+    "esl_mld": 23.3039,
+    "pct": 5.15,
+    "n_firms": 6296,
+    "n_concessioni": 20710
+  },
+  {
+    "nace": "4120",
+    "section": "F",
+    "esl_mld": 11.7656,
+    "pct": 2.6,
+    "n_firms": 87935,
+    "n_concessioni": 535416
+  },
+  {
+    "nace": "5610",
+    "section": "I",
+    "esl_mld": 8.8772,
+    "pct": 1.962,
+    "n_firms": 74562,
+    "n_concessioni": 677861
+  },
+  {
+    "nace": "5510",
+    "section": "I",
+    "esl_mld": 7.1059,
+    "pct": 1.57,
+    "n_firms": 16114,
+    "n_concessioni": 234953
+  },
+  {
+    "nace": "6110",
+    "section": "J",
+    "esl_mld": 6.4349,
+    "pct": 1.422,
+    "n_firms": 203,
+    "n_concessioni": 2040
+  },
+  {
+    "nace": "6820",
+    "section": "L",
+    "esl_mld": 6.3702,
+    "pct": 1.408,
+    "n_firms": 81232,
+    "n_concessioni": 290703
+  },
+  {
+    "nace": "4941",
+    "section": "H",
+    "esl_mld": 5.2467,
+    "pct": 1.159,
+    "n_firms": 22777,
+    "n_concessioni": 259829
+  },
+  {
+    "nace": "7010",
+    "section": "M",
+    "esl_mld": 4.7165,
+    "pct": 1.042,
+    "n_firms": 3187,
+    "n_concessioni": 12350
+  },
+  {
+    "nace": "2562",
+    "section": "C",
+    "esl_mld": 3.9815,
+    "pct": 0.88,
+    "n_firms": 10643,
+    "n_concessioni": 126072
+  },
+  {
+    "nace": "4321",
+    "section": "F",
+    "esl_mld": 3.0458,
+    "pct": 0.673,
+    "n_firms": 22012,
+    "n_concessioni": 183942
+  },
+  {
+    "nace": "6810",
+    "section": "L",
+    "esl_mld": 2.9361,
+    "pct": 0.649,
+    "n_firms": 40542,
+    "n_concessioni": 123469
+  },
+  {
+    "nace": "2410",
+    "section": "C",
+    "esl_mld": 2.8493,
+    "pct": 0.63,
+    "n_firms": 159,
+    "n_concessioni": 1956
+  },
+  {
+    "nace": "6201",
+    "section": "J",
+    "esl_mld": 2.6458,
+    "pct": 0.585,
+    "n_firms": 15497,
+    "n_concessioni": 107442
+  },
+  {
+    "nace": "2610",
+    "section": "C",
+    "esl_mld": 2.6008,
+    "pct": 0.575,
+    "n_firms": 16,
+    "n_concessioni": 210
+  },
+  {
+    "nace": "5911",
+    "section": "J",
+    "esl_mld": 2.5767,
+    "pct": 0.569,
+    "n_firms": 3319,
+    "n_concessioni": 25236
+  },
+  {
+    "nace": "4771",
+    "section": "G",
+    "esl_mld": 2.4642,
+    "pct": 0.545,
+    "n_firms": 18067,
+    "n_concessioni": 144197
+  },
+  {
+    "nace": "2511",
+    "section": "C",
+    "esl_mld": 2.4287,
+    "pct": 0.537,
+    "n_firms": 7410,
+    "n_concessioni": 79561
+  },
+  {
+    "nace": "7022",
+    "section": "M",
+    "esl_mld": 2.3758,
+    "pct": 0.525,
+    "n_firms": 31333,
+    "n_concessioni": 146181
+  },
+  {
+    "nace": "3011",
+    "section": "C",
+    "esl_mld": 2.1952,
+    "pct": 0.485,
+    "n_firms": 528,
+    "n_concessioni": 4742
+  },
+  {
+    "nace": "4711",
+    "section": "G",
+    "esl_mld": 2.1608,
+    "pct": 0.478,
+    "n_firms": 13154,
+    "n_concessioni": 92495
+  },
+  {
+    "nace": "7112",
+    "section": "M",
+    "esl_mld": 2.1544,
+    "pct": 0.476,
+    "n_firms": 9118,
+    "n_concessioni": 58823
+  },
+  {
+    "nace": "2599",
+    "section": "C",
+    "esl_mld": 2.0079,
+    "pct": 0.444,
+    "n_firms": 4650,
+    "n_concessioni": 53755
+  },
+  {
+    "nace": "2229",
+    "section": "C",
+    "esl_mld": 1.9868,
+    "pct": 0.439,
+    "n_firms": 2605,
+    "n_concessioni": 33807
+  },
+  {
+    "nace": "5010",
+    "section": "H",
+    "esl_mld": 1.8688,
+    "pct": 0.413,
+    "n_firms": 573,
+    "n_concessioni": 4954
+  },
+  {
+    "nace": "6202",
+    "section": "J",
+    "esl_mld": 1.7817,
+    "pct": 0.394,
+    "n_firms": 7751,
+    "n_concessioni": 51855
+  },
+  {
+    "nace": "4673",
+    "section": "G",
+    "esl_mld": 1.768,
+    "pct": 0.391,
+    "n_firms": 9195,
+    "n_concessioni": 77348
+  },
+  {
+    "nace": "5630",
+    "section": "I",
+    "esl_mld": 1.7192,
+    "pct": 0.38,
+    "n_firms": 34404,
+    "n_concessioni": 293576
+  },
+  {
+    "nace": "1051",
+    "section": "C",
+    "esl_mld": 1.6987,
+    "pct": 0.375,
+    "n_firms": 1795,
+    "n_concessioni": 20915
+  },
+  {
+    "nace": "2829",
+    "section": "C",
+    "esl_mld": 1.6808,
+    "pct": 0.371,
+    "n_firms": 3480,
+    "n_concessioni": 40455
+  },
+  {
+    "nace": "4671",
+    "section": "G",
+    "esl_mld": 1.6463,
+    "pct": 0.364,
+    "n_firms": 1661,
+    "n_concessioni": 14327
+  },
+  {
+    "nace": "5813",
+    "section": "J",
+    "esl_mld": 1.5851,
+    "pct": 0.35,
+    "n_firms": 535,
+    "n_concessioni": 4159
+  },
+  {
+    "nace": "4322",
+    "section": "F",
+    "esl_mld": 1.5602,
+    "pct": 0.345,
+    "n_firms": 15448,
+    "n_concessioni": 113071
+  },
+  {
+    "nace": "1812",
+    "section": "C",
+    "esl_mld": 1.5481,
+    "pct": 0.342,
+    "n_firms": 4704,
+    "n_concessioni": 51123
+  },
+  {
+    "nace": "4520",
+    "section": "G",
+    "esl_mld": 1.5105,
+    "pct": 0.334,
+    "n_firms": 20719,
+    "n_concessioni": 140423
+  },
+  {
+    "nace": "4511",
+    "section": "G",
+    "esl_mld": 1.4892,
+    "pct": 0.329,
+    "n_firms": 10271,
+    "n_concessioni": 64852
+  },
+  {
+    "nace": "6420",
+    "section": "K",
+    "esl_mld": 1.4807,
+    "pct": 0.327,
+    "n_firms": 5456,
+    "n_concessioni": 19302
+  },
+  {
+    "nace": "1413",
+    "section": "C",
+    "esl_mld": 1.4673,
+    "pct": 0.324,
+    "n_firms": 4211,
+    "n_concessioni": 39394
+  },
+  {
+    "nace": "4299",
+    "section": "F",
+    "esl_mld": 1.4642,
+    "pct": 0.324,
+    "n_firms": 1574,
+    "n_concessioni": 15491
+  },
+  {
+    "nace": "2899",
+    "section": "C",
+    "esl_mld": 1.4573,
+    "pct": 0.322,
+    "n_firms": 2003,
+    "n_concessioni": 23986
+  },
+  {
+    "nace": "4211",
+    "section": "F",
+    "esl_mld": 1.3902,
+    "pct": 0.307,
+    "n_firms": 2640,
+    "n_concessioni": 32548
+  },
+  {
+    "nace": "4669",
+    "section": "G",
+    "esl_mld": 1.3748,
+    "pct": 0.304,
+    "n_firms": 7170,
+    "n_concessioni": 55996
+  },
+  {
+    "nace": "2932",
+    "section": "C",
+    "esl_mld": 1.3705,
+    "pct": 0.303,
+    "n_firms": 932,
+    "n_concessioni": 12763
+  },
+  {
+    "nace": "5520",
+    "section": "I",
+    "esl_mld": 1.3523,
+    "pct": 0.299,
+    "n_firms": 13010,
+    "n_concessioni": 96556
+  },
+  {
+    "nace": "1520",
+    "section": "C",
+    "esl_mld": 1.3427,
+    "pct": 0.297,
+    "n_firms": 3322,
+    "n_concessioni": 43259
+  },
+  {
+    "nace": "1039",
+    "section": "C",
+    "esl_mld": 1.3233,
+    "pct": 0.292,
+    "n_firms": 984,
+    "n_concessioni": 13772
+  },
+  {
+    "nace": "3811",
+    "section": "E",
+    "esl_mld": 1.3063,
+    "pct": 0.289,
+    "n_firms": 1020,
+    "n_concessioni": 13758
+  },
+  {
+    "nace": "4939",
+    "section": "H",
+    "esl_mld": 1.2817,
+    "pct": 0.283,
+    "n_firms": 1875,
+    "n_concessioni": 31607
+  },
+  {
+    "nace": "4110",
+    "section": "F",
+    "esl_mld": 1.2501,
+    "pct": 0.276,
+    "n_firms": 6030,
+    "n_concessioni": 20680
+  },
+  {
+    "nace": "3832",
+    "section": "E",
+    "esl_mld": 1.2343,
+    "pct": 0.273,
+    "n_firms": 1641,
+    "n_concessioni": 19123
+  },
+  {
+    "nace": "3109",
+    "section": "C",
+    "esl_mld": 1.2324,
+    "pct": 0.272,
+    "n_firms": 4515,
+    "n_concessioni": 45749
+  },
+  {
+    "nace": "5229",
+    "section": "H",
+    "esl_mld": 1.2185,
+    "pct": 0.269,
+    "n_firms": 5392,
+    "n_concessioni": 38333
+  },
+  {
+    "nace": "5320",
+    "section": "H",
+    "esl_mld": 1.1732,
+    "pct": 0.259,
+    "n_firms": 1270,
+    "n_concessioni": 8891
+  },
+  {
+    "nace": "2512",
+    "section": "C",
+    "esl_mld": 1.1438,
+    "pct": 0.253,
+    "n_firms": 5166,
+    "n_concessioni": 50338
+  },
+  {
+    "nace": "2561",
+    "section": "C",
+    "esl_mld": 1.1339,
+    "pct": 0.251,
+    "n_firms": 2765,
+    "n_concessioni": 32646
+  },
+  {
+    "nace": "8690",
+    "section": "Q",
+    "esl_mld": 1.1278,
+    "pct": 0.249,
+    "n_firms": 5769,
+    "n_concessioni": 56244
+  },
+  {
+    "nace": "2222",
+    "section": "C",
+    "esl_mld": 1.119,
+    "pct": 0.247,
+    "n_firms": 822,
+    "n_concessioni": 11858
+  },
+  {
+    "nace": "8299",
+    "section": "N",
+    "esl_mld": 1.1105,
+    "pct": 0.245,
+    "n_firms": 14920,
+    "n_concessioni": 73005
+  },
+  {
+    "nace": "4519",
+    "section": "G",
+    "esl_mld": 1.093,
+    "pct": 0.242,
+    "n_firms": 1564,
+    "n_concessioni": 16587
+  },
+  {
+    "nace": "2550",
+    "section": "C",
+    "esl_mld": 1.0635,
+    "pct": 0.235,
+    "n_firms": 1016,
+    "n_concessioni": 14749
+  },
+  {
+    "nace": "4642",
+    "section": "G",
+    "esl_mld": 1.0512,
+    "pct": 0.232,
+    "n_firms": 5649,
+    "n_concessioni": 40369
+  },
+  {
+    "nace": "4674",
+    "section": "G",
+    "esl_mld": 1.0509,
+    "pct": 0.232,
+    "n_firms": 3672,
+    "n_concessioni": 32807
+  },
+  {
+    "nace": "4649",
+    "section": "G",
+    "esl_mld": 1.0498,
+    "pct": 0.232,
+    "n_firms": 5574,
+    "n_concessioni": 42476
+  },
+  {
+    "nace": "4639",
+    "section": "G",
+    "esl_mld": 1.0431,
+    "pct": 0.231,
+    "n_firms": 3882,
+    "n_concessioni": 33593
+  },
+  {
+    "nace": "4759",
+    "section": "G",
+    "esl_mld": 1.0425,
+    "pct": 0.23,
+    "n_firms": 8531,
+    "n_concessioni": 64085
+  },
+  {
+    "nace": "0111",
+    "section": "A",
+    "esl_mld": 1.0422,
+    "pct": 0.23,
+    "n_firms": 4223,
+    "n_concessioni": 10421
+  },
+  {
+    "nace": "2573",
+    "section": "C",
+    "esl_mld": 1.0419,
+    "pct": 0.23,
+    "n_firms": 2159,
+    "n_concessioni": 30219
+  },
+  {
+    "nace": "8610",
+    "section": "Q",
+    "esl_mld": 1.0384,
+    "pct": 0.229,
+    "n_firms": 601,
+    "n_concessioni": 8391
+  },
+  {
+    "nace": "3514",
+    "section": "D",
+    "esl_mld": 1.025,
+    "pct": 0.227,
+    "n_firms": 757,
+    "n_concessioni": 4355
+  },
+  {
+    "nace": "4672",
+    "section": "G",
+    "esl_mld": 1.0156,
+    "pct": 0.224,
+    "n_firms": 1835,
+    "n_concessioni": 15480
+  },
+  {
+    "nace": "7490",
+    "section": "M",
+    "esl_mld": 1.0129,
+    "pct": 0.224,
+    "n_firms": 12494,
+    "n_concessioni": 62123
+  },
+  {
+    "nace": "8230",
+    "section": "N",
+    "esl_mld": 1.01,
+    "pct": 0.223,
+    "n_firms": 3993,
+    "n_concessioni": 29770
+  },
+  {
+    "nace": "7219",
+    "section": "M",
+    "esl_mld": 1.0068,
+    "pct": 0.222,
+    "n_firms": 3523,
+    "n_concessioni": 23042
+  },
+  {
+    "nace": "4690",
+    "section": "G",
+    "esl_mld": 0.9954,
+    "pct": 0.22,
+    "n_firms": 4150,
+    "n_concessioni": 33058
+  },
+  {
+    "nace": "4646",
+    "section": "G",
+    "esl_mld": 0.9494,
+    "pct": 0.21,
+    "n_firms": 3922,
+    "n_concessioni": 29197
+  },
+  {
+    "nace": "8541",
+    "section": "P",
+    "esl_mld": 0.9355,
+    "pct": 0.207,
+    "n_firms": 212,
+    "n_concessioni": 3549
+  },
+  {
+    "nace": "4752",
+    "section": "G",
+    "esl_mld": 0.9237,
+    "pct": 0.204,
+    "n_firms": 8751,
+    "n_concessioni": 66855
+  },
+  {
+    "nace": "4631",
+    "section": "G",
+    "esl_mld": 0.9097,
+    "pct": 0.201,
+    "n_firms": 4149,
+    "n_concessioni": 30470
+  },
+  {
+    "nace": "1102",
+    "section": "C",
+    "esl_mld": 0.8938,
+    "pct": 0.198,
+    "n_firms": 1592,
+    "n_concessioni": 16487
+  },
+  {
+    "nace": "5223",
+    "section": "H",
+    "esl_mld": 0.8839,
+    "pct": 0.195,
+    "n_firms": 212,
+    "n_concessioni": 1620
+  },
+  {
+    "nace": "1071",
+    "section": "C",
+    "esl_mld": 0.8637,
+    "pct": 0.191,
+    "n_firms": 8207,
+    "n_concessioni": 62053
+  },
+  {
+    "nace": "6311",
+    "section": "J",
+    "esl_mld": 0.8555,
+    "pct": 0.189,
+    "n_firms": 18547,
+    "n_concessioni": 104903
+  },
+  {
+    "nace": "2120",
+    "section": "C",
+    "esl_mld": 0.8531,
+    "pct": 0.189,
+    "n_firms": 400,
+    "n_concessioni": 4986
+  },
+  {
+    "nace": "1721",
+    "section": "C",
+    "esl_mld": 0.8482,
+    "pct": 0.187,
+    "n_firms": 1001,
+    "n_concessioni": 13852
+  },
+  {
+    "nace": "3320",
+    "section": "C",
+    "esl_mld": 0.8326,
+    "pct": 0.184,
+    "n_firms": 3308,
+    "n_concessioni": 29584
+  },
+  {
+    "nace": "7911",
+    "section": "N",
+    "esl_mld": 0.831,
+    "pct": 0.184,
+    "n_firms": 3842,
+    "n_concessioni": 49692
+  },
+  {
+    "nace": "4399",
+    "section": "F",
+    "esl_mld": 0.8213,
+    "pct": 0.182,
+    "n_firms": 4670,
+    "n_concessioni": 35678
+  },
+  {
+    "nace": "4773",
+    "section": "G",
+    "esl_mld": 0.8171,
+    "pct": 0.181,
+    "n_firms": 9054,
+    "n_concessioni": 60768
+  },
+  {
+    "nace": "4339",
+    "section": "F",
+    "esl_mld": 0.8144,
+    "pct": 0.18,
+    "n_firms": 16871,
+    "n_concessioni": 82488
+  },
+  {
+    "nace": "3513",
+    "section": "D",
+    "esl_mld": 0.8125,
+    "pct": 0.18,
+    "n_firms": 183,
+    "n_concessioni": 1776
+  },
+  {
+    "nace": "1511",
+    "section": "C",
+    "esl_mld": 0.7827,
+    "pct": 0.173,
+    "n_firms": 1233,
+    "n_concessioni": 16215
+  },
+  {
+    "nace": "3250",
+    "section": "C",
+    "esl_mld": 0.7753,
+    "pct": 0.171,
+    "n_firms": 3042,
+    "n_concessioni": 26614
+  },
+  {
+    "nace": "2370",
+    "section": "C",
+    "esl_mld": 0.7677,
+    "pct": 0.17,
+    "n_firms": 3092,
+    "n_concessioni": 30049
+  },
+  {
+    "nace": "1623",
+    "section": "C",
+    "esl_mld": 0.7655,
+    "pct": 0.169,
+    "n_firms": 3760,
+    "n_concessioni": 37174
+  },
+  {
+    "nace": "1320",
+    "section": "C",
+    "esl_mld": 0.7522,
+    "pct": 0.166,
+    "n_firms": 935,
+    "n_concessioni": 12212
+  },
+  {
+    "nace": "3522",
+    "section": "D",
+    "esl_mld": 0.745,
+    "pct": 0.165,
+    "n_firms": 160,
+    "n_concessioni": 1447
+  },
+  {
+    "nace": "0610",
+    "section": "B",
+    "esl_mld": 0.7358,
+    "pct": 0.163,
+    "n_firms": 14,
+    "n_concessioni": 115
+  },
+  {
+    "nace": "2790",
+    "section": "C",
+    "esl_mld": 0.7206,
+    "pct": 0.159,
+    "n_firms": 1652,
+    "n_concessioni": 18308
+  },
+  {
+    "nace": "3821",
+    "section": "E",
+    "esl_mld": 0.7185,
+    "pct": 0.159,
+    "n_firms": 595,
+    "n_concessioni": 6105
+  },
+  {
+    "nace": "4531",
+    "section": "G",
+    "esl_mld": 0.7141,
+    "pct": 0.158,
+    "n_firms": 2351,
+    "n_concessioni": 19910
+  },
+  {
+    "nace": "3312",
+    "section": "C",
+    "esl_mld": 0.7112,
+    "pct": 0.157,
+    "n_firms": 5411,
+    "n_concessioni": 41912
+  },
+  {
+    "nace": "4676",
+    "section": "G",
+    "esl_mld": 0.7092,
+    "pct": 0.157,
+    "n_firms": 2015,
+    "n_concessioni": 15879
+  },
+  {
+    "nace": "8559",
+    "section": "P",
+    "esl_mld": 0.703,
+    "pct": 0.155,
+    "n_firms": 8666,
+    "n_concessioni": 60223
+  },
+  {
+    "nace": "4778",
+    "section": "G",
+    "esl_mld": 0.7025,
+    "pct": 0.155,
+    "n_firms": 9135,
+    "n_concessioni": 60390
+  },
+  {
+    "nace": "7311",
+    "section": "M",
+    "esl_mld": 0.6966,
+    "pct": 0.154,
+    "n_firms": 8891,
+    "n_concessioni": 50208
+  },
+  {
+    "nace": "7912",
+    "section": "N",
+    "esl_mld": 0.68,
+    "pct": 0.15,
+    "n_firms": 939,
+    "n_concessioni": 12215
+  },
+  {
+    "nace": "2220",
+    "section": "C",
+    "esl_mld": 0.674,
+    "pct": 0.149,
+    "n_firms": 1160,
+    "n_concessioni": 16314
+  },
+  {
+    "nace": "3212",
+    "section": "C",
+    "esl_mld": 0.6654,
+    "pct": 0.147,
+    "n_firms": 1988,
+    "n_concessioni": 21918
+  },
+  {
+    "nace": "4652",
+    "section": "G",
+    "esl_mld": 0.665,
+    "pct": 0.147,
+    "n_firms": 1321,
+    "n_concessioni": 9623
+  },
+  {
+    "nace": "3030",
+    "section": "C",
+    "esl_mld": 0.6616,
+    "pct": 0.146,
+    "n_firms": 239,
+    "n_concessioni": 3593
+  },
+  {
+    "nace": "8121",
+    "section": "N",
+    "esl_mld": 0.6541,
+    "pct": 0.145,
+    "n_firms": 8416,
+    "n_concessioni": 58564
+  },
+  {
+    "nace": "2011",
+    "section": "C",
+    "esl_mld": 0.6429,
+    "pct": 0.142,
+    "n_firms": 68,
+    "n_concessioni": 666
+  },
+  {
+    "nace": "8411",
+    "section": "O",
+    "esl_mld": 0.6394,
+    "pct": 0.141,
+    "n_firms": 245,
+    "n_concessioni": 2016
+  },
+  {
+    "nace": "1729",
+    "section": "C",
+    "esl_mld": 0.6384,
+    "pct": 0.141,
+    "n_firms": 351,
+    "n_concessioni": 4786
+  },
+  {
+    "nace": "4643",
+    "section": "G",
+    "esl_mld": 0.6315,
+    "pct": 0.14,
+    "n_firms": 1625,
+    "n_concessioni": 13538
+  },
+  {
+    "nace": "4621",
+    "section": "G",
+    "esl_mld": 0.6304,
+    "pct": 0.139,
+    "n_firms": 1342,
+    "n_concessioni": 10441
+  },
+  {
+    "nace": "4730",
+    "section": "G",
+    "esl_mld": 0.6295,
+    "pct": 0.139,
+    "n_firms": 4194,
+    "n_concessioni": 35802
+  },
+  {
+    "nace": "1073",
+    "section": "C",
+    "esl_mld": 0.6289,
+    "pct": 0.139,
+    "n_firms": 1334,
+    "n_concessioni": 13525
+  },
+  {
+    "nace": "2331",
+    "section": "C",
+    "esl_mld": 0.6242,
+    "pct": 0.138,
+    "n_firms": 264,
+    "n_concessioni": 3537
+  },
+  {
+    "nace": "9329",
+    "section": "R",
+    "esl_mld": 0.6232,
+    "pct": 0.138,
+    "n_firms": 7758,
+    "n_concessioni": 55006
+  },
+  {
+    "nace": "1013",
+    "section": "C",
+    "esl_mld": 0.6203,
+    "pct": 0.137,
+    "n_firms": 1009,
+    "n_concessioni": 10780
+  },
+  {
+    "nace": "8622",
+    "section": "Q",
+    "esl_mld": 0.62,
+    "pct": 0.137,
+    "n_firms": 5455,
+    "n_concessioni": 40868
+  },
+  {
+    "nace": "2814",
+    "section": "C",
+    "esl_mld": 0.6191,
+    "pct": 0.137,
+    "n_firms": 558,
+    "n_concessioni": 8998
+  },
+  {
+    "nace": "4634",
+    "section": "G",
+    "esl_mld": 0.6164,
+    "pct": 0.136,
+    "n_firms": 3070,
+    "n_concessioni": 21938
+  },
+  {
+    "nace": "1061",
+    "section": "C",
+    "esl_mld": 0.6032,
+    "pct": 0.133,
+    "n_firms": 501,
+    "n_concessioni": 6483
+  },
+  {
+    "nace": "4719",
+    "section": "G",
+    "esl_mld": 0.601,
+    "pct": 0.133,
+    "n_firms": 4239,
+    "n_concessioni": 27933
+  },
+  {
+    "nace": "2830",
+    "section": "C",
+    "esl_mld": 0.593,
+    "pct": 0.131,
+    "n_firms": 920,
+    "n_concessioni": 11707
+  },
+  {
+    "nace": "2893",
+    "section": "C",
+    "esl_mld": 0.5859,
+    "pct": 0.129,
+    "n_firms": 1193,
+    "n_concessioni": 14387
+  },
+  {
+    "nace": "1011",
+    "section": "C",
+    "esl_mld": 0.5821,
+    "pct": 0.129,
+    "n_firms": 824,
+    "n_concessioni": 8686
+  },
+  {
+    "nace": "1512",
+    "section": "C",
+    "esl_mld": 0.5799,
+    "pct": 0.128,
+    "n_firms": 1643,
+    "n_concessioni": 18809
+  },
+  {
+    "nace": "4312",
+    "section": "F",
+    "esl_mld": 0.5785,
+    "pct": 0.128,
+    "n_firms": 2843,
+    "n_concessioni": 28275
+  },
+  {
+    "nace": "3521",
+    "section": "D",
+    "esl_mld": 0.5752,
+    "pct": 0.127,
+    "n_firms": 118,
+    "n_concessioni": 286
+  },
+  {
+    "nace": "4675",
+    "section": "G",
+    "esl_mld": 0.5609,
+    "pct": 0.124,
+    "n_firms": 2023,
+    "n_concessioni": 15194
+  },
+  {
+    "nace": "4329",
+    "section": "F",
+    "esl_mld": 0.5562,
+    "pct": 0.123,
+    "n_firms": 4829,
+    "n_concessioni": 33657
+  },
+  {
+    "nace": "2014",
+    "section": "C",
+    "esl_mld": 0.5535,
+    "pct": 0.122,
+    "n_firms": 104,
+    "n_concessioni": 1169
+  },
+  {
+    "nace": "2059",
+    "section": "C",
+    "esl_mld": 0.5525,
+    "pct": 0.122,
+    "n_firms": 591,
+    "n_concessioni": 7510
+  },
+  {
+    "nace": "7120",
+    "section": "M",
+    "esl_mld": 0.5494,
+    "pct": 0.121,
+    "n_firms": 3935,
+    "n_concessioni": 30395
+  },
+  {
+    "nace": "6209",
+    "section": "J",
+    "esl_mld": 0.547,
+    "pct": 0.121,
+    "n_firms": 4312,
+    "n_concessioni": 25713
+  },
+  {
+    "nace": "5020",
+    "section": "H",
+    "esl_mld": 0.5427,
+    "pct": 0.12,
+    "n_firms": 288,
+    "n_concessioni": 3250
+  },
+  {
+    "nace": "5000",
+    "section": "H",
+    "esl_mld": 0.5423,
+    "pct": 0.12,
+    "n_firms": 100,
+    "n_concessioni": 1106
+  },
+  {
+    "nace": "7739",
+    "section": "N",
+    "esl_mld": 0.5389,
+    "pct": 0.119,
+    "n_firms": 2589,
+    "n_concessioni": 21834
+  },
+  {
+    "nace": "9602",
+    "section": "S",
+    "esl_mld": 0.5299,
+    "pct": 0.117,
+    "n_firms": 17283,
+    "n_concessioni": 104915
+  },
+  {
+    "nace": "4772",
+    "section": "G",
+    "esl_mld": 0.5293,
+    "pct": 0.117,
+    "n_firms": 3764,
+    "n_concessioni": 31025
+  },
+  {
+    "nace": "5914",
+    "section": "J",
+    "esl_mld": 0.5264,
+    "pct": 0.116,
+    "n_firms": 758,
+    "n_concessioni": 16962
+  },
+  {
+    "nace": "3101",
+    "section": "C",
+    "esl_mld": 0.5157,
+    "pct": 0.114,
+    "n_firms": 1357,
+    "n_concessioni": 15858
+  },
+  {
+    "nace": "1089",
+    "section": "C",
+    "esl_mld": 0.515,
+    "pct": 0.114,
+    "n_firms": 843,
+    "n_concessioni": 9595
+  },
+  {
+    "nace": "5110",
+    "section": "H",
+    "esl_mld": 0.5029,
+    "pct": 0.111,
+    "n_firms": 91,
+    "n_concessioni": 708
+  },
+  {
+    "nace": "2042",
+    "section": "C",
+    "esl_mld": 0.4966,
+    "pct": 0.11,
+    "n_firms": 1051,
+    "n_concessioni": 11265
+  },
+  {
+    "nace": "0812",
+    "section": "B",
+    "esl_mld": 0.4946,
+    "pct": 0.109,
+    "n_firms": 592,
+    "n_concessioni": 6766
+  },
+  {
+    "nace": "1310",
+    "section": "C",
+    "esl_mld": 0.4945,
+    "pct": 0.109,
+    "n_firms": 668,
+    "n_concessioni": 8015
+  },
+  {
+    "nace": "3299",
+    "section": "C",
+    "esl_mld": 0.4938,
+    "pct": 0.109,
+    "n_firms": 1747,
+    "n_concessioni": 16602
+  },
+  {
+    "nace": "0161",
+    "section": "A",
+    "esl_mld": 0.4813,
+    "pct": 0.106,
+    "n_firms": 1937,
+    "n_concessioni": 11683
+  },
+  {
+    "nace": "1330",
+    "section": "C",
+    "esl_mld": 0.4811,
+    "pct": 0.106,
+    "n_firms": 928,
+    "n_concessioni": 10909
+  },
+  {
+    "nace": "2219",
+    "section": "C",
+    "esl_mld": 0.4794,
+    "pct": 0.106,
+    "n_firms": 777,
+    "n_concessioni": 10239
+  },
+  {
+    "nace": "5210",
+    "section": "H",
+    "esl_mld": 0.4775,
+    "pct": 0.106,
+    "n_firms": 1243,
+    "n_concessioni": 9517
+  },
+  {
+    "nace": "1712",
+    "section": "C",
+    "esl_mld": 0.4737,
+    "pct": 0.105,
+    "n_firms": 185,
+    "n_concessioni": 2705
+  },
+  {
+    "nace": "2651",
+    "section": "C",
+    "esl_mld": 0.4714,
+    "pct": 0.104,
+    "n_firms": 904,
+    "n_concessioni": 10546
+  },
+  {
+    "nace": "7711",
+    "section": "N",
+    "esl_mld": 0.4691,
+    "pct": 0.104,
+    "n_firms": 2758,
+    "n_concessioni": 19463
+  },
+  {
+    "nace": "9601",
+    "section": "S",
+    "esl_mld": 0.4644,
+    "pct": 0.103,
+    "n_firms": 2745,
+    "n_concessioni": 20188
+  },
+  {
+    "nace": "2521",
+    "section": "C",
+    "esl_mld": 0.4587,
+    "pct": 0.101,
+    "n_firms": 271,
+    "n_concessioni": 3598
+  },
+  {
+    "nace": "0163",
+    "section": "A",
+    "esl_mld": 0.4546,
+    "pct": 0.1,
+    "n_firms": 727,
+    "n_concessioni": 4721
+  },
+  {
+    "nace": "2711",
+    "section": "C",
+    "esl_mld": 0.4511,
+    "pct": 0.1,
+    "n_firms": 845,
+    "n_concessioni": 8814
+  },
+  {
+    "nace": "4638",
+    "section": "G",
+    "esl_mld": 0.4487,
+    "pct": 0.099,
+    "n_firms": 3505,
+    "n_concessioni": 23156
+  },
+  {
+    "nace": "4651",
+    "section": "G",
+    "esl_mld": 0.4467,
+    "pct": 0.099,
+    "n_firms": 2545,
+    "n_concessioni": 18835
+  },
+  {
+    "nace": "5530",
+    "section": "I",
+    "esl_mld": 0.4383,
+    "pct": 0.097,
+    "n_firms": 1112,
+    "n_concessioni": 13628
+  },
+  {
+    "nace": "1920",
+    "section": "C",
+    "esl_mld": 0.436,
+    "pct": 0.096,
+    "n_firms": 194,
+    "n_concessioni": 2384
+  },
+  {
+    "nace": "4775",
+    "section": "G",
+    "esl_mld": 0.436,
+    "pct": 0.096,
+    "n_firms": 2640,
+    "n_concessioni": 17686
+  },
+  {
+    "nace": "2221",
+    "section": "C",
+    "esl_mld": 0.4336,
+    "pct": 0.096,
+    "n_firms": 535,
+    "n_concessioni": 7109
+  },
+  {
+    "nace": "5222",
+    "section": "H",
+    "esl_mld": 0.4322,
+    "pct": 0.096,
+    "n_firms": 1191,
+    "n_concessioni": 9152
+  },
+  {
+    "nace": "1083",
+    "section": "C",
+    "esl_mld": 0.4319,
+    "pct": 0.095,
+    "n_firms": 658,
+    "n_concessioni": 9053
+  },
+  {
+    "nace": "2442",
+    "section": "C",
+    "esl_mld": 0.4299,
+    "pct": 0.095,
+    "n_firms": 150,
+    "n_concessioni": 2192
+  },
+  {
+    "nace": "4791",
+    "section": "G",
+    "esl_mld": 0.4262,
+    "pct": 0.094,
+    "n_firms": 9217,
+    "n_concessioni": 39564
+  },
+  {
+    "nace": "4221",
+    "section": "F",
+    "esl_mld": 0.4259,
+    "pct": 0.094,
+    "n_firms": 654,
+    "n_concessioni": 8285
+  },
+  {
+    "nace": "2611",
+    "section": "C",
+    "esl_mld": 0.4186,
+    "pct": 0.093,
+    "n_firms": 698,
+    "n_concessioni": 7173
+  },
+  {
+    "nace": "7410",
+    "section": "M",
+    "esl_mld": 0.4168,
+    "pct": 0.092,
+    "n_firms": 5875,
+    "n_concessioni": 33572
+  },
+  {
+    "nace": "8623",
+    "section": "Q",
+    "esl_mld": 0.4131,
+    "pct": 0.091,
+    "n_firms": 6137,
+    "n_concessioni": 42664
+  },
+  {
+    "nace": "8730",
+    "section": "Q",
+    "esl_mld": 0.4112,
+    "pct": 0.091,
+    "n_firms": 2546,
+    "n_concessioni": 21890
+  },
+  {
+    "nace": "2849",
+    "section": "C",
+    "esl_mld": 0.4073,
+    "pct": 0.09,
+    "n_firms": 701,
+    "n_concessioni": 8222
+  },
+  {
+    "nace": "2815",
+    "section": "C",
+    "esl_mld": 0.4039,
+    "pct": 0.089,
+    "n_firms": 353,
+    "n_concessioni": 5712
+  },
+  {
+    "nace": "5221",
+    "section": "H",
+    "esl_mld": 0.4013,
+    "pct": 0.089,
+    "n_firms": 2939,
+    "n_concessioni": 17345
+  },
+  {
+    "nace": "2822",
+    "section": "C",
+    "esl_mld": 0.3982,
+    "pct": 0.088,
+    "n_firms": 828,
+    "n_concessioni": 9738
+  },
+  {
+    "nace": "4641",
+    "section": "G",
+    "esl_mld": 0.3931,
+    "pct": 0.087,
+    "n_firms": 1664,
+    "n_concessioni": 13684
+  },
+  {
+    "nace": "4777",
+    "section": "G",
+    "esl_mld": 0.3908,
+    "pct": 0.086,
+    "n_firms": 3793,
+    "n_concessioni": 28896
+  },
+  {
+    "nace": "2825",
+    "section": "C",
+    "esl_mld": 0.3875,
+    "pct": 0.086,
+    "n_firms": 750,
+    "n_concessioni": 9556
+  },
+  {
+    "nace": "2451",
+    "section": "C",
+    "esl_mld": 0.3872,
+    "pct": 0.086,
+    "n_firms": 124,
+    "n_concessioni": 2351
+  },
+  {
+    "nace": "5814",
+    "section": "J",
+    "esl_mld": 0.3844,
+    "pct": 0.085,
+    "n_firms": 1138,
+    "n_concessioni": 7319
+  },
+  {
+    "nace": "4647",
+    "section": "G",
+    "esl_mld": 0.3839,
+    "pct": 0.085,
+    "n_firms": 2925,
+    "n_concessioni": 21356
+  },
+  {
+    "nace": "2016",
+    "section": "C",
+    "esl_mld": 0.3825,
+    "pct": 0.085,
+    "n_firms": 277,
+    "n_concessioni": 4158
+  },
+  {
+    "nace": "3315",
+    "section": "C",
+    "esl_mld": 0.3801,
+    "pct": 0.084,
+    "n_firms": 1262,
+    "n_concessioni": 9636
+  },
+  {
+    "nace": "9319",
+    "section": "R",
+    "esl_mld": 0.377,
+    "pct": 0.083,
+    "n_firms": 4962,
+    "n_concessioni": 20934
+  },
+  {
+    "nace": "1629",
+    "section": "C",
+    "esl_mld": 0.3731,
+    "pct": 0.082,
+    "n_firms": 1116,
+    "n_concessioni": 11023
+  },
+  {
+    "nace": "1419",
+    "section": "C",
+    "esl_mld": 0.37,
+    "pct": 0.082,
+    "n_firms": 1721,
+    "n_concessioni": 15628
+  },
+  {
+    "nace": "5829",
+    "section": "J",
+    "esl_mld": 0.369,
+    "pct": 0.082,
+    "n_firms": 887,
+    "n_concessioni": 7376
+  },
+  {
+    "nace": "1072",
+    "section": "C",
+    "esl_mld": 0.3675,
+    "pct": 0.081,
+    "n_firms": 639,
+    "n_concessioni": 8691
+  },
+  {
+    "nace": "1624",
+    "section": "C",
+    "esl_mld": 0.3668,
+    "pct": 0.081,
+    "n_firms": 840,
+    "n_concessioni": 10351
+  },
+  {
+    "nace": "4645",
+    "section": "G",
+    "esl_mld": 0.3632,
+    "pct": 0.08,
+    "n_firms": 2083,
+    "n_concessioni": 14746
+  },
+  {
+    "nace": "5224",
+    "section": "H",
+    "esl_mld": 0.3606,
+    "pct": 0.08,
+    "n_firms": 2477,
+    "n_concessioni": 16038
+  },
+  {
+    "nace": "3100",
+    "section": "C",
+    "esl_mld": 0.3543,
+    "pct": 0.078,
+    "n_firms": 1233,
+    "n_concessioni": 12748
+  },
+  {
+    "nace": "8810",
+    "section": "Q",
+    "esl_mld": 0.3528,
+    "pct": 0.078,
+    "n_firms": 2174,
+    "n_concessioni": 21732
+  },
+  {
+    "nace": "6920",
+    "section": "M",
+    "esl_mld": 0.35,
+    "pct": 0.077,
+    "n_firms": 6448,
+    "n_concessioni": 42820
+  },
+  {
+    "nace": "3600",
+    "section": "E",
+    "esl_mld": 0.3459,
+    "pct": 0.076,
+    "n_firms": 383,
+    "n_concessioni": 2604
+  },
+  {
+    "nace": "2910",
+    "section": "C",
+    "esl_mld": 0.3446,
+    "pct": 0.076,
+    "n_firms": 230,
+    "n_concessioni": 2193
+  },
+  {
+    "nace": "3012",
+    "section": "C",
+    "esl_mld": 0.3441,
+    "pct": 0.076,
+    "n_firms": 735,
+    "n_concessioni": 5069
+  },
+  {
+    "nace": "9311",
+    "section": "R",
+    "esl_mld": 0.3405,
+    "pct": 0.075,
+    "n_firms": 3343,
+    "n_concessioni": 21165
+  },
+  {
+    "nace": "1396",
+    "section": "C",
+    "esl_mld": 0.3363,
+    "pct": 0.074,
+    "n_firms": 591,
+    "n_concessioni": 6868
+  },
+  {
+    "nace": "4633",
+    "section": "G",
+    "esl_mld": 0.3346,
+    "pct": 0.074,
+    "n_firms": 1258,
+    "n_concessioni": 9631
+  },
+  {
+    "nace": "9312",
+    "section": "R",
+    "esl_mld": 0.3333,
+    "pct": 0.074,
+    "n_firms": 2966,
+    "n_concessioni": 12802
+  },
+  {
+    "nace": "2892",
+    "section": "C",
+    "esl_mld": 0.3301,
+    "pct": 0.073,
+    "n_firms": 380,
+    "n_concessioni": 5386
+  },
+  {
+    "nace": "8110",
+    "section": "N",
+    "esl_mld": 0.3263,
+    "pct": 0.072,
+    "n_firms": 1516,
+    "n_concessioni": 9753
+  },
+  {
+    "nace": "4661",
+    "section": "G",
+    "esl_mld": 0.323,
+    "pct": 0.071,
+    "n_firms": 1128,
+    "n_concessioni": 10364
+  },
+  {
+    "nace": "1091",
+    "section": "C",
+    "esl_mld": 0.3217,
+    "pct": 0.071,
+    "n_firms": 220,
+    "n_concessioni": 3035
+  },
+  {
+    "nace": "4532",
+    "section": "G",
+    "esl_mld": 0.3164,
+    "pct": 0.07,
+    "n_firms": 2779,
+    "n_concessioni": 20888
+  },
+  {
+    "nace": "2740",
+    "section": "C",
+    "esl_mld": 0.3141,
+    "pct": 0.069,
+    "n_firms": 839,
+    "n_concessioni": 8826
+  },
+  {
+    "nace": "1107",
+    "section": "C",
+    "esl_mld": 0.3139,
+    "pct": 0.069,
+    "n_firms": 181,
+    "n_concessioni": 2386
+  },
+  {
+    "nace": "4677",
+    "section": "G",
+    "esl_mld": 0.3133,
+    "pct": 0.069,
+    "n_firms": 1245,
+    "n_concessioni": 9771
+  },
+  {
+    "nace": "4632",
+    "section": "G",
+    "esl_mld": 0.3128,
+    "pct": 0.069,
+    "n_firms": 1345,
+    "n_concessioni": 10227
+  },
+  {
+    "nace": "0150",
+    "section": "A",
+    "esl_mld": 0.3115,
+    "pct": 0.069,
+    "n_firms": 2356,
+    "n_concessioni": 5925
+  },
+  {
+    "nace": "1041",
+    "section": "C",
+    "esl_mld": 0.3041,
+    "pct": 0.067,
+    "n_firms": 1013,
+    "n_concessioni": 7942
+  },
+  {
+    "nace": "6831",
+    "section": "L",
+    "esl_mld": 0.3031,
+    "pct": 0.067,
+    "n_firms": 11424,
+    "n_concessioni": 53140
+  },
+  {
+    "nace": "9002",
+    "section": "R",
+    "esl_mld": 0.302,
+    "pct": 0.067,
+    "n_firms": 2878,
+    "n_concessioni": 20651
+  },
+  {
+    "nace": "2361",
+    "section": "C",
+    "esl_mld": 0.3009,
+    "pct": 0.067,
+    "n_firms": 738,
+    "n_concessioni": 8053
+  },
+  {
+    "nace": "0121",
+    "section": "A",
+    "esl_mld": 0.3004,
+    "pct": 0.066,
+    "n_firms": 3777,
+    "n_concessioni": 13979
+  },
+  {
+    "nace": "4931",
+    "section": "H",
+    "esl_mld": 0.2964,
+    "pct": 0.066,
+    "n_firms": 520,
+    "n_concessioni": 7287
+  },
+  {
+    "nace": "2400",
+    "section": "C",
+    "esl_mld": 0.2955,
+    "pct": 0.065,
+    "n_firms": 12,
+    "n_concessioni": 101
+  },
+  {
+    "nace": "2811",
+    "section": "C",
+    "esl_mld": 0.2947,
+    "pct": 0.065,
+    "n_firms": 158,
+    "n_concessioni": 1440
+  },
+  {
+    "nace": "2399",
+    "section": "C",
+    "esl_mld": 0.2923,
+    "pct": 0.065,
+    "n_firms": 418,
+    "n_concessioni": 4749
+  },
+  {
+    "nace": "1410",
+    "section": "C",
+    "esl_mld": 0.2922,
+    "pct": 0.065,
+    "n_firms": 920,
+    "n_concessioni": 9565
+  },
+  {
+    "nace": "8010",
+    "section": "N",
+    "esl_mld": 0.29,
+    "pct": 0.064,
+    "n_firms": 1028,
+    "n_concessioni": 9800
+  },
+  {
+    "nace": "2351",
+    "section": "C",
+    "esl_mld": 0.2877,
+    "pct": 0.064,
+    "n_firms": 47,
+    "n_concessioni": 525
+  },
+  {
+    "nace": "8130",
+    "section": "N",
+    "esl_mld": 0.287,
+    "pct": 0.063,
+    "n_firms": 3127,
+    "n_concessioni": 23162
+  },
+  {
+    "nace": "2630",
+    "section": "C",
+    "esl_mld": 0.2858,
+    "pct": 0.063,
+    "n_firms": 553,
+    "n_concessioni": 6029
+  },
+  {
+    "nace": "4764",
+    "section": "G",
+    "esl_mld": 0.2819,
+    "pct": 0.062,
+    "n_firms": 2574,
+    "n_concessioni": 18330
+  },
+  {
+    "nace": "4222",
+    "section": "F",
+    "esl_mld": 0.2812,
+    "pct": 0.062,
+    "n_firms": 436,
+    "n_concessioni": 5162
+  },
+  {
+    "nace": "2312",
+    "section": "C",
+    "esl_mld": 0.2811,
+    "pct": 0.062,
+    "n_firms": 835,
+    "n_concessioni": 10097
+  },
+  {
+    "nace": "5629",
+    "section": "I",
+    "esl_mld": 0.2804,
+    "pct": 0.062,
+    "n_firms": 793,
+    "n_concessioni": 9333
+  },
+  {
+    "nace": "4799",
+    "section": "G",
+    "esl_mld": 0.2793,
+    "pct": 0.062,
+    "n_firms": 2318,
+    "n_concessioni": 14836
+  },
+  {
+    "nace": "1610",
+    "section": "C",
+    "esl_mld": 0.2781,
+    "pct": 0.061,
+    "n_firms": 820,
+    "n_concessioni": 8633
+  },
+  {
+    "nace": "8710",
+    "section": "Q",
+    "esl_mld": 0.2772,
+    "pct": 0.061,
+    "n_firms": 854,
+    "n_concessioni": 9071
+  },
+  {
+    "nace": "8899",
+    "section": "Q",
+    "esl_mld": 0.2771,
+    "pct": 0.061,
+    "n_firms": 2246,
+    "n_concessioni": 22128
+  },
+  {
+    "nace": "2015",
+    "section": "C",
+    "esl_mld": 0.2762,
+    "pct": 0.061,
+    "n_firms": 166,
+    "n_concessioni": 2256
+  },
+  {
+    "nace": "7910",
+    "section": "N",
+    "esl_mld": 0.2751,
+    "pct": 0.061,
+    "n_firms": 1295,
+    "n_concessioni": 18235
+  },
+  {
+    "nace": "2712",
+    "section": "C",
+    "esl_mld": 0.2751,
+    "pct": 0.061,
+    "n_firms": 589,
+    "n_concessioni": 6818
+  },
+  {
+    "nace": "7732",
+    "section": "N",
+    "esl_mld": 0.273,
+    "pct": 0.06,
+    "n_firms": 943,
+    "n_concessioni": 10451
+  },
+  {
+    "nace": "2030",
+    "section": "C",
+    "esl_mld": 0.2728,
+    "pct": 0.06,
+    "n_firms": 561,
+    "n_concessioni": 6649
+  },
+  {
+    "nace": "2732",
+    "section": "C",
+    "esl_mld": 0.2716,
+    "pct": 0.06,
+    "n_firms": 216,
+    "n_concessioni": 2817
+  },
+  {
+    "nace": "7211",
+    "section": "M",
+    "esl_mld": 0.2706,
+    "pct": 0.06,
+    "n_firms": 888,
+    "n_concessioni": 5646
+  },
+  {
+    "nace": "2110",
+    "section": "C",
+    "esl_mld": 0.2667,
+    "pct": 0.059,
+    "n_firms": 143,
+    "n_concessioni": 1368
+  },
+  {
+    "nace": "0811",
+    "section": "B",
+    "esl_mld": 0.2658,
+    "pct": 0.059,
+    "n_firms": 533,
+    "n_concessioni": 5598
+  },
+  {
+    "nace": "5621",
+    "section": "I",
+    "esl_mld": 0.2631,
+    "pct": 0.058,
+    "n_firms": 1139,
+    "n_concessioni": 12547
+  },
+  {
+    "nace": "7220",
+    "section": "M",
+    "esl_mld": 0.263,
+    "pct": 0.058,
+    "n_firms": 458,
+    "n_concessioni": 3027
+  },
+  {
+    "nace": "4644",
+    "section": "G",
+    "esl_mld": 0.2602,
+    "pct": 0.058,
+    "n_firms": 1531,
+    "n_concessioni": 12610
+  },
+  {
+    "nace": "3020",
+    "section": "C",
+    "esl_mld": 0.2595,
+    "pct": 0.057,
+    "n_firms": 71,
+    "n_concessioni": 1007
+  },
+  {
+    "nace": "2670",
+    "section": "C",
+    "esl_mld": 0.2581,
+    "pct": 0.057,
+    "n_firms": 365,
+    "n_concessioni": 4288
+  },
+  {
+    "nace": "4663",
+    "section": "G",
+    "esl_mld": 0.2576,
+    "pct": 0.057,
+    "n_firms": 689,
+    "n_concessioni": 8260
+  },
+  {
+    "nace": "9200",
+    "section": "R",
+    "esl_mld": 0.2565,
+    "pct": 0.057,
+    "n_firms": 3570,
+    "n_concessioni": 28367
+  },
+  {
+    "nace": "2433",
+    "section": "C",
+    "esl_mld": 0.2563,
+    "pct": 0.057,
+    "n_firms": 289,
+    "n_concessioni": 4113
+  },
+  {
+    "nace": "2454",
+    "section": "C",
+    "esl_mld": 0.2561,
+    "pct": 0.057,
+    "n_firms": 204,
+    "n_concessioni": 3248
+  },
+  {
+    "nace": "2920",
+    "section": "C",
+    "esl_mld": 0.248,
+    "pct": 0.055,
+    "n_firms": 572,
+    "n_concessioni": 6081
+  },
+  {
+    "nace": "1439",
+    "section": "C",
+    "esl_mld": 0.2464,
+    "pct": 0.054,
+    "n_firms": 749,
+    "n_concessioni": 8430
+  },
+  {
+    "nace": "1392",
+    "section": "C",
+    "esl_mld": 0.2453,
+    "pct": 0.054,
+    "n_firms": 1039,
+    "n_concessioni": 10228
+  },
+  {
+    "nace": "2223",
+    "section": "C",
+    "esl_mld": 0.2447,
+    "pct": 0.054,
+    "n_firms": 425,
+    "n_concessioni": 5636
+  },
+  {
+    "nace": "5811",
+    "section": "J",
+    "esl_mld": 0.2422,
+    "pct": 0.054,
+    "n_firms": 1410,
+    "n_concessioni": 9016
+  },
+  {
+    "nace": "2660",
+    "section": "C",
+    "esl_mld": 0.2418,
+    "pct": 0.053,
+    "n_firms": 581,
+    "n_concessioni": 6340
+  },
+  {
+    "nace": "2820",
+    "section": "C",
+    "esl_mld": 0.2415,
+    "pct": 0.053,
+    "n_firms": 508,
+    "n_concessioni": 6172
+  },
+  {
+    "nace": "0141",
+    "section": "A",
+    "esl_mld": 0.2412,
+    "pct": 0.053,
+    "n_firms": 1168,
+    "n_concessioni": 3040
+  },
+  {
+    "nace": "6190",
+    "section": "J",
+    "esl_mld": 0.24,
+    "pct": 0.053,
+    "n_firms": 1644,
+    "n_concessioni": 10345
+  },
+  {
+    "nace": "2894",
+    "section": "C",
+    "esl_mld": 0.2394,
+    "pct": 0.053,
+    "n_firms": 575,
+    "n_concessioni": 7139
+  },
+  {
+    "nace": "2593",
+    "section": "C",
+    "esl_mld": 0.2392,
+    "pct": 0.053,
+    "n_firms": 374,
+    "n_concessioni": 5384
+  },
+  {
+    "nace": "9313",
+    "section": "R",
+    "esl_mld": 0.2369,
+    "pct": 0.052,
+    "n_firms": 3630,
+    "n_concessioni": 26182
+  },
+  {
+    "nace": "2841",
+    "section": "C",
+    "esl_mld": 0.2369,
+    "pct": 0.052,
+    "n_firms": 384,
+    "n_concessioni": 4939
+  },
+  {
+    "nace": "2612",
+    "section": "C",
+    "esl_mld": 0.2368,
+    "pct": 0.052,
+    "n_firms": 470,
+    "n_concessioni": 6004
+  },
+  {
+    "nace": "3822",
+    "section": "E",
+    "esl_mld": 0.2293,
+    "pct": 0.051,
+    "n_firms": 169,
+    "n_concessioni": 2370
+  },
+  {
+    "nace": "2363",
+    "section": "C",
+    "esl_mld": 0.2275,
+    "pct": 0.05,
+    "n_firms": 606,
+    "n_concessioni": 8034
+  },
+  {
+    "nace": "1395",
+    "section": "C",
+    "esl_mld": 0.226,
+    "pct": 0.05,
+    "n_firms": 163,
+    "n_concessioni": 2536
+  },
+  {
+    "nace": "7990",
+    "section": "N",
+    "esl_mld": 0.2248,
+    "pct": 0.05,
+    "n_firms": 2367,
+    "n_concessioni": 14775
+  },
+  {
+    "nace": "6622",
+    "section": "K",
+    "esl_mld": 0.2244,
+    "pct": 0.05,
+    "n_firms": 8061,
+    "n_concessioni": 35426
+  },
+  {
+    "nace": "2420",
+    "section": "C",
+    "esl_mld": 0.2241,
+    "pct": 0.05,
+    "n_firms": 221,
+    "n_concessioni": 2819
+  },
+  {
+    "nace": "9604",
+    "section": "S",
+    "esl_mld": 0.2234,
+    "pct": 0.049,
+    "n_firms": 1011,
+    "n_concessioni": 9021
+  },
+  {
+    "nace": "2840",
+    "section": "C",
+    "esl_mld": 0.2215,
+    "pct": 0.049,
+    "n_firms": 380,
+    "n_concessioni": 4371
+  },
+  {
+    "nace": "1042",
+    "section": "C",
+    "esl_mld": 0.2206,
+    "pct": 0.049,
+    "n_firms": 170,
+    "n_concessioni": 1719
+  },
+  {
+    "nace": "4624",
+    "section": "G",
+    "esl_mld": 0.2204,
+    "pct": 0.049,
+    "n_firms": 734,
+    "n_concessioni": 5958
+  },
+  {
+    "nace": "7721",
+    "section": "N",
+    "esl_mld": 0.2196,
+    "pct": 0.049,
+    "n_firms": 1914,
+    "n_concessioni": 9957
+  },
+  {
+    "nace": "6832",
+    "section": "L",
+    "esl_mld": 0.216,
+    "pct": 0.048,
+    "n_firms": 4200,
+    "n_concessioni": 16519
+  },
+  {
+    "nace": "2453",
+    "section": "C",
+    "esl_mld": 0.2155,
+    "pct": 0.048,
+    "n_firms": 201,
+    "n_concessioni": 3169
+  },
+  {
+    "nace": "4765",
+    "section": "G",
+    "esl_mld": 0.2143,
+    "pct": 0.047,
+    "n_firms": 954,
+    "n_concessioni": 6670
+  },
+  {
+    "nace": "4648",
+    "section": "G",
+    "esl_mld": 0.2113,
+    "pct": 0.047,
+    "n_firms": 1146,
+    "n_concessioni": 9285
+  },
+  {
+    "nace": "4540",
+    "section": "G",
+    "esl_mld": 0.2077,
+    "pct": 0.046,
+    "n_firms": 2042,
+    "n_concessioni": 13888
+  },
+  {
+    "nace": "3700",
+    "section": "E",
+    "esl_mld": 0.2071,
+    "pct": 0.046,
+    "n_firms": 668,
+    "n_concessioni": 6856
+  },
+  {
+    "nace": "0113",
+    "section": "A",
+    "esl_mld": 0.2068,
+    "pct": 0.046,
+    "n_firms": 2473,
+    "n_concessioni": 7914
+  },
+  {
+    "nace": "8292",
+    "section": "N",
+    "esl_mld": 0.2036,
+    "pct": 0.045,
+    "n_firms": 1222,
+    "n_concessioni": 9490
+  },
+  {
+    "nace": "2813",
+    "section": "C",
+    "esl_mld": 0.2033,
+    "pct": 0.045,
+    "n_firms": 352,
+    "n_concessioni": 4883
+  },
+  {
+    "nace": "2896",
+    "section": "C",
+    "esl_mld": 0.2024,
+    "pct": 0.045,
+    "n_firms": 314,
+    "n_concessioni": 4048
+  },
+  {
+    "nace": "8122",
+    "section": "N",
+    "esl_mld": 0.2016,
+    "pct": 0.045,
+    "n_firms": 1091,
+    "n_concessioni": 9024
+  },
+  {
+    "nace": "2443",
+    "section": "C",
+    "esl_mld": 0.2011,
+    "pct": 0.044,
+    "n_firms": 10,
+    "n_concessioni": 165
+  },
+  {
+    "nace": "2319",
+    "section": "C",
+    "esl_mld": 0.2005,
+    "pct": 0.044,
+    "n_firms": 287,
+    "n_concessioni": 3604
+  },
+  {
+    "nace": "4333",
+    "section": "F",
+    "esl_mld": 0.2002,
+    "pct": 0.044,
+    "n_firms": 2827,
+    "n_concessioni": 17402
+  },
+  {
+    "nace": "4618",
+    "section": "G",
+    "esl_mld": 0.1998,
+    "pct": 0.044,
+    "n_firms": 4754,
+    "n_concessioni": 22107
+  },
+  {
+    "nace": "2432",
+    "section": "C",
+    "esl_mld": 0.1987,
+    "pct": 0.044,
+    "n_firms": 37,
+    "n_concessioni": 657
+  },
+  {
+    "nace": "4743",
+    "section": "G",
+    "esl_mld": 0.1945,
+    "pct": 0.043,
+    "n_firms": 722,
+    "n_concessioni": 5326
+  },
+  {
+    "nace": "3091",
+    "section": "C",
+    "esl_mld": 0.1945,
+    "pct": 0.043,
+    "n_firms": 245,
+    "n_concessioni": 2484
+  },
+  {
+    "nace": "1723",
+    "section": "C",
+    "esl_mld": 0.1941,
+    "pct": 0.043,
+    "n_firms": 472,
+    "n_concessioni": 5358
+  },
+  {
+    "nace": "2812",
+    "section": "C",
+    "esl_mld": 0.1933,
+    "pct": 0.043,
+    "n_firms": 311,
+    "n_concessioni": 4686
+  },
+  {
+    "nace": "4662",
+    "section": "G",
+    "esl_mld": 0.1919,
+    "pct": 0.042,
+    "n_firms": 1298,
+    "n_concessioni": 9326
+  },
+  {
+    "nace": "4950",
+    "section": "H",
+    "esl_mld": 0.1904,
+    "pct": 0.042,
+    "n_firms": 13,
+    "n_concessioni": 87
+  },
+  {
+    "nace": "4619",
+    "section": "G",
+    "esl_mld": 0.1881,
+    "pct": 0.042,
+    "n_firms": 4528,
+    "n_concessioni": 20349
+  },
+  {
+    "nace": "1085",
+    "section": "C",
+    "esl_mld": 0.1859,
+    "pct": 0.041,
+    "n_firms": 492,
+    "n_concessioni": 4705
+  },
+  {
+    "nace": "4332",
+    "section": "F",
+    "esl_mld": 0.1849,
+    "pct": 0.041,
+    "n_firms": 3347,
+    "n_concessioni": 18428
+  },
+  {
+    "nace": "2529",
+    "section": "C",
+    "esl_mld": 0.1832,
+    "pct": 0.04,
+    "n_firms": 276,
+    "n_concessioni": 3783
+  },
+  {
+    "nace": "2594",
+    "section": "C",
+    "esl_mld": 0.1813,
+    "pct": 0.04,
+    "n_firms": 209,
+    "n_concessioni": 3068
+  },
+  {
+    "nace": "2313",
+    "section": "C",
+    "esl_mld": 0.1807,
+    "pct": 0.04,
+    "n_firms": 59,
+    "n_concessioni": 783
+  },
+  {
+    "nace": "2620",
+    "section": "C",
+    "esl_mld": 0.1806,
+    "pct": 0.04,
+    "n_firms": 626,
+    "n_concessioni": 5651
+  },
+  {
+    "nace": "2369",
+    "section": "C",
+    "esl_mld": 0.1787,
+    "pct": 0.039,
+    "n_firms": 263,
+    "n_concessioni": 3136
+  },
+  {
+    "nace": "1813",
+    "section": "C",
+    "esl_mld": 0.1762,
+    "pct": 0.039,
+    "n_firms": 896,
+    "n_concessioni": 7937
+  },
+  {
+    "nace": "2211",
+    "section": "C",
+    "esl_mld": 0.1741,
+    "pct": 0.038,
+    "n_firms": 80,
+    "n_concessioni": 908
+  },
+  {
+    "nace": "9004",
+    "section": "R",
+    "esl_mld": 0.1738,
+    "pct": 0.038,
+    "n_firms": 548,
+    "n_concessioni": 5918
+  },
+  {
+    "nace": "4212",
+    "section": "F",
+    "esl_mld": 0.1726,
+    "pct": 0.038,
+    "n_firms": 84,
+    "n_concessioni": 916
+  },
+  {
+    "nace": "7810",
+    "section": "N",
+    "esl_mld": 0.1722,
+    "pct": 0.038,
+    "n_firms": 551,
+    "n_concessioni": 4944
+  },
+  {
+    "nace": "1431",
+    "section": "C",
+    "esl_mld": 0.1692,
+    "pct": 0.037,
+    "n_firms": 294,
+    "n_concessioni": 3545
+  },
+  {
+    "nace": "3092",
+    "section": "C",
+    "esl_mld": 0.1655,
+    "pct": 0.037,
+    "n_firms": 283,
+    "n_concessioni": 2368
+  },
+  {
+    "nace": "4391",
+    "section": "F",
+    "esl_mld": 0.165,
+    "pct": 0.036,
+    "n_firms": 1370,
+    "n_concessioni": 10154
+  },
+  {
+    "nace": "8891",
+    "section": "Q",
+    "esl_mld": 0.1634,
+    "pct": 0.036,
+    "n_firms": 2184,
+    "n_concessioni": 21858
+  },
+  {
+    "nace": "4311",
+    "section": "F",
+    "esl_mld": 0.1626,
+    "pct": 0.036,
+    "n_firms": 822,
+    "n_concessioni": 7428
+  },
+  {
+    "nace": "1082",
+    "section": "C",
+    "esl_mld": 0.1623,
+    "pct": 0.036,
+    "n_firms": 398,
+    "n_concessioni": 5353
+  },
+  {
+    "nace": "2434",
+    "section": "C",
+    "esl_mld": 0.1621,
+    "pct": 0.036,
+    "n_firms": 87,
+    "n_concessioni": 1252
+  },
+  {
+    "nace": "3900",
+    "section": "E",
+    "esl_mld": 0.1619,
+    "pct": 0.036,
+    "n_firms": 549,
+    "n_concessioni": 4898
+  },
+  {
+    "nace": "7110",
+    "section": "M",
+    "esl_mld": 0.1613,
+    "pct": 0.036,
+    "n_firms": 2053,
+    "n_concessioni": 11272
+  },
+  {
+    "nace": "2041",
+    "section": "C",
+    "esl_mld": 0.1591,
+    "pct": 0.035,
+    "n_firms": 320,
+    "n_concessioni": 3888
+  },
+  {
+    "nace": "1105",
+    "section": "C",
+    "esl_mld": 0.1587,
+    "pct": 0.035,
+    "n_firms": 596,
+    "n_concessioni": 5572
+  },
+  {
+    "nace": "8220",
+    "section": "N",
+    "esl_mld": 0.1585,
+    "pct": 0.035,
+    "n_firms": 1121,
+    "n_concessioni": 7805
+  },
+  {
+    "nace": "8800",
+    "section": "Q",
+    "esl_mld": 0.1568,
+    "pct": 0.035,
+    "n_firms": 861,
+    "n_concessioni": 10760
+  },
+  {
+    "nace": "0110",
+    "section": "A",
+    "esl_mld": 0.1549,
+    "pct": 0.034,
+    "n_firms": 610,
+    "n_concessioni": 1821
+  },
+  {
+    "nace": "2444",
+    "section": "C",
+    "esl_mld": 0.1548,
+    "pct": 0.034,
+    "n_firms": 34,
+    "n_concessioni": 541
+  },
+  {
+    "nace": "8790",
+    "section": "Q",
+    "esl_mld": 0.1539,
+    "pct": 0.034,
+    "n_firms": 1225,
+    "n_concessioni": 11593
+  },
+  {
+    "nace": "8129",
+    "section": "N",
+    "esl_mld": 0.1504,
+    "pct": 0.033,
+    "n_firms": 1691,
+    "n_concessioni": 12003
+  },
+  {
+    "nace": "4729",
+    "section": "G",
+    "esl_mld": 0.1503,
+    "pct": 0.033,
+    "n_firms": 2651,
+    "n_concessioni": 14631
+  },
+  {
+    "nace": "6312",
+    "section": "J",
+    "esl_mld": 0.1503,
+    "pct": 0.033,
+    "n_firms": 2224,
+    "n_concessioni": 11283
+  },
+  {
+    "nace": "9102",
+    "section": "R",
+    "esl_mld": 0.1495,
+    "pct": 0.033,
+    "n_firms": 475,
+    "n_concessioni": 4247
+  },
+  {
+    "nace": "2013",
+    "section": "C",
+    "esl_mld": 0.1468,
+    "pct": 0.032,
+    "n_firms": 74,
+    "n_concessioni": 806
+  },
+  {
+    "nace": "4753",
+    "section": "G",
+    "esl_mld": 0.1459,
+    "pct": 0.032,
+    "n_firms": 371,
+    "n_concessioni": 2791
+  },
+  {
+    "nace": "9603",
+    "section": "S",
+    "esl_mld": 0.1457,
+    "pct": 0.032,
+    "n_firms": 2638,
+    "n_concessioni": 14087
+  },
+  {
+    "nace": "1084",
+    "section": "C",
+    "esl_mld": 0.1454,
+    "pct": 0.032,
+    "n_firms": 216,
+    "n_concessioni": 3171
+  },
+  {
+    "nace": "1910",
+    "section": "C",
+    "esl_mld": 0.1438,
+    "pct": 0.032,
+    "n_firms": 14,
+    "n_concessioni": 192
+  },
+  {
+    "nace": "1621",
+    "section": "C",
+    "esl_mld": 0.1434,
+    "pct": 0.032,
+    "n_firms": 158,
+    "n_concessioni": 2163
+  },
+  {
+    "nace": "1010",
+    "section": "C",
+    "esl_mld": 0.1434,
+    "pct": 0.032,
+    "n_firms": 180,
+    "n_concessioni": 2006
+  },
+  {
+    "nace": "4666",
+    "section": "G",
+    "esl_mld": 0.143,
+    "pct": 0.032,
+    "n_firms": 867,
+    "n_concessioni": 7749
+  },
+  {
+    "nace": "3102",
+    "section": "C",
+    "esl_mld": 0.1425,
+    "pct": 0.031,
+    "n_firms": 283,
+    "n_concessioni": 3289
+  },
+  {
+    "nace": "0119",
+    "section": "A",
+    "esl_mld": 0.1425,
+    "pct": 0.031,
+    "n_firms": 957,
+    "n_concessioni": 2970
+  },
+  {
+    "nace": "1020",
+    "section": "C",
+    "esl_mld": 0.1417,
+    "pct": 0.031,
+    "n_firms": 334,
+    "n_concessioni": 3192
+  },
+  {
+    "nace": "8211",
+    "section": "N",
+    "esl_mld": 0.1408,
+    "pct": 0.031,
+    "n_firms": 2773,
+    "n_concessioni": 12668
+  },
+  {
+    "nace": "4932",
+    "section": "H",
+    "esl_mld": 0.1393,
+    "pct": 0.031,
+    "n_firms": 1800,
+    "n_concessioni": 14583
+  },
+  {
+    "nace": "9609",
+    "section": "S",
+    "esl_mld": 0.1389,
+    "pct": 0.031,
+    "n_firms": 3478,
+    "n_concessioni": 16977
+  },
+  {
+    "nace": "6419",
+    "section": "K",
+    "esl_mld": 0.1378,
+    "pct": 0.03,
+    "n_firms": 249,
+    "n_concessioni": 4633
+  },
+  {
+    "nace": "3230",
+    "section": "C",
+    "esl_mld": 0.136,
+    "pct": 0.03,
+    "n_firms": 380,
+    "n_concessioni": 3548
+  },
+  {
+    "nace": "2592",
+    "section": "C",
+    "esl_mld": 0.1358,
+    "pct": 0.03,
+    "n_firms": 85,
+    "n_concessioni": 1440
+  },
+  {
+    "nace": "7210",
+    "section": "M",
+    "esl_mld": 0.1355,
+    "pct": 0.03,
+    "n_firms": 311,
+    "n_concessioni": 2335
+  },
+  {
+    "nace": "2891",
+    "section": "C",
+    "esl_mld": 0.135,
+    "pct": 0.03,
+    "n_firms": 168,
+    "n_concessioni": 2198
+  },
+  {
+    "nace": "7111",
+    "section": "M",
+    "esl_mld": 0.1342,
+    "pct": 0.03,
+    "n_firms": 1148,
+    "n_concessioni": 6234
+  },
+  {
+    "nace": "9499",
+    "section": "S",
+    "esl_mld": 0.1341,
+    "pct": 0.03,
+    "n_firms": 439,
+    "n_concessioni": 3505
+  },
+  {
+    "nace": "1622",
+    "section": "C",
+    "esl_mld": 0.1335,
+    "pct": 0.029,
+    "n_firms": 165,
+    "n_concessioni": 2383
+  },
+  {
+    "nace": "4761",
+    "section": "G",
+    "esl_mld": 0.1323,
+    "pct": 0.029,
+    "n_firms": 1250,
+    "n_concessioni": 10490
+  },
+  {
+    "nace": "1101",
+    "section": "C",
+    "esl_mld": 0.1287,
+    "pct": 0.028,
+    "n_firms": 438,
+    "n_concessioni": 4424
+  },
+  {
+    "nace": "6910",
+    "section": "M",
+    "esl_mld": 0.1282,
+    "pct": 0.028,
+    "n_firms": 1073,
+    "n_concessioni": 5628
+  },
+  {
+    "nace": "2450",
+    "section": "C",
+    "esl_mld": 0.1275,
+    "pct": 0.028,
+    "n_firms": 102,
+    "n_concessioni": 1464
+  },
+  {
+    "nace": "9321",
+    "section": "R",
+    "esl_mld": 0.1268,
+    "pct": 0.028,
+    "n_firms": 501,
+    "n_concessioni": 4088
+  },
+  {
+    "nace": "7021",
+    "section": "M",
+    "esl_mld": 0.1266,
+    "pct": 0.028,
+    "n_firms": 2050,
+    "n_concessioni": 10477
+  },
+  {
+    "nace": "1092",
+    "section": "C",
+    "esl_mld": 0.1258,
+    "pct": 0.028,
+    "n_firms": 115,
+    "n_concessioni": 1135
+  },
+  {
+    "nace": "2895",
+    "section": "C",
+    "esl_mld": 0.1257,
+    "pct": 0.028,
+    "n_firms": 159,
+    "n_concessioni": 2074
+  },
+  {
+    "nace": "3812",
+    "section": "E",
+    "esl_mld": 0.1244,
+    "pct": 0.027,
+    "n_firms": 213,
+    "n_concessioni": 2919
+  },
+  {
+    "nace": "4722",
+    "section": "G",
+    "esl_mld": 0.1233,
+    "pct": 0.027,
+    "n_firms": 2814,
+    "n_concessioni": 14120
+  },
+  {
+    "nace": "4313",
+    "section": "F",
+    "esl_mld": 0.1226,
+    "pct": 0.027,
+    "n_firms": 487,
+    "n_concessioni": 5326
+  },
+  {
+    "nace": "4637",
+    "section": "G",
+    "esl_mld": 0.1217,
+    "pct": 0.027,
+    "n_firms": 675,
+    "n_concessioni": 4981
+  },
+  {
+    "nace": "1722",
+    "section": "C",
+    "esl_mld": 0.1216,
+    "pct": 0.027,
+    "n_firms": 110,
+    "n_concessioni": 1724
+  },
+  {
+    "nace": "2342",
+    "section": "C",
+    "esl_mld": 0.1214,
+    "pct": 0.027,
+    "n_firms": 147,
+    "n_concessioni": 1903
+  },
+  {
+    "nace": "2821",
+    "section": "C",
+    "esl_mld": 0.12,
+    "pct": 0.027,
+    "n_firms": 296,
+    "n_concessioni": 3202
+  },
+  {
+    "nace": "2751",
+    "section": "C",
+    "esl_mld": 0.1188,
+    "pct": 0.026,
+    "n_firms": 295,
+    "n_concessioni": 3079
+  },
+  {
+    "nace": "4334",
+    "section": "F",
+    "esl_mld": 0.1184,
+    "pct": 0.026,
+    "n_firms": 2671,
+    "n_concessioni": 14519
+  },
+  {
+    "nace": "8720",
+    "section": "Q",
+    "esl_mld": 0.1178,
+    "pct": 0.026,
+    "n_firms": 382,
+    "n_concessioni": 5450
+  },
+  {
+    "nace": "4781",
+    "section": "G",
+    "esl_mld": 0.1173,
+    "pct": 0.026,
+    "n_firms": 2028,
+    "n_concessioni": 10015
+  },
+  {
+    "nace": "6619",
+    "section": "K",
+    "esl_mld": 0.1172,
+    "pct": 0.026,
+    "n_firms": 1613,
+    "n_concessioni": 7984
+  },
+  {
+    "nace": "8560",
+    "section": "P",
+    "esl_mld": 0.1161,
+    "pct": 0.026,
+    "n_firms": 372,
+    "n_concessioni": 2304
+  },
+  {
+    "nace": "7312",
+    "section": "M",
+    "esl_mld": 0.1159,
+    "pct": 0.026,
+    "n_firms": 942,
+    "n_concessioni": 5601
+  },
+  {
+    "nace": "0146",
+    "section": "A",
+    "esl_mld": 0.1143,
+    "pct": 0.025,
+    "n_firms": 248,
+    "n_concessioni": 593
+  },
+  {
+    "nace": "1030",
+    "section": "C",
+    "esl_mld": 0.1125,
+    "pct": 0.025,
+    "n_firms": 138,
+    "n_concessioni": 1746
+  },
+  {
+    "nace": "6800",
+    "section": "L",
+    "esl_mld": 0.1099,
+    "pct": 0.024,
+    "n_firms": 1430,
+    "n_concessioni": 4056
+  },
+  {
+    "nace": "8510",
+    "section": "P",
+    "esl_mld": 0.1097,
+    "pct": 0.024,
+    "n_firms": 2197,
+    "n_concessioni": 24668
+  },
+  {
+    "nace": "3530",
+    "section": "D",
+    "esl_mld": 0.1091,
+    "pct": 0.024,
+    "n_firms": 154,
+    "n_concessioni": 1199
+  },
+  {
+    "nace": "3831",
+    "section": "E",
+    "esl_mld": 0.1083,
+    "pct": 0.024,
+    "n_firms": 310,
+    "n_concessioni": 3033
+  },
+  {
+    "nace": "4660",
+    "section": "G",
+    "esl_mld": 0.1077,
+    "pct": 0.024,
+    "n_firms": 581,
+    "n_concessioni": 4643
+  },
+  {
+    "nace": "4616",
+    "section": "G",
+    "esl_mld": 0.1073,
+    "pct": 0.024,
+    "n_firms": 1822,
+    "n_concessioni": 10974
+  },
+  {
+    "nace": "4617",
+    "section": "G",
+    "esl_mld": 0.105,
+    "pct": 0.023,
+    "n_firms": 2859,
+    "n_concessioni": 13641
+  },
+  {
+    "nace": "2572",
+    "section": "C",
+    "esl_mld": 0.1031,
+    "pct": 0.023,
+    "n_firms": 189,
+    "n_concessioni": 2232
+  },
+  {
+    "nace": "1032",
+    "section": "C",
+    "esl_mld": 0.102,
+    "pct": 0.023,
+    "n_firms": 80,
+    "n_concessioni": 805
+  },
+  {
+    "nace": "3103",
+    "section": "C",
+    "esl_mld": 0.1019,
+    "pct": 0.023,
+    "n_firms": 321,
+    "n_concessioni": 3298
+  },
+  {
+    "nace": "4636",
+    "section": "G",
+    "esl_mld": 0.1016,
+    "pct": 0.022,
+    "n_firms": 634,
+    "n_concessioni": 5164
+  },
+  {
+    "nace": "2332",
+    "section": "C",
+    "esl_mld": 0.1014,
+    "pct": 0.022,
+    "n_firms": 156,
+    "n_concessioni": 1781
+  },
+  {
+    "nace": "4776",
+    "section": "G",
+    "esl_mld": 0.1009,
+    "pct": 0.022,
+    "n_firms": 2111,
+    "n_concessioni": 11237
+  },
+  {
+    "nace": "1414",
+    "section": "C",
+    "esl_mld": 0.0977,
+    "pct": 0.022,
+    "n_firms": 430,
+    "n_concessioni": 4140
+  },
+  {
+    "nace": "0126",
+    "section": "A",
+    "esl_mld": 0.0972,
+    "pct": 0.021,
+    "n_firms": 1752,
+    "n_concessioni": 5470
+  },
+  {
+    "nace": "8291",
+    "section": "N",
+    "esl_mld": 0.0944,
+    "pct": 0.021,
+    "n_firms": 731,
+    "n_concessioni": 4378
+  },
+  {
+    "nace": "8020",
+    "section": "N",
+    "esl_mld": 0.0942,
+    "pct": 0.021,
+    "n_firms": 258,
+    "n_concessioni": 2573
+  },
+  {
+    "nace": "9103",
+    "section": "R",
+    "esl_mld": 0.094,
+    "pct": 0.021,
+    "n_firms": 236,
+    "n_concessioni": 2354
+  },
+  {
+    "nace": "7712",
+    "section": "N",
+    "esl_mld": 0.0928,
+    "pct": 0.021,
+    "n_firms": 218,
+    "n_concessioni": 2537
+  },
+  {
+    "nace": "0220",
+    "section": "A",
+    "esl_mld": 0.0912,
+    "pct": 0.02,
+    "n_firms": 589,
+    "n_concessioni": 3449
+  },
+  {
+    "nace": "2733",
+    "section": "C",
+    "esl_mld": 0.0911,
+    "pct": 0.02,
+    "n_firms": 300,
+    "n_concessioni": 2963
+  },
+  {
+    "nace": "4774",
+    "section": "G",
+    "esl_mld": 0.0893,
+    "pct": 0.02,
+    "n_firms": 1263,
+    "n_concessioni": 8752
+  },
+  {
+    "nace": "1000",
+    "section": "C",
+    "esl_mld": 0.0868,
+    "pct": 0.019,
+    "n_firms": 109,
+    "n_concessioni": 996
+  },
+  {
+    "nace": "2571",
+    "section": "C",
+    "esl_mld": 0.0866,
+    "pct": 0.019,
+    "n_firms": 106,
+    "n_concessioni": 1483
+  },
+  {
+    "nace": "1391",
+    "section": "C",
+    "esl_mld": 0.0863,
+    "pct": 0.019,
+    "n_firms": 223,
+    "n_concessioni": 2308
+  },
+  {
+    "nace": "2640",
+    "section": "C",
+    "esl_mld": 0.0858,
+    "pct": 0.019,
+    "n_firms": 153,
+    "n_concessioni": 1492
+  },
+  {
+    "nace": "6020",
+    "section": "J",
+    "esl_mld": 0.0841,
+    "pct": 0.019,
+    "n_firms": 341,
+    "n_concessioni": 2844
+  },
+  {
+    "nace": "3523",
+    "section": "D",
+    "esl_mld": 0.0836,
+    "pct": 0.018,
+    "n_firms": 145,
+    "n_concessioni": 992
+  },
+  {
+    "nace": "6499",
+    "section": "K",
+    "esl_mld": 0.0835,
+    "pct": 0.018,
+    "n_firms": 749,
+    "n_concessioni": 2341
+  },
+  {
+    "nace": "5913",
+    "section": "J",
+    "esl_mld": 0.0826,
+    "pct": 0.018,
+    "n_firms": 161,
+    "n_concessioni": 1497
+  },
+  {
+    "nace": "4779",
+    "section": "G",
+    "esl_mld": 0.082,
+    "pct": 0.018,
+    "n_firms": 779,
+    "n_concessioni": 4677
+  },
+  {
+    "nace": "4741",
+    "section": "G",
+    "esl_mld": 0.0812,
+    "pct": 0.018,
+    "n_firms": 1457,
+    "n_concessioni": 9133
+  },
+  {
+    "nace": "2931",
+    "section": "C",
+    "esl_mld": 0.0808,
+    "pct": 0.018,
+    "n_firms": 161,
+    "n_concessioni": 2078
+  },
+  {
+    "nace": "8542",
+    "section": "P",
+    "esl_mld": 0.0806,
+    "pct": 0.018,
+    "n_firms": 201,
+    "n_concessioni": 1209
+  },
+  {
+    "nace": "4762",
+    "section": "G",
+    "esl_mld": 0.0806,
+    "pct": 0.018,
+    "n_firms": 2272,
+    "n_concessioni": 13766
+  },
+  {
+    "nace": "1399",
+    "section": "C",
+    "esl_mld": 0.0803,
+    "pct": 0.018,
+    "n_firms": 379,
+    "n_concessioni": 4002
+  },
+  {
+    "nace": "9001",
+    "section": "R",
+    "esl_mld": 0.08,
+    "pct": 0.018,
+    "n_firms": 969,
+    "n_concessioni": 6595
+  },
+  {
+    "nace": "4622",
+    "section": "G",
+    "esl_mld": 0.0795,
+    "pct": 0.018,
+    "n_firms": 661,
+    "n_concessioni": 4660
+  },
+  {
+    "nace": "0910",
+    "section": "B",
+    "esl_mld": 0.0789,
+    "pct": 0.017,
+    "n_firms": 31,
+    "n_concessioni": 209
+  },
+  {
+    "nace": "3820",
+    "section": "E",
+    "esl_mld": 0.0787,
+    "pct": 0.017,
+    "n_firms": 43,
+    "n_concessioni": 389
+  },
+  {
+    "nace": "8412",
+    "section": "O",
+    "esl_mld": 0.0777,
+    "pct": 0.017,
+    "n_firms": 63,
+    "n_concessioni": 409
+  },
+  {
+    "nace": "9511",
+    "section": "S",
+    "esl_mld": 0.0776,
+    "pct": 0.017,
+    "n_firms": 947,
+    "n_concessioni": 6634
+  },
+  {
+    "nace": "4291",
+    "section": "F",
+    "esl_mld": 0.0765,
+    "pct": 0.017,
+    "n_firms": 331,
+    "n_concessioni": 2825
+  },
+  {
+    "nace": "4742",
+    "section": "G",
+    "esl_mld": 0.0759,
+    "pct": 0.017,
+    "n_firms": 1754,
+    "n_concessioni": 9616
+  },
+  {
+    "nace": "2500",
+    "section": "C",
+    "esl_mld": 0.0759,
+    "pct": 0.017,
+    "n_firms": 152,
+    "n_concessioni": 1399
+  },
+  {
+    "nace": "7740",
+    "section": "N",
+    "esl_mld": 0.0753,
+    "pct": 0.017,
+    "n_firms": 852,
+    "n_concessioni": 3471
+  },
+  {
+    "nace": "4614",
+    "section": "G",
+    "esl_mld": 0.0752,
+    "pct": 0.017,
+    "n_firms": 1518,
+    "n_concessioni": 7134
+  },
+  {
+    "nace": "2445",
+    "section": "C",
+    "esl_mld": 0.0751,
+    "pct": 0.017,
+    "n_firms": 61,
+    "n_concessioni": 932
+  },
+  {
+    "nace": "7734",
+    "section": "N",
+    "esl_mld": 0.0746,
+    "pct": 0.016,
+    "n_firms": 281,
+    "n_concessioni": 1361
+  },
+  {
+    "nace": "6010",
+    "section": "J",
+    "esl_mld": 0.0742,
+    "pct": 0.016,
+    "n_firms": 344,
+    "n_concessioni": 2536
+  },
+  {
+    "nace": "3240",
+    "section": "C",
+    "esl_mld": 0.0737,
+    "pct": 0.016,
+    "n_firms": 204,
+    "n_concessioni": 1913
+  },
+  {
+    "nace": "1814",
+    "section": "C",
+    "esl_mld": 0.0735,
+    "pct": 0.016,
+    "n_firms": 349,
+    "n_concessioni": 3453
+  },
+  {
+    "nace": "4751",
+    "section": "G",
+    "esl_mld": 0.0726,
+    "pct": 0.016,
+    "n_firms": 1354,
+    "n_concessioni": 9146
+  },
+  {
+    "nace": "7820",
+    "section": "N",
+    "esl_mld": 0.0723,
+    "pct": 0.016,
+    "n_firms": 93,
+    "n_concessioni": 1280
+  },
+  {
+    "nace": "5912",
+    "section": "J",
+    "esl_mld": 0.0711,
+    "pct": 0.016,
+    "n_firms": 239,
+    "n_concessioni": 1591
+  },
+  {
+    "nace": "2310",
+    "section": "C",
+    "esl_mld": 0.0711,
+    "pct": 0.016,
+    "n_firms": 84,
+    "n_concessioni": 882
+  },
+  {
+    "nace": "3313",
+    "section": "C",
+    "esl_mld": 0.0709,
+    "pct": 0.016,
+    "n_firms": 697,
+    "n_concessioni": 4896
+  },
+  {
+    "nace": "7500",
+    "section": "M",
+    "esl_mld": 0.0706,
+    "pct": 0.016,
+    "n_firms": 642,
+    "n_concessioni": 3332
+  },
+  {
+    "nace": "2010",
+    "section": "C",
+    "esl_mld": 0.0705,
+    "pct": 0.016,
+    "n_firms": 51,
+    "n_concessioni": 485
+  },
+  {
+    "nace": "8700",
+    "section": "Q",
+    "esl_mld": 0.0699,
+    "pct": 0.015,
+    "n_firms": 321,
+    "n_concessioni": 3522
+  },
+  {
+    "nace": "8621",
+    "section": "Q",
+    "esl_mld": 0.0698,
+    "pct": 0.015,
+    "n_firms": 373,
+    "n_concessioni": 2298
+  },
+  {
+    "nace": "2391",
+    "section": "C",
+    "esl_mld": 0.0696,
+    "pct": 0.015,
+    "n_firms": 170,
+    "n_concessioni": 1991
+  },
+  {
+    "nace": "0125",
+    "section": "A",
+    "esl_mld": 0.0691,
+    "pct": 0.015,
+    "n_firms": 785,
+    "n_concessioni": 2223
+  },
+  {
+    "nace": "7320",
+    "section": "M",
+    "esl_mld": 0.0675,
+    "pct": 0.015,
+    "n_firms": 1473,
+    "n_concessioni": 6812
+  },
+  {
+    "nace": "9104",
+    "section": "R",
+    "esl_mld": 0.0629,
+    "pct": 0.014,
+    "n_firms": 133,
+    "n_concessioni": 1148
+  },
+  {
+    "nace": "1086",
+    "section": "C",
+    "esl_mld": 0.0614,
+    "pct": 0.014,
+    "n_firms": 172,
+    "n_concessioni": 2260
+  },
+  {
+    "nace": "9003",
+    "section": "R",
+    "esl_mld": 0.061,
+    "pct": 0.013,
+    "n_firms": 761,
+    "n_concessioni": 4650
+  },
+  {
+    "nace": "1411",
+    "section": "C",
+    "esl_mld": 0.0607,
+    "pct": 0.013,
+    "n_firms": 192,
+    "n_concessioni": 2257
+  },
+  {
+    "nace": "8551",
+    "section": "P",
+    "esl_mld": 0.0605,
+    "pct": 0.013,
+    "n_firms": 1502,
+    "n_concessioni": 7368
+  },
+  {
+    "nace": "4725",
+    "section": "G",
+    "esl_mld": 0.0599,
+    "pct": 0.013,
+    "n_firms": 1067,
+    "n_concessioni": 5848
+  },
+  {
+    "nace": "8210",
+    "section": "N",
+    "esl_mld": 0.0593,
+    "pct": 0.013,
+    "n_firms": 486,
+    "n_concessioni": 2742
+  },
+  {
+    "nace": "4623",
+    "section": "G",
+    "esl_mld": 0.0591,
+    "pct": 0.013,
+    "n_firms": 518,
+    "n_concessioni": 2754
+  },
+  {
+    "nace": "2352",
+    "section": "C",
+    "esl_mld": 0.0589,
+    "pct": 0.013,
+    "n_firms": 51,
+    "n_concessioni": 679
+  },
+  {
+    "nace": "0899",
+    "section": "B",
+    "esl_mld": 0.0588,
+    "pct": 0.013,
+    "n_firms": 72,
+    "n_concessioni": 841
+  },
+  {
+    "nace": "4665",
+    "section": "G",
+    "esl_mld": 0.0587,
+    "pct": 0.013,
+    "n_firms": 593,
+    "n_concessioni": 4399
+  },
+  {
+    "nace": "4664",
+    "section": "G",
+    "esl_mld": 0.0586,
+    "pct": 0.013,
+    "n_firms": 263,
+    "n_concessioni": 1986
+  },
+  {
+    "nace": "3800",
+    "section": "E",
+    "esl_mld": 0.0577,
+    "pct": 0.013,
+    "n_firms": 184,
+    "n_concessioni": 1287
+  },
+  {
+    "nace": "2012",
+    "section": "C",
+    "esl_mld": 0.0568,
+    "pct": 0.013,
+    "n_firms": 63,
+    "n_concessioni": 827
+  },
+  {
+    "nace": "5030",
+    "section": "H",
+    "esl_mld": 0.0564,
+    "pct": 0.012,
+    "n_firms": 197,
+    "n_concessioni": 1711
+  },
+  {
+    "nace": "4611",
+    "section": "G",
+    "esl_mld": 0.0564,
+    "pct": 0.012,
+    "n_firms": 461,
+    "n_concessioni": 1942
+  },
+  {
+    "nace": "8219",
+    "section": "N",
+    "esl_mld": 0.0563,
+    "pct": 0.012,
+    "n_firms": 1069,
+    "n_concessioni": 6273
+  },
+  {
+    "nace": "1081",
+    "section": "C",
+    "esl_mld": 0.0562,
+    "pct": 0.012,
+    "n_firms": 16,
+    "n_concessioni": 184
+  },
+  {
+    "nace": "7729",
+    "section": "N",
+    "esl_mld": 0.0562,
+    "pct": 0.012,
+    "n_firms": 363,
+    "n_concessioni": 2883
+  },
+  {
+    "nace": "2452",
+    "section": "C",
+    "esl_mld": 0.0561,
+    "pct": 0.012,
+    "n_firms": 19,
+    "n_concessioni": 401
+  },
+  {
+    "nace": "4331",
+    "section": "F",
+    "esl_mld": 0.0558,
+    "pct": 0.012,
+    "n_firms": 1275,
+    "n_concessioni": 7107
+  },
+  {
+    "nace": "4724",
+    "section": "G",
+    "esl_mld": 0.0557,
+    "pct": 0.012,
+    "n_firms": 954,
+    "n_concessioni": 5733
+  },
+  {
+    "nace": "4930",
+    "section": "H",
+    "esl_mld": 0.0557,
+    "pct": 0.012,
+    "n_firms": 100,
+    "n_concessioni": 1612
+  },
+  {
+    "nace": "2510",
+    "section": "C",
+    "esl_mld": 0.0553,
+    "pct": 0.012,
+    "n_firms": 240,
+    "n_concessioni": 2583
+  },
+  {
+    "nace": "3291",
+    "section": "C",
+    "esl_mld": 0.0548,
+    "pct": 0.012,
+    "n_firms": 105,
+    "n_concessioni": 1451
+  },
+  {
+    "nace": "7420",
+    "section": "M",
+    "esl_mld": 0.0546,
+    "pct": 0.012,
+    "n_firms": 1403,
+    "n_concessioni": 8176
+  },
+  {
+    "nace": "2720",
+    "section": "C",
+    "esl_mld": 0.0545,
+    "pct": 0.012,
+    "n_firms": 81,
+    "n_concessioni": 646
+  },
+  {
+    "nace": "0160",
+    "section": "A",
+    "esl_mld": 0.0543,
+    "pct": 0.012,
+    "n_firms": 263,
+    "n_concessioni": 1187
+  },
+  {
+    "nace": "6120",
+    "section": "J",
+    "esl_mld": 0.054,
+    "pct": 0.012,
+    "n_firms": 61,
+    "n_concessioni": 1515
+  },
+  {
+    "nace": "2052",
+    "section": "C",
+    "esl_mld": 0.0536,
+    "pct": 0.012,
+    "n_firms": 78,
+    "n_concessioni": 802
+  },
+  {
+    "nace": "1052",
+    "section": "C",
+    "esl_mld": 0.0534,
+    "pct": 0.012,
+    "n_firms": 207,
+    "n_concessioni": 2577
+  },
+  {
+    "nace": "6000",
+    "section": "J",
+    "esl_mld": 0.0529,
+    "pct": 0.012,
+    "n_firms": 344,
+    "n_concessioni": 2384
+  },
+  {
+    "nace": "4613",
+    "section": "G",
+    "esl_mld": 0.0527,
+    "pct": 0.012,
+    "n_firms": 1559,
+    "n_concessioni": 6736
+  },
+  {
+    "nace": "3317",
+    "section": "C",
+    "esl_mld": 0.0523,
+    "pct": 0.012,
+    "n_firms": 187,
+    "n_concessioni": 1821
+  },
+  {
+    "nace": "8553",
+    "section": "P",
+    "esl_mld": 0.0521,
+    "pct": 0.012,
+    "n_firms": 1738,
+    "n_concessioni": 11694
+  },
+  {
+    "nace": "3314",
+    "section": "C",
+    "esl_mld": 0.0519,
+    "pct": 0.011,
+    "n_firms": 416,
+    "n_concessioni": 3267
+  },
+  {
+    "nace": "2360",
+    "section": "C",
+    "esl_mld": 0.0516,
+    "pct": 0.011,
+    "n_firms": 120,
+    "n_concessioni": 1551
+  },
+  {
+    "nace": "0142",
+    "section": "A",
+    "esl_mld": 0.0514,
+    "pct": 0.011,
+    "n_firms": 371,
+    "n_concessioni": 786
+  },
+  {
+    "nace": "0210",
+    "section": "A",
+    "esl_mld": 0.0514,
+    "pct": 0.011,
+    "n_firms": 569,
+    "n_concessioni": 2224
+  },
+  {
+    "nace": "2540",
+    "section": "C",
+    "esl_mld": 0.0512,
+    "pct": 0.011,
+    "n_firms": 87,
+    "n_concessioni": 1071
+  },
+  {
+    "nace": "0129",
+    "section": "A",
+    "esl_mld": 0.051,
+    "pct": 0.011,
+    "n_firms": 171,
+    "n_concessioni": 679
+  },
+  {
+    "nace": "1012",
+    "section": "C",
+    "esl_mld": 0.0507,
+    "pct": 0.011,
+    "n_firms": 65,
+    "n_concessioni": 676
+  },
+  {
+    "nace": "3512",
+    "section": "D",
+    "esl_mld": 0.0501,
+    "pct": 0.011,
+    "n_firms": 15,
+    "n_concessioni": 176
+  },
+  {
+    "nace": "6512",
+    "section": "K",
+    "esl_mld": 0.0491,
+    "pct": 0.011,
+    "n_firms": 111,
+    "n_concessioni": 562
+  },
+  {
+    "nace": "2700",
+    "section": "C",
+    "esl_mld": 0.0483,
+    "pct": 0.011,
+    "n_firms": 126,
+    "n_concessioni": 1256
+  },
+  {
+    "nace": "6130",
+    "section": "J",
+    "esl_mld": 0.0482,
+    "pct": 0.011,
+    "n_firms": 28,
+    "n_concessioni": 325
+  },
+  {
+    "nace": "4700",
+    "section": "G",
+    "esl_mld": 0.0482,
+    "pct": 0.011,
+    "n_firms": 226,
+    "n_concessioni": 1538
+  },
+  {
+    "nace": "1031",
+    "section": "C",
+    "esl_mld": 0.0481,
+    "pct": 0.011,
+    "n_firms": 22,
+    "n_concessioni": 245
+  },
+  {
+    "nace": "9420",
+    "section": "S",
+    "esl_mld": 0.0478,
+    "pct": 0.011,
+    "n_firms": 127,
+    "n_concessioni": 930
+  },
+  {
+    "nace": "5920",
+    "section": "J",
+    "esl_mld": 0.0471,
+    "pct": 0.01,
+    "n_firms": 951,
+    "n_concessioni": 4289
+  },
+  {
+    "nace": "5810",
+    "section": "J",
+    "esl_mld": 0.047,
+    "pct": 0.01,
+    "n_firms": 339,
+    "n_concessioni": 1922
+  },
+  {
+    "nace": "4100",
+    "section": "F",
+    "esl_mld": 0.0468,
+    "pct": 0.01,
+    "n_firms": 774,
+    "n_concessioni": 3582
+  },
+  {
+    "nace": "9411",
+    "section": "S",
+    "esl_mld": 0.0467,
+    "pct": 0.01,
+    "n_firms": 336,
+    "n_concessioni": 2697
+  },
+  {
+    "nace": "0147",
+    "section": "A",
+    "esl_mld": 0.046,
+    "pct": 0.01,
+    "n_firms": 315,
+    "n_concessioni": 840
+  },
+  {
+    "nace": "2800",
+    "section": "C",
+    "esl_mld": 0.0446,
+    "pct": 0.01,
+    "n_firms": 128,
+    "n_concessioni": 1168
+  },
+  {
+    "nace": "2341",
+    "section": "C",
+    "esl_mld": 0.0439,
+    "pct": 0.01,
+    "n_firms": 380,
+    "n_concessioni": 3632
+  },
+  {
+    "nace": "4910",
+    "section": "H",
+    "esl_mld": 0.0438,
+    "pct": 0.01,
+    "n_firms": 27,
+    "n_concessioni": 369
+  },
+  {
+    "nace": "3510",
+    "section": "D",
+    "esl_mld": 0.0435,
+    "pct": 0.01,
+    "n_firms": 123,
+    "n_concessioni": 400
+  },
+  {
+    "nace": "8520",
+    "section": "P",
+    "esl_mld": 0.0431,
+    "pct": 0.01,
+    "n_firms": 313,
+    "n_concessioni": 4244
+  },
+  {
+    "nace": "4721",
+    "section": "G",
+    "esl_mld": 0.0422,
+    "pct": 0.009,
+    "n_firms": 1326,
+    "n_concessioni": 5544
+  },
+  {
+    "nace": "2060",
+    "section": "C",
+    "esl_mld": 0.0416,
+    "pct": 0.009,
+    "n_firms": 29,
+    "n_concessioni": 515
+  },
+  {
+    "nace": "6399",
+    "section": "J",
+    "esl_mld": 0.0412,
+    "pct": 0.009,
+    "n_firms": 620,
+    "n_concessioni": 2973
+  },
+  {
+    "nace": "5819",
+    "section": "J",
+    "esl_mld": 0.0409,
+    "pct": 0.009,
+    "n_firms": 550,
+    "n_concessioni": 2490
+  },
+  {
+    "nace": "6492",
+    "section": "K",
+    "esl_mld": 0.0407,
+    "pct": 0.009,
+    "n_firms": 383,
+    "n_concessioni": 2635
+  },
+  {
+    "nace": "9400",
+    "section": "S",
+    "esl_mld": 0.0404,
+    "pct": 0.009,
+    "n_firms": 1123,
+    "n_concessioni": 4762
+  },
+  {
+    "nace": "7830",
+    "section": "N",
+    "esl_mld": 0.0402,
+    "pct": 0.009,
+    "n_firms": 57,
+    "n_concessioni": 322
+  },
+  {
+    "nace": "1720",
+    "section": "C",
+    "esl_mld": 0.0392,
+    "pct": 0.009,
+    "n_firms": 85,
+    "n_concessioni": 956
+  },
+  {
+    "nace": "1412",
+    "section": "C",
+    "esl_mld": 0.0388,
+    "pct": 0.009,
+    "n_firms": 216,
+    "n_concessioni": 2097
+  },
+  {
+    "nace": "2600",
+    "section": "C",
+    "esl_mld": 0.0388,
+    "pct": 0.009,
+    "n_firms": 103,
+    "n_concessioni": 1056
+  },
+  {
+    "nace": "2020",
+    "section": "C",
+    "esl_mld": 0.0387,
+    "pct": 0.009,
+    "n_firms": 53,
+    "n_concessioni": 701
+  },
+  {
+    "nace": "2210",
+    "section": "C",
+    "esl_mld": 0.038,
+    "pct": 0.008,
+    "n_firms": 54,
+    "n_concessioni": 767
+  },
+  {
+    "nace": "6100",
+    "section": "J",
+    "esl_mld": 0.038,
+    "pct": 0.008,
+    "n_firms": 88,
+    "n_concessioni": 2087
+  },
+  {
+    "nace": "2362",
+    "section": "C",
+    "esl_mld": 0.0373,
+    "pct": 0.008,
+    "n_firms": 46,
+    "n_concessioni": 588
+  },
+  {
+    "nace": "0120",
+    "section": "A",
+    "esl_mld": 0.0366,
+    "pct": 0.008,
+    "n_firms": 497,
+    "n_concessioni": 1358
+  },
+  {
+    "nace": "5590",
+    "section": "I",
+    "esl_mld": 0.0365,
+    "pct": 0.008,
+    "n_firms": 443,
+    "n_concessioni": 3697
+  },
+  {
+    "nace": "4754",
+    "section": "G",
+    "esl_mld": 0.0362,
+    "pct": 0.008,
+    "n_firms": 555,
+    "n_concessioni": 3758
+  },
+  {
+    "nace": "2590",
+    "section": "C",
+    "esl_mld": 0.0358,
+    "pct": 0.008,
+    "n_firms": 90,
+    "n_concessioni": 999
+  },
+  {
+    "nace": "2440",
+    "section": "C",
+    "esl_mld": 0.0354,
+    "pct": 0.008,
+    "n_firms": 15,
+    "n_concessioni": 208
+  },
+  {
+    "nace": "2430",
+    "section": "C",
+    "esl_mld": 0.0353,
+    "pct": 0.008,
+    "n_firms": 34,
+    "n_concessioni": 332
+  },
+  {
+    "nace": "6629",
+    "section": "K",
+    "esl_mld": 0.0352,
+    "pct": 0.008,
+    "n_firms": 123,
+    "n_concessioni": 734
+  },
+  {
+    "nace": "8600",
+    "section": "Q",
+    "esl_mld": 0.0348,
+    "pct": 0.008,
+    "n_firms": 148,
+    "n_concessioni": 1418
+  },
+  {
+    "nace": "1060",
+    "section": "C",
+    "esl_mld": 0.0345,
+    "pct": 0.008,
+    "n_firms": 13,
+    "n_concessioni": 146
+  },
+  {
+    "nace": "7733",
+    "section": "N",
+    "esl_mld": 0.0341,
+    "pct": 0.008,
+    "n_firms": 282,
+    "n_concessioni": 2046
+  },
+  {
+    "nace": "4726",
+    "section": "G",
+    "esl_mld": 0.034,
+    "pct": 0.008,
+    "n_firms": 392,
+    "n_concessioni": 2371
+  },
+  {
+    "nace": "0123",
+    "section": "A",
+    "esl_mld": 0.0337,
+    "pct": 0.007,
+    "n_firms": 436,
+    "n_concessioni": 1215
+  },
+  {
+    "nace": "2431",
+    "section": "C",
+    "esl_mld": 0.0325,
+    "pct": 0.007,
+    "n_firms": 15,
+    "n_concessioni": 182
+  },
+  {
+    "nace": "2311",
+    "section": "C",
+    "esl_mld": 0.0323,
+    "pct": 0.007,
+    "n_firms": 16,
+    "n_concessioni": 132
+  },
+  {
+    "nace": "3311",
+    "section": "C",
+    "esl_mld": 0.0323,
+    "pct": 0.007,
+    "n_firms": 381,
+    "n_concessioni": 2396
+  },
+  {
+    "nace": "8532",
+    "section": "P",
+    "esl_mld": 0.0322,
+    "pct": 0.007,
+    "n_firms": 332,
+    "n_concessioni": 2531
+  },
+  {
+    "nace": "9524",
+    "section": "S",
+    "esl_mld": 0.0321,
+    "pct": 0.007,
+    "n_firms": 700,
+    "n_concessioni": 4249
+  },
+  {
+    "nace": "2314",
+    "section": "C",
+    "esl_mld": 0.0316,
+    "pct": 0.007,
+    "n_firms": 21,
+    "n_concessioni": 225
+  },
+  {
+    "nace": "1062",
+    "section": "C",
+    "esl_mld": 0.0315,
+    "pct": 0.007,
+    "n_firms": 6,
+    "n_concessioni": 82
+  },
+  {
+    "nace": "5600",
+    "section": "I",
+    "esl_mld": 0.031,
+    "pct": 0.007,
+    "n_firms": 288,
+    "n_concessioni": 2237
+  },
+  {
+    "nace": "4615",
+    "section": "G",
+    "esl_mld": 0.0302,
+    "pct": 0.007,
+    "n_firms": 1041,
+    "n_concessioni": 4796
+  },
+  {
+    "nace": "2320",
+    "section": "C",
+    "esl_mld": 0.0302,
+    "pct": 0.007,
+    "n_firms": 60,
+    "n_concessioni": 662
+  },
+  {
+    "nace": "8030",
+    "section": "N",
+    "esl_mld": 0.0299,
+    "pct": 0.007,
+    "n_firms": 539,
+    "n_concessioni": 3336
+  },
+  {
+    "nace": "4612",
+    "section": "G",
+    "esl_mld": 0.0298,
+    "pct": 0.007,
+    "n_firms": 862,
+    "n_concessioni": 3704
+  },
+  {
+    "nace": "8552",
+    "section": "P",
+    "esl_mld": 0.0297,
+    "pct": 0.007,
+    "n_firms": 923,
+    "n_concessioni": 4552
+  },
+  {
+    "nace": "9101",
+    "section": "R",
+    "esl_mld": 0.0293,
+    "pct": 0.006,
+    "n_firms": 181,
+    "n_concessioni": 1564
+  },
+  {
+    "nace": "4630",
+    "section": "G",
+    "esl_mld": 0.0291,
+    "pct": 0.006,
+    "n_firms": 156,
+    "n_concessioni": 1095
+  },
+  {
+    "nace": "4942",
+    "section": "H",
+    "esl_mld": 0.0291,
+    "pct": 0.006,
+    "n_firms": 362,
+    "n_concessioni": 2594
+  },
+  {
+    "nace": "0100",
+    "section": "A",
+    "esl_mld": 0.0287,
+    "pct": 0.006,
+    "n_firms": 226,
+    "n_concessioni": 854
+  },
+  {
+    "nace": "8620",
+    "section": "Q",
+    "esl_mld": 0.0282,
+    "pct": 0.006,
+    "n_firms": 230,
+    "n_concessioni": 2071
+  },
+  {
+    "nace": "2000",
+    "section": "C",
+    "esl_mld": 0.028,
+    "pct": 0.006,
+    "n_firms": 55,
+    "n_concessioni": 519
+  },
+  {
+    "nace": "3319",
+    "section": "C",
+    "esl_mld": 0.0279,
+    "pct": 0.006,
+    "n_firms": 208,
+    "n_concessioni": 1474
+  },
+  {
+    "nace": "3213",
+    "section": "C",
+    "esl_mld": 0.0276,
+    "pct": 0.006,
+    "n_firms": 293,
+    "n_concessioni": 2324
+  },
+  {
+    "nace": "1394",
+    "section": "C",
+    "esl_mld": 0.0273,
+    "pct": 0.006,
+    "n_firms": 84,
+    "n_concessioni": 1088
+  },
+  {
+    "nace": "8531",
+    "section": "P",
+    "esl_mld": 0.0266,
+    "pct": 0.006,
+    "n_firms": 217,
+    "n_concessioni": 2114
+  },
+  {
+    "nace": "8530",
+    "section": "P",
+    "esl_mld": 0.0266,
+    "pct": 0.006,
+    "n_firms": 16,
+    "n_concessioni": 251
+  },
+  {
+    "nace": "8120",
+    "section": "N",
+    "esl_mld": 0.0265,
+    "pct": 0.006,
+    "n_firms": 686,
+    "n_concessioni": 3504
+  },
+  {
+    "nace": "6391",
+    "section": "J",
+    "esl_mld": 0.0264,
+    "pct": 0.006,
+    "n_firms": 159,
+    "n_concessioni": 832
+  },
+  {
+    "nace": "1710",
+    "section": "C",
+    "esl_mld": 0.0263,
+    "pct": 0.006,
+    "n_firms": 10,
+    "n_concessioni": 110
+  },
+  {
+    "nace": "2441",
+    "section": "C",
+    "esl_mld": 0.026,
+    "pct": 0.006,
+    "n_firms": 72,
+    "n_concessioni": 631
+  },
+  {
+    "nace": "4510",
+    "section": "G",
+    "esl_mld": 0.0259,
+    "pct": 0.006,
+    "n_firms": 209,
+    "n_concessioni": 1112
+  },
+  {
+    "nace": "1420",
+    "section": "C",
+    "esl_mld": 0.0259,
+    "pct": 0.006,
+    "n_firms": 142,
+    "n_concessioni": 1127
+  },
+  {
+    "nace": "4330",
+    "section": "F",
+    "esl_mld": 0.0257,
+    "pct": 0.006,
+    "n_firms": 322,
+    "n_concessioni": 1886
+  },
+  {
+    "nace": "6203",
+    "section": "J",
+    "esl_mld": 0.0254,
+    "pct": 0.006,
+    "n_firms": 226,
+    "n_concessioni": 1442
+  },
+  {
+    "nace": "7020",
+    "section": "M",
+    "esl_mld": 0.0254,
+    "pct": 0.006,
+    "n_firms": 393,
+    "n_concessioni": 1715
+  },
+  {
+    "nace": "3220",
+    "section": "C",
+    "esl_mld": 0.0254,
+    "pct": 0.006,
+    "n_firms": 163,
+    "n_concessioni": 1360
+  },
+  {
+    "nace": "5500",
+    "section": "I",
+    "esl_mld": 0.0252,
+    "pct": 0.006,
+    "n_firms": 36,
+    "n_concessioni": 566
+  },
+  {
+    "nace": "9529",
+    "section": "S",
+    "esl_mld": 0.0249,
+    "pct": 0.006,
+    "n_firms": 489,
+    "n_concessioni": 2797
+  },
+  {
+    "nace": "4670",
+    "section": "G",
+    "esl_mld": 0.0246,
+    "pct": 0.005,
+    "n_firms": 90,
+    "n_concessioni": 806
+  },
+  {
+    "nace": "6511",
+    "section": "K",
+    "esl_mld": 0.0244,
+    "pct": 0.005,
+    "n_firms": 56,
+    "n_concessioni": 581
+  },
+  {
+    "nace": "9491",
+    "section": "S",
+    "esl_mld": 0.0238,
+    "pct": 0.005,
+    "n_firms": 109,
+    "n_concessioni": 983
+  },
+  {
+    "nace": "2752",
+    "section": "C",
+    "esl_mld": 0.0238,
+    "pct": 0.005,
+    "n_firms": 88,
+    "n_concessioni": 910
+  },
+  {
+    "nace": "1430",
+    "section": "C",
+    "esl_mld": 0.0237,
+    "pct": 0.005,
+    "n_firms": 120,
+    "n_concessioni": 1078
+  },
+  {
+    "nace": "4600",
+    "section": "G",
+    "esl_mld": 0.0236,
+    "pct": 0.005,
+    "n_firms": 117,
+    "n_concessioni": 595
+  },
+  {
+    "nace": "6612",
+    "section": "K",
+    "esl_mld": 0.0233,
+    "pct": 0.005,
+    "n_firms": 61,
+    "n_concessioni": 426
+  },
+  {
+    "nace": "7430",
+    "section": "M",
+    "esl_mld": 0.0231,
+    "pct": 0.005,
+    "n_firms": 432,
+    "n_concessioni": 2570
+  },
+  {
+    "nace": "5620",
+    "section": "I",
+    "esl_mld": 0.0227,
+    "pct": 0.005,
+    "n_firms": 596,
+    "n_concessioni": 2831
+  },
+  {
+    "nace": "4900",
+    "section": "H",
+    "esl_mld": 0.0225,
+    "pct": 0.005,
+    "n_firms": 62,
+    "n_concessioni": 454
+  },
+  {
+    "nace": "1811",
+    "section": "C",
+    "esl_mld": 0.0224,
+    "pct": 0.005,
+    "n_firms": 32,
+    "n_concessioni": 249
+  },
+  {
+    "nace": "1393",
+    "section": "C",
+    "esl_mld": 0.0223,
+    "pct": 0.005,
+    "n_firms": 54,
+    "n_concessioni": 638
+  },
+  {
+    "nace": "4750",
+    "section": "G",
+    "esl_mld": 0.0217,
+    "pct": 0.005,
+    "n_firms": 221,
+    "n_concessioni": 1321
+  },
+  {
+    "nace": "2890",
+    "section": "C",
+    "esl_mld": 0.0213,
+    "pct": 0.005,
+    "n_firms": 59,
+    "n_concessioni": 661
+  },
+  {
+    "nace": "3810",
+    "section": "E",
+    "esl_mld": 0.0211,
+    "pct": 0.005,
+    "n_firms": 46,
+    "n_concessioni": 516
+  },
+  {
+    "nace": "9000",
+    "section": "R",
+    "esl_mld": 0.0209,
+    "pct": 0.005,
+    "n_firms": 317,
+    "n_concessioni": 1883
+  },
+  {
+    "nace": "1090",
+    "section": "C",
+    "esl_mld": 0.0207,
+    "pct": 0.005,
+    "n_firms": 32,
+    "n_concessioni": 381
+  },
+  {
+    "nace": "2100",
+    "section": "C",
+    "esl_mld": 0.0205,
+    "pct": 0.005,
+    "n_firms": 19,
+    "n_concessioni": 184
+  },
+  {
+    "nace": "0149",
+    "section": "A",
+    "esl_mld": 0.02,
+    "pct": 0.004,
+    "n_firms": 375,
+    "n_concessioni": 950
+  },
+  {
+    "nace": "0130",
+    "section": "A",
+    "esl_mld": 0.0197,
+    "pct": 0.004,
+    "n_firms": 416,
+    "n_concessioni": 1404
+  },
+  {
+    "nace": "0162",
+    "section": "A",
+    "esl_mld": 0.0197,
+    "pct": 0.004,
+    "n_firms": 164,
+    "n_concessioni": 729
+  },
+  {
+    "nace": "9522",
+    "section": "S",
+    "esl_mld": 0.0195,
+    "pct": 0.004,
+    "n_firms": 475,
+    "n_concessioni": 2855
+  },
+  {
+    "nace": "2053",
+    "section": "C",
+    "esl_mld": 0.0194,
+    "pct": 0.004,
+    "n_firms": 80,
+    "n_concessioni": 850
+  },
+  {
+    "nace": "9512",
+    "section": "S",
+    "esl_mld": 0.0191,
+    "pct": 0.004,
+    "n_firms": 384,
+    "n_concessioni": 2179
+  },
+  {
+    "nace": "3316",
+    "section": "C",
+    "esl_mld": 0.0189,
+    "pct": 0.004,
+    "n_firms": 64,
+    "n_concessioni": 451
+  },
+  {
+    "nace": "2560",
+    "section": "C",
+    "esl_mld": 0.0188,
+    "pct": 0.004,
+    "n_firms": 73,
+    "n_concessioni": 755
+  },
+  {
+    "nace": "4723",
+    "section": "G",
+    "esl_mld": 0.0188,
+    "pct": 0.004,
+    "n_firms": 851,
+    "n_concessioni": 3264
+  },
+  {
+    "nace": "0810",
+    "section": "B",
+    "esl_mld": 0.0187,
+    "pct": 0.004,
+    "n_firms": 40,
+    "n_concessioni": 457
+  },
+  {
+    "nace": "2364",
+    "section": "C",
+    "esl_mld": 0.0186,
+    "pct": 0.004,
+    "n_firms": 27,
+    "n_concessioni": 389
+  },
+  {
+    "nace": "4789",
+    "section": "G",
+    "esl_mld": 0.018,
+    "pct": 0.004,
+    "n_firms": 429,
+    "n_concessioni": 2197
+  },
+  {
+    "nace": "4640",
+    "section": "G",
+    "esl_mld": 0.0176,
+    "pct": 0.004,
+    "n_firms": 62,
+    "n_concessioni": 316
+  },
+  {
+    "nace": "2652",
+    "section": "C",
+    "esl_mld": 0.0176,
+    "pct": 0.004,
+    "n_firms": 74,
+    "n_concessioni": 615
+  },
+  {
+    "nace": "1810",
+    "section": "C",
+    "esl_mld": 0.0169,
+    "pct": 0.004,
+    "n_firms": 68,
+    "n_concessioni": 612
+  },
+  {
+    "nace": "2530",
+    "section": "C",
+    "esl_mld": 0.0168,
+    "pct": 0.004,
+    "n_firms": 46,
+    "n_concessioni": 453
+  },
+  {
+    "nace": "0164",
+    "section": "A",
+    "esl_mld": 0.0167,
+    "pct": 0.004,
+    "n_firms": 31,
+    "n_concessioni": 287
+  },
+  {
+    "nace": "4782",
+    "section": "G",
+    "esl_mld": 0.0167,
+    "pct": 0.004,
+    "n_firms": 762,
+    "n_concessioni": 4068
+  },
+  {
+    "nace": "4635",
+    "section": "G",
+    "esl_mld": 0.0164,
+    "pct": 0.004,
+    "n_firms": 57,
+    "n_concessioni": 431
+  },
+  {
+    "nace": "2365",
+    "section": "C",
+    "esl_mld": 0.0162,
+    "pct": 0.004,
+    "n_firms": 18,
+    "n_concessioni": 139
+  },
+  {
+    "nace": "6200",
+    "section": "J",
+    "esl_mld": 0.0162,
+    "pct": 0.004,
+    "n_firms": 95,
+    "n_concessioni": 593
+  },
+  {
+    "nace": "7310",
+    "section": "M",
+    "esl_mld": 0.0156,
+    "pct": 0.003,
+    "n_firms": 235,
+    "n_concessioni": 1400
+  },
+  {
+    "nace": "4770",
+    "section": "G",
+    "esl_mld": 0.0151,
+    "pct": 0.003,
+    "n_firms": 110,
+    "n_concessioni": 935
+  },
+  {
+    "nace": "0891",
+    "section": "B",
+    "esl_mld": 0.0151,
+    "pct": 0.003,
+    "n_firms": 4,
+    "n_concessioni": 62
+  },
+  {
+    "nace": "5821",
+    "section": "J",
+    "esl_mld": 0.0146,
+    "pct": 0.003,
+    "n_firms": 89,
+    "n_concessioni": 494
+  },
+  {
+    "nace": "0240",
+    "section": "A",
+    "esl_mld": 0.0144,
+    "pct": 0.003,
+    "n_firms": 141,
+    "n_concessioni": 781
+  },
+  {
+    "nace": "1820",
+    "section": "C",
+    "esl_mld": 0.0143,
+    "pct": 0.003,
+    "n_firms": 81,
+    "n_concessioni": 552
+  },
+  {
+    "nace": "0145",
+    "section": "A",
+    "esl_mld": 0.014,
+    "pct": 0.003,
+    "n_firms": 389,
+    "n_concessioni": 915
+  },
+  {
+    "nace": "5121",
+    "section": "H",
+    "esl_mld": 0.0139,
+    "pct": 0.003,
+    "n_firms": 12,
+    "n_concessioni": 184
+  },
+  {
+    "nace": "0990",
+    "section": "B",
+    "esl_mld": 0.0138,
+    "pct": 0.003,
+    "n_firms": 20,
+    "n_concessioni": 108
+  },
+  {
+    "nace": "2349",
+    "section": "C",
+    "esl_mld": 0.0134,
+    "pct": 0.003,
+    "n_firms": 38,
+    "n_concessioni": 390
+  },
+  {
+    "nace": "7730",
+    "section": "N",
+    "esl_mld": 0.0134,
+    "pct": 0.003,
+    "n_firms": 67,
+    "n_concessioni": 648
+  },
+  {
+    "nace": "6621",
+    "section": "K",
+    "esl_mld": 0.0133,
+    "pct": 0.003,
+    "n_firms": 801,
+    "n_concessioni": 3204
+  },
+  {
+    "nace": "6430",
+    "section": "K",
+    "esl_mld": 0.0133,
+    "pct": 0.003,
+    "n_firms": 30,
+    "n_concessioni": 126
+  },
+  {
+    "nace": "3830",
+    "section": "E",
+    "esl_mld": 0.0132,
+    "pct": 0.003,
+    "n_firms": 47,
+    "n_concessioni": 501
+  },
+  {
+    "nace": "3099",
+    "section": "C",
+    "esl_mld": 0.0131,
+    "pct": 0.003,
+    "n_firms": 16,
+    "n_concessioni": 340
+  },
+  {
+    "nace": "4200",
+    "section": "F",
+    "esl_mld": 0.0129,
+    "pct": 0.003,
+    "n_firms": 78,
+    "n_concessioni": 580
+  },
+  {
+    "nace": "2040",
+    "section": "C",
+    "esl_mld": 0.0128,
+    "pct": 0.003,
+    "n_firms": 14,
+    "n_concessioni": 183
+  },
+  {
+    "nace": "6611",
+    "section": "K",
+    "esl_mld": 0.0126,
+    "pct": 0.003,
+    "n_firms": 26,
+    "n_concessioni": 186
+  },
+  {
+    "nace": "2823",
+    "section": "C",
+    "esl_mld": 0.0125,
+    "pct": 0.003,
+    "n_firms": 74,
+    "n_concessioni": 634
+  },
+  {
+    "nace": "2051",
+    "section": "C",
+    "esl_mld": 0.0125,
+    "pct": 0.003,
+    "n_firms": 59,
+    "n_concessioni": 553
+  },
+  {
+    "nace": "4390",
+    "section": "F",
+    "esl_mld": 0.0124,
+    "pct": 0.003,
+    "n_firms": 48,
+    "n_concessioni": 587
+  },
+  {
+    "nace": "0124",
+    "section": "A",
+    "esl_mld": 0.0124,
+    "pct": 0.003,
+    "n_firms": 368,
+    "n_concessioni": 896
+  },
+  {
+    "nace": "2591",
+    "section": "C",
+    "esl_mld": 0.0122,
+    "pct": 0.003,
+    "n_firms": 25,
+    "n_concessioni": 320
+  },
+  {
+    "nace": "2340",
+    "section": "C",
+    "esl_mld": 0.0119,
+    "pct": 0.003,
+    "n_firms": 22,
+    "n_concessioni": 243
+  },
+  {
+    "nace": "1100",
+    "section": "C",
+    "esl_mld": 0.0118,
+    "pct": 0.003,
+    "n_firms": 15,
+    "n_concessioni": 157
+  },
+  {
+    "nace": "9412",
+    "section": "S",
+    "esl_mld": 0.0118,
+    "pct": 0.003,
+    "n_firms": 80,
+    "n_concessioni": 417
+  },
+  {
+    "nace": "8500",
+    "section": "P",
+    "esl_mld": 0.0118,
+    "pct": 0.003,
+    "n_firms": 147,
+    "n_concessioni": 1280
+  },
+  {
+    "nace": "0321",
+    "section": "A",
+    "esl_mld": 0.0117,
+    "pct": 0.003,
+    "n_firms": 315,
+    "n_concessioni": 755
+  },
+  {
+    "nace": "0112",
+    "section": "A",
+    "esl_mld": 0.0114,
+    "pct": 0.003,
+    "n_firms": 111,
+    "n_concessioni": 269
+  },
+  {
+    "nace": "7731",
+    "section": "N",
+    "esl_mld": 0.0109,
+    "pct": 0.002,
+    "n_firms": 74,
+    "n_concessioni": 471
+  },
+  {
+    "nace": "2930",
+    "section": "C",
+    "esl_mld": 0.0107,
+    "pct": 0.002,
+    "n_firms": 16,
+    "n_concessioni": 201
+  },
+  {
+    "nace": "7735",
+    "section": "N",
+    "esl_mld": 0.0107,
+    "pct": 0.002,
+    "n_firms": 87,
+    "n_concessioni": 286
+  },
+  {
+    "nace": "1040",
+    "section": "C",
+    "esl_mld": 0.0107,
+    "pct": 0.002,
+    "n_firms": 100,
+    "n_concessioni": 546
+  },
+  {
+    "nace": "1070",
+    "section": "C",
+    "esl_mld": 0.0105,
+    "pct": 0.002,
+    "n_firms": 52,
+    "n_concessioni": 488
+  },
+  {
+    "nace": "6310",
+    "section": "J",
+    "esl_mld": 0.0103,
+    "pct": 0.002,
+    "n_firms": 80,
+    "n_concessioni": 524
+  },
+  {
+    "nace": "0140",
+    "section": "A",
+    "esl_mld": 0.0102,
+    "pct": 0.002,
+    "n_firms": 141,
+    "n_concessioni": 341
+  },
+  {
+    "nace": "2344",
+    "section": "C",
+    "esl_mld": 0.0101,
+    "pct": 0.002,
+    "n_firms": 32,
+    "n_concessioni": 285
+  },
+  {
+    "nace": "0128",
+    "section": "A",
+    "esl_mld": 0.0101,
+    "pct": 0.002,
+    "n_firms": 166,
+    "n_concessioni": 493
+  },
+  {
+    "nace": "2824",
+    "section": "C",
+    "esl_mld": 0.0101,
+    "pct": 0.002,
+    "n_firms": 19,
+    "n_concessioni": 211
+  },
+  {
+    "nace": "8290",
+    "section": "N",
+    "esl_mld": 0.0096,
+    "pct": 0.002,
+    "n_firms": 308,
+    "n_concessioni": 1184
+  },
+  {
+    "nace": "2017",
+    "section": "C",
+    "esl_mld": 0.0095,
+    "pct": 0.002,
+    "n_firms": 16,
+    "n_concessioni": 131
+  },
+  {
+    "nace": "1200",
+    "section": "C",
+    "esl_mld": 0.0094,
+    "pct": 0.002,
+    "n_firms": 19,
+    "n_concessioni": 123
+  },
+  {
+    "nace": "6400",
+    "section": "K",
+    "esl_mld": 0.0092,
+    "pct": 0.002,
+    "n_firms": 195,
+    "n_concessioni": 509
+  },
+  {
+    "nace": "2731",
+    "section": "C",
+    "esl_mld": 0.009,
+    "pct": 0.002,
+    "n_firms": 9,
+    "n_concessioni": 39
+  },
+  {
+    "nace": "0311",
+    "section": "A",
+    "esl_mld": 0.0088,
+    "pct": 0.002,
+    "n_firms": 756,
+    "n_concessioni": 1690
+  },
+  {
+    "nace": "6900",
+    "section": "M",
+    "esl_mld": 0.0077,
+    "pct": 0.002,
+    "n_firms": 284,
+    "n_concessioni": 1267
+  },
+  {
+    "nace": "4720",
+    "section": "G",
+    "esl_mld": 0.0073,
+    "pct": 0.002,
+    "n_firms": 143,
+    "n_concessioni": 876
+  },
+  {
+    "nace": "1500",
+    "section": "C",
+    "esl_mld": 0.0073,
+    "pct": 0.002,
+    "n_firms": 4,
+    "n_concessioni": 37
+  },
+  {
+    "nace": "1106",
+    "section": "C",
+    "esl_mld": 0.0072,
+    "pct": 0.002,
+    "n_firms": 3,
+    "n_concessioni": 32
+  },
+  {
+    "nace": "1300",
+    "section": "C",
+    "esl_mld": 0.0072,
+    "pct": 0.002,
+    "n_firms": 25,
+    "n_concessioni": 234
+  },
+  {
+    "nace": "9900",
+    "section": "U",
+    "esl_mld": 0.0072,
+    "pct": 0.002,
+    "n_firms": 42,
+    "n_concessioni": 348
+  },
+  {
+    "nace": "3520",
+    "section": "D",
+    "esl_mld": 0.0071,
+    "pct": 0.002,
+    "n_firms": 56,
+    "n_concessioni": 272
+  },
+  {
+    "nace": "7400",
+    "section": "M",
+    "esl_mld": 0.0069,
+    "pct": 0.002,
+    "n_firms": 134,
+    "n_concessioni": 595
+  },
+  {
+    "nace": "2200",
+    "section": "C",
+    "esl_mld": 0.0069,
+    "pct": 0.002,
+    "n_firms": 13,
+    "n_concessioni": 121
+  },
+  {
+    "nace": "4530",
+    "section": "G",
+    "esl_mld": 0.0068,
+    "pct": 0.002,
+    "n_firms": 85,
+    "n_concessioni": 537
+  },
+  {
+    "nace": "4213",
+    "section": "F",
+    "esl_mld": 0.0064,
+    "pct": 0.001,
+    "n_firms": 27,
+    "n_concessioni": 232
+  },
+  {
+    "nace": "9523",
+    "section": "S",
+    "esl_mld": 0.0064,
+    "pct": 0.001,
+    "n_firms": 117,
+    "n_concessioni": 658
+  },
+  {
+    "nace": "1390",
+    "section": "C",
+    "esl_mld": 0.0063,
+    "pct": 0.001,
+    "n_firms": 21,
+    "n_concessioni": 213
+  },
+  {
+    "nace": "4763",
+    "section": "G",
+    "esl_mld": 0.0062,
+    "pct": 0.001,
+    "n_firms": 120,
+    "n_concessioni": 788
+  },
+  {
+    "nace": "0143",
+    "section": "A",
+    "esl_mld": 0.0062,
+    "pct": 0.001,
+    "n_firms": 205,
+    "n_concessioni": 535
+  },
+  {
+    "nace": "3010",
+    "section": "C",
+    "esl_mld": 0.0061,
+    "pct": 0.001,
+    "n_firms": 67,
+    "n_concessioni": 440
+  },
+  {
+    "nace": "5800",
+    "section": "J",
+    "esl_mld": 0.0061,
+    "pct": 0.001,
+    "n_firms": 42,
+    "n_concessioni": 281
+  },
+  {
+    "nace": "4320",
+    "section": "F",
+    "esl_mld": 0.0061,
+    "pct": 0.001,
+    "n_firms": 70,
+    "n_concessioni": 379
+  },
+  {
+    "nace": "6830",
+    "section": "L",
+    "esl_mld": 0.006,
+    "pct": 0.001,
+    "n_firms": 104,
+    "n_concessioni": 314
+  },
+  {
+    "nace": "0800",
+    "section": "B",
+    "esl_mld": 0.0057,
+    "pct": 0.001,
+    "n_firms": 20,
+    "n_concessioni": 212
+  },
+  {
+    "nace": "6491",
+    "section": "K",
+    "esl_mld": 0.0056,
+    "pct": 0.001,
+    "n_firms": 32,
+    "n_concessioni": 102
+  },
+  {
+    "nace": "5812",
+    "section": "J",
+    "esl_mld": 0.0053,
+    "pct": 0.001,
+    "n_firms": 57,
+    "n_concessioni": 360
+  },
+  {
+    "nace": "4290",
+    "section": "F",
+    "esl_mld": 0.0052,
+    "pct": 0.001,
+    "n_firms": 4,
+    "n_concessioni": 53
+  },
+  {
+    "nace": "4710",
+    "section": "G",
+    "esl_mld": 0.005,
+    "pct": 0.001,
+    "n_firms": 75,
+    "n_concessioni": 399
+  },
+  {
+    "nace": "7200",
+    "section": "M",
+    "esl_mld": 0.005,
+    "pct": 0.001,
+    "n_firms": 22,
+    "n_concessioni": 108
+  },
+  {
+    "nace": "4500",
+    "section": "G",
+    "esl_mld": 0.005,
+    "pct": 0.001,
+    "n_firms": 45,
+    "n_concessioni": 304
+  },
+  {
+    "nace": "8890",
+    "section": "Q",
+    "esl_mld": 0.0049,
+    "pct": 0.001,
+    "n_firms": 25,
+    "n_concessioni": 379
+  },
+  {
+    "nace": "1724",
+    "section": "C",
+    "esl_mld": 0.0047,
+    "pct": 0.001,
+    "n_firms": 14,
+    "n_concessioni": 184
+  },
+  {
+    "nace": "9521",
+    "section": "S",
+    "esl_mld": 0.0047,
+    "pct": 0.001,
+    "n_firms": 144,
+    "n_concessioni": 848
+  },
+  {
+    "nace": "9310",
+    "section": "R",
+    "esl_mld": 0.0045,
+    "pct": 0.001,
+    "n_firms": 77,
+    "n_concessioni": 422
+  },
+  {
+    "nace": "3310",
+    "section": "C",
+    "esl_mld": 0.0043,
+    "pct": 0.001,
+    "n_firms": 28,
+    "n_concessioni": 173
+  },
+  {
+    "nace": "8400",
+    "section": "O",
+    "esl_mld": 0.0042,
+    "pct": 0.001,
+    "n_firms": 23,
+    "n_concessioni": 97
+  },
+  {
+    "nace": "2810",
+    "section": "C",
+    "esl_mld": 0.0041,
+    "pct": 0.001,
+    "n_firms": 14,
+    "n_concessioni": 182
+  },
+  {
+    "nace": "8540",
+    "section": "P",
+    "esl_mld": 0.0041,
+    "pct": 0.001,
+    "n_firms": 74,
+    "n_concessioni": 383
+  },
+  {
+    "nace": "4610",
+    "section": "G",
+    "esl_mld": 0.0039,
+    "pct": 0.001,
+    "n_firms": 110,
+    "n_concessioni": 503
+  },
+  {
+    "nace": "0322",
+    "section": "A",
+    "esl_mld": 0.0039,
+    "pct": 0.001,
+    "n_firms": 65,
+    "n_concessioni": 195
+  },
+  {
+    "nace": "9525",
+    "section": "S",
+    "esl_mld": 0.0039,
+    "pct": 0.001,
+    "n_firms": 140,
+    "n_concessioni": 823
+  },
+  {
+    "nace": "2710",
+    "section": "C",
+    "esl_mld": 0.0037,
+    "pct": 0.001,
+    "n_firms": 14,
+    "n_concessioni": 123
+  },
+  {
+    "nace": "2300",
+    "section": "C",
+    "esl_mld": 0.0037,
+    "pct": 0.001,
+    "n_firms": 22,
+    "n_concessioni": 121
+  },
+  {
+    "nace": "4920",
+    "section": "H",
+    "esl_mld": 0.0037,
+    "pct": 0.001,
+    "n_firms": 10,
+    "n_concessioni": 104
+  },
+  {
+    "nace": "5040",
+    "section": "H",
+    "esl_mld": 0.0033,
+    "pct": 0.001,
+    "n_firms": 45,
+    "n_concessioni": 338
+  },
+  {
+    "nace": "4760",
+    "section": "G",
+    "esl_mld": 0.0033,
+    "pct": 0.001,
+    "n_firms": 10,
+    "n_concessioni": 48
+  },
+  {
+    "nace": "4650",
+    "section": "G",
+    "esl_mld": 0.0032,
+    "pct": 0.001,
+    "n_firms": 25,
+    "n_concessioni": 179
+  },
+  {
+    "nace": "6630",
+    "section": "K",
+    "esl_mld": 0.0031,
+    "pct": 0.001,
+    "n_firms": 74,
+    "n_concessioni": 351
+  },
+  {
+    "nace": "3090",
+    "section": "C",
+    "esl_mld": 0.003,
+    "pct": 0.001,
+    "n_firms": 2,
+    "n_concessioni": 32
+  },
+  {
+    "nace": "7900",
+    "section": "N",
+    "esl_mld": 0.0028,
+    "pct": 0.001,
+    "n_firms": 43,
+    "n_concessioni": 279
+  },
+  {
+    "nace": "3040",
+    "section": "C",
+    "esl_mld": 0.0028,
+    "pct": 0.001,
+    "n_firms": 2,
+    "n_concessioni": 32
+  },
+  {
+    "nace": "1050",
+    "section": "C",
+    "esl_mld": 0.0027,
+    "pct": 0.001,
+    "n_firms": 4,
+    "n_concessioni": 73
+  },
+  {
+    "nace": "1700",
+    "section": "C",
+    "esl_mld": 0.0026,
+    "pct": 0.001,
+    "n_firms": 11,
+    "n_concessioni": 74
+  },
+  {
+    "nace": "7800",
+    "section": "N",
+    "esl_mld": 0.0025,
+    "pct": 0.001,
+    "n_firms": 48,
+    "n_concessioni": 283
+  },
+  {
+    "nace": "5820",
+    "section": "J",
+    "esl_mld": 0.0022,
+    "pct": 0.0,
+    "n_firms": 43,
+    "n_concessioni": 228
+  },
+  {
+    "nace": "0230",
+    "section": "A",
+    "esl_mld": 0.0021,
+    "pct": 0.0,
+    "n_firms": 24,
+    "n_concessioni": 116
+  },
+  {
+    "nace": "2350",
+    "section": "C",
+    "esl_mld": 0.0021,
+    "pct": 0.0,
+    "n_firms": 3,
+    "n_concessioni": 51
+  },
+  {
+    "nace": "5200",
+    "section": "H",
+    "esl_mld": 0.002,
+    "pct": 0.0,
+    "n_firms": 12,
+    "n_concessioni": 59
+  },
+  {
+    "nace": "2343",
+    "section": "C",
+    "esl_mld": 0.002,
+    "pct": 0.0,
+    "n_firms": 7,
+    "n_concessioni": 76
+  },
+  {
+    "nace": "1600",
+    "section": "C",
+    "esl_mld": 0.002,
+    "pct": 0.0,
+    "n_firms": 21,
+    "n_concessioni": 108
+  },
+  {
+    "nace": "4300",
+    "section": "F",
+    "esl_mld": 0.0019,
+    "pct": 0.0,
+    "n_firms": 12,
+    "n_concessioni": 95
+  },
+  {
+    "nace": "6530",
+    "section": "K",
+    "esl_mld": 0.0019,
+    "pct": 0.0,
+    "n_firms": 15,
+    "n_concessioni": 154
+  },
+  {
+    "nace": "8413",
+    "section": "O",
+    "esl_mld": 0.0019,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 14
+  },
+  {
+    "nace": "2570",
+    "section": "C",
+    "esl_mld": 0.0018,
+    "pct": 0.0,
+    "n_firms": 7,
+    "n_concessioni": 38
+  },
+  {
+    "nace": "6510",
+    "section": "K",
+    "esl_mld": 0.0018,
+    "pct": 0.0,
+    "n_firms": 6,
+    "n_concessioni": 97
+  },
+  {
+    "nace": "9100",
+    "section": "R",
+    "esl_mld": 0.0017,
+    "pct": 0.0,
+    "n_firms": 38,
+    "n_concessioni": 202
+  },
+  {
+    "nace": "4780",
+    "section": "G",
+    "esl_mld": 0.0017,
+    "pct": 0.0,
+    "n_firms": 50,
+    "n_concessioni": 251
+  },
+  {
+    "nace": "0320",
+    "section": "A",
+    "esl_mld": 0.0016,
+    "pct": 0.0,
+    "n_firms": 17,
+    "n_concessioni": 59
+  },
+  {
+    "nace": "4220",
+    "section": "F",
+    "esl_mld": 0.0016,
+    "pct": 0.0,
+    "n_firms": 3,
+    "n_concessioni": 50
+  },
+  {
+    "nace": "1104",
+    "section": "C",
+    "esl_mld": 0.0016,
+    "pct": 0.0,
+    "n_firms": 36,
+    "n_concessioni": 177
+  },
+  {
+    "nace": "0122",
+    "section": "A",
+    "esl_mld": 0.0016,
+    "pct": 0.0,
+    "n_firms": 37,
+    "n_concessioni": 87
+  },
+  {
+    "nace": "2050",
+    "section": "C",
+    "esl_mld": 0.0016,
+    "pct": 0.0,
+    "n_firms": 8,
+    "n_concessioni": 54
+  },
+  {
+    "nace": "0510",
+    "section": "B",
+    "esl_mld": 0.0016,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 8
+  },
+  {
+    "nace": "1620",
+    "section": "C",
+    "esl_mld": 0.0015,
+    "pct": 0.0,
+    "n_firms": 16,
+    "n_concessioni": 148
+  },
+  {
+    "nace": "0893",
+    "section": "B",
+    "esl_mld": 0.0015,
+    "pct": 0.0,
+    "n_firms": 11,
+    "n_concessioni": 154
+  },
+  {
+    "nace": "0892",
+    "section": "B",
+    "esl_mld": 0.0014,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 46
+  },
+  {
+    "nace": "0620",
+    "section": "B",
+    "esl_mld": 0.0014,
+    "pct": 0.0,
+    "n_firms": 10,
+    "n_concessioni": 40
+  },
+  {
+    "nace": "6620",
+    "section": "K",
+    "esl_mld": 0.0013,
+    "pct": 0.0,
+    "n_firms": 50,
+    "n_concessioni": 180
+  },
+  {
+    "nace": "5220",
+    "section": "H",
+    "esl_mld": 0.0013,
+    "pct": 0.0,
+    "n_firms": 13,
+    "n_concessioni": 78
+  },
+  {
+    "nace": "9520",
+    "section": "S",
+    "esl_mld": 0.0012,
+    "pct": 0.0,
+    "n_firms": 30,
+    "n_concessioni": 118
+  },
+  {
+    "nace": "2680",
+    "section": "C",
+    "esl_mld": 0.0012,
+    "pct": 0.0,
+    "n_firms": 15,
+    "n_concessioni": 54
+  },
+  {
+    "nace": "7700",
+    "section": "N",
+    "esl_mld": 0.0012,
+    "pct": 0.0,
+    "n_firms": 14,
+    "n_concessioni": 83
+  },
+  {
+    "nace": "1800",
+    "section": "C",
+    "esl_mld": 0.0011,
+    "pct": 0.0,
+    "n_firms": 8,
+    "n_concessioni": 45
+  },
+  {
+    "nace": "3211",
+    "section": "C",
+    "esl_mld": 0.0011,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 43
+  },
+  {
+    "nace": "7722",
+    "section": "N",
+    "esl_mld": 0.0011,
+    "pct": 0.0,
+    "n_firms": 40,
+    "n_concessioni": 178
+  },
+  {
+    "nace": "8000",
+    "section": "N",
+    "esl_mld": 0.0011,
+    "pct": 0.0,
+    "n_firms": 17,
+    "n_concessioni": 109
+  },
+  {
+    "nace": "2900",
+    "section": "C",
+    "esl_mld": 0.001,
+    "pct": 0.0,
+    "n_firms": 12,
+    "n_concessioni": 40
+  },
+  {
+    "nace": "9600",
+    "section": "S",
+    "esl_mld": 0.001,
+    "pct": 0.0,
+    "n_firms": 17,
+    "n_concessioni": 156
+  },
+  {
+    "nace": "5910",
+    "section": "J",
+    "esl_mld": 0.0009,
+    "pct": 0.0,
+    "n_firms": 18,
+    "n_concessioni": 60
+  },
+  {
+    "nace": "0115",
+    "section": "A",
+    "esl_mld": 0.0008,
+    "pct": 0.0,
+    "n_firms": 39,
+    "n_concessioni": 91
+  },
+  {
+    "nace": "3290",
+    "section": "C",
+    "esl_mld": 0.0008,
+    "pct": 0.0,
+    "n_firms": 3,
+    "n_concessioni": 44
+  },
+  {
+    "nace": "1400",
+    "section": "C",
+    "esl_mld": 0.0008,
+    "pct": 0.0,
+    "n_firms": 16,
+    "n_concessioni": 93
+  },
+  {
+    "nace": "0116",
+    "section": "A",
+    "esl_mld": 0.0007,
+    "pct": 0.0,
+    "n_firms": 61,
+    "n_concessioni": 124
+  },
+  {
+    "nace": "3500",
+    "section": "D",
+    "esl_mld": 0.0007,
+    "pct": 0.0,
+    "n_firms": 22,
+    "n_concessioni": 58
+  },
+  {
+    "nace": "5310",
+    "section": "H",
+    "esl_mld": 0.0007,
+    "pct": 0.0,
+    "n_firms": 13,
+    "n_concessioni": 86
+  },
+  {
+    "nace": "2330",
+    "section": "C",
+    "esl_mld": 0.0005,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 18
+  },
+  {
+    "nace": "1080",
+    "section": "C",
+    "esl_mld": 0.0005,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 49
+  },
+  {
+    "nace": "3300",
+    "section": "C",
+    "esl_mld": 0.0005,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 35
+  },
+  {
+    "nace": "4940",
+    "section": "H",
+    "esl_mld": 0.0005,
+    "pct": 0.0,
+    "n_firms": 3,
+    "n_concessioni": 14
+  },
+  {
+    "nace": "1103",
+    "section": "C",
+    "esl_mld": 0.0005,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 27
+  },
+  {
+    "nace": "6520",
+    "section": "K",
+    "esl_mld": 0.0004,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 40
+  },
+  {
+    "nace": "6500",
+    "section": "K",
+    "esl_mld": 0.0004,
+    "pct": 0.0,
+    "n_firms": 17,
+    "n_concessioni": 86
+  },
+  {
+    "nace": "1711",
+    "section": "C",
+    "esl_mld": 0.0004,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 33
+  },
+  {
+    "nace": "8550",
+    "section": "P",
+    "esl_mld": 0.0004,
+    "pct": 0.0,
+    "n_firms": 21,
+    "n_concessioni": 91
+  },
+  {
+    "nace": "5900",
+    "section": "J",
+    "esl_mld": 0.0003,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 27
+  },
+  {
+    "nace": "0170",
+    "section": "A",
+    "esl_mld": 0.0003,
+    "pct": 0.0,
+    "n_firms": 25,
+    "n_concessioni": 58
+  },
+  {
+    "nace": "7710",
+    "section": "N",
+    "esl_mld": 0.0003,
+    "pct": 0.0,
+    "n_firms": 7,
+    "n_concessioni": 60
+  },
+  {
+    "nace": "1510",
+    "section": "C",
+    "esl_mld": 0.0003,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 7
+  },
+  {
+    "nace": "4740",
+    "section": "G",
+    "esl_mld": 0.0003,
+    "pct": 0.0,
+    "n_firms": 9,
+    "n_concessioni": 35
+  },
+  {
+    "nace": "7720",
+    "section": "N",
+    "esl_mld": 0.0003,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 15
+  },
+  {
+    "nace": "8100",
+    "section": "N",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 4
+  },
+  {
+    "nace": "4790",
+    "section": "G",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 11,
+    "n_concessioni": 51
+  },
+  {
+    "nace": "2750",
+    "section": "C",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 3,
+    "n_concessioni": 28
+  },
+  {
+    "nace": "0310",
+    "section": "A",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 29,
+    "n_concessioni": 72
+  },
+  {
+    "nace": "2390",
+    "section": "C",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 11
+  },
+  {
+    "nace": "0127",
+    "section": "A",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 11,
+    "n_concessioni": 26
+  },
+  {
+    "nace": "8425",
+    "section": "O",
+    "esl_mld": 0.0002,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 7
+  },
+  {
+    "nace": "0200",
+    "section": "A",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 7,
+    "n_concessioni": 16
+  },
+  {
+    "nace": "9700",
+    "section": "T",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 42
+  },
+  {
+    "nace": "2520",
+    "section": "C",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 17
+  },
+  {
+    "nace": "6490",
+    "section": "K",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 9,
+    "n_concessioni": 90
+  },
+  {
+    "nace": "9320",
+    "section": "R",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 27
+  },
+  {
+    "nace": "5300",
+    "section": "H",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 8,
+    "n_concessioni": 42
+  },
+  {
+    "nace": "0312",
+    "section": "A",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 13,
+    "n_concessioni": 30
+  },
+  {
+    "nace": "0729",
+    "section": "B",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 16
+  },
+  {
+    "nace": "5100",
+    "section": "H",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 10
+  },
+  {
+    "nace": "4310",
+    "section": "F",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 6,
+    "n_concessioni": 22
+  },
+  {
+    "nace": "9300",
+    "section": "R",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 34
+  },
+  {
+    "nace": "4620",
+    "section": "G",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 28
+  },
+  {
+    "nace": "0144",
+    "section": "A",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 6
+  },
+  {
+    "nace": "3210",
+    "section": "C",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 23
+  },
+  {
+    "nace": "8424",
+    "section": "O",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 25
+  },
+  {
+    "nace": "3200",
+    "section": "C",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 7
+  },
+  {
+    "nace": "7000",
+    "section": "M",
+    "esl_mld": 0.0001,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 12
+  },
+  {
+    "nace": "0900",
+    "section": "B",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 5
+  },
+  {
+    "nace": "0300",
+    "section": "A",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 7,
+    "n_concessioni": 14
+  },
+  {
+    "nace": "3000",
+    "section": "C",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 12
+  },
+  {
+    "nace": "8423",
+    "section": "O",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 6
+  },
+  {
+    "nace": "6600",
+    "section": "K",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 6,
+    "n_concessioni": 12
+  },
+  {
+    "nace": "0600",
+    "section": "B",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 5
+  },
+  {
+    "nace": "0500",
+    "section": "B",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 2
+  },
+  {
+    "nace": "6610",
+    "section": "K",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 5,
+    "n_concessioni": 17
+  },
+  {
+    "nace": "2650",
+    "section": "C",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 3
+  },
+  {
+    "nace": "6411",
+    "section": "K",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 3
+  },
+  {
+    "nace": "8421",
+    "section": "O",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 3,
+    "n_concessioni": 9
+  },
+  {
+    "nace": "8200",
+    "section": "N",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 4
+  },
+  {
+    "nace": "7100",
+    "section": "M",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 6,
+    "n_concessioni": 13
+  },
+  {
+    "nace": "9492",
+    "section": "S",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 4,
+    "n_concessioni": 10
+  },
+  {
+    "nace": "2730",
+    "section": "C",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 3
+  },
+  {
+    "nace": "0710",
+    "section": "B",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 1
+  },
+  {
+    "nace": "6390",
+    "section": "J",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 2
+  },
+  {
+    "nace": "9820",
+    "section": "T",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 2,
+    "n_concessioni": 3
+  },
+  {
+    "nace": "6300",
+    "section": "J",
+    "esl_mld": 0.0,
+    "pct": 0.0,
+    "n_firms": 1,
+    "n_concessioni": 1
+  }
+]

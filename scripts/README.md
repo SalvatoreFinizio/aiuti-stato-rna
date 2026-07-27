@@ -23,7 +23,7 @@ topic pages are **generated** from it.
 |------|-------------|
 | `dashboard.html`, `esploratore.html`, `index.html`, `panorama.html` | hand-authored |
 | `geografia.html`, `controllate.html`, `quadro-giuridico.html`, `green-digitale.html` | `gen_pages.py` (derived from `dashboard.html`; chrome hidden, one topic shown; injects the NUTS3 map into `geografia.html`) |
-| `innovazione.html` | `build_innovation_page.py` |
+| `innovazione.html` | `build_innovation_page.py` (sections ⑦⑧⑨ need `build_patstat_metrics.py` first) |
 | `assets/news.css` | extracted once from `dashboard.html`'s `<style>` |
 
 ## External data inputs
@@ -36,14 +36,20 @@ topic pages are **generated** from it.
 
 ## Run order
 
-### 0. Shell prep — BvD × PATSTAT joins (→ /tmp intermediates)
+### 0. PATSTAT firm metrics → `data/patstat_{firm_metrics.csv,year_metrics.csv,meta.json}`
 ```bash
-PF=~/…/Dropbox/orbis_extracted_data/bvdid_patstat_correspondence/bvdid_docdb_family.csv
-cd data
-awk -F, 'NR>1 && $7!="" {print $7}' firms_bvdid.csv | LC_ALL=C sort -u > /tmp/aid_bvdids.txt
-LC_ALL=C awk -F, 'NR==FNR{a[$1]=1;next} ($1 in a){c[$1]++} END{for(b in c)print b","c[b]}' /tmp/aid_bvdids.txt "$PF" > /tmp/fam_counts.csv
-bash ../scripts/run_tls201.sh        # earliest filing year per aid-firm family → /tmp/fam_year.csv (~7 min)
+pip install duckdb                          # one-off
+python3 scripts/build_patstat_metrics.py    # ~20 s, scans ~20 GB of Dropbox derivatives
 ```
+Replaces the old `awk` join on `bvdid_docdb_family.csv` and the `/tmp/fam_counts.csv`
+intermediate. Reads the **PATSTAT Global 2026 Spring derivatives** (`Dropbox/PATSTAT_derivatives/
+PATSTATGlobal2026Spring_derivatives/`) — the Orbis↔PATSTAT correspondence from layer g, plus
+`FamilyInfo_base`, `FamilyInfo_persons` and the IEA / EnergyEnv cleantech classifications.
+Outputs one small row per `bvdid`: family and application counts, cleantech / fossil flags,
+co-application with public research. The three outputs are git-ignored (licensed source).
+
+Both section ⑤'s `by_year` and section ⑦'s `green_year` now come from
+`patstat_year_metrics.csv` (same vintage); `run_tls201.sh` is no longer needed for the site.
 
 ### 1. NUTS3 geometry → `data/generated/nuts3_paths.json`
 ```bash
@@ -53,19 +59,12 @@ python3 scripts/build_nuts3_geo.py
 
 ### 2. Innovation datamart → `data/generated/innovation.json`
 ```bash
-python3 scripts/build_innovation_data.py     # joins fam_counts + firms_bvdid (dedup by bvdid)
-# then merge PATSTAT filing years (build_innovation_data.py preserves by_year on re-runs):
-python3 - <<'PY'
-import json, collections, pathlib
-p = pathlib.Path("data/generated/innovation.json"); d = json.loads(p.read_text())
-by = collections.Counter()
-for line in open('/tmp/fam_year.csv'):
-    _, y = line.strip().split(','); y = int(y)
-    if 1990 <= y <= 2024: by[str(y)] += 1
-d["by_year"] = {y: by[y] for y in sorted(by)}
-p.write_text(json.dumps(d, ensure_ascii=False, separators=(',',':')))
-PY
+python3 scripts/build_innovation_data.py     # joins patstat_firm_metrics + firms_bvdid (dedup by bvdid)
 ```
+`by_year` (section ⑤) is now derived from `patstat_year_metrics.csv` — the same
+2026-Spring vintage as section ⑦'s `green_year` — so the two time charts agree.
+The old `/tmp/fam_year.csv` merge step is gone. The `soe` key (section ⑥, built by
+the step-3 chain below) is preserved across re-runs.
 
 ### 3. SOE patents section ⑥ → `data/generated/innovation.json["soe"]`
 ```bash

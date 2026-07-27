@@ -6,6 +6,10 @@ geo  = json.loads((ROOT/"data/generated/nuts3_paths.json").read_text())
 m = data["meta"]
 byyear = data.get("by_year")  # optional {year: n_families}
 
+def it(n, dec=0):
+    """Italian number formatting: 1.234,5"""
+    return f"{n:,.{dec}f}".replace(",", "\x00").replace(".", ",").replace("\x00", ".")
+
 TIME_SECTION = ""
 TIME_DATA = "null"
 if byyear:
@@ -47,6 +51,98 @@ if soe:
       <div class="chart-h" style="height:440px;"><canvas id="ivSoeFirmChart"></canvas></div>
     </div>''' + trends_card + '''
   </section>''')
+
+# ── ⑦⑧⑨ PATSTAT metrics (green / market coverage / public-research collaboration)
+# Rendered only when build_patstat_metrics.py has run. To drop the feature,
+# delete this block and the %%PATSECTIONS%% / %%PATNAV%% / %%PATDATA%% markers.
+pat = m.get("pat")
+PAT_SECTIONS = ""; PAT_NAV = ""; PAT_DATA = "null"
+if pat and data.get("green_year"):
+    PAT_DATA = json.dumps({"m": pat, "year": data["green_year"],
+                           "top": data["green_top"], "gint": data["green_int"],
+                           "sec": data["green_sectors"],
+                           "collab": data["collab_top"], "cint": data["collab_int"]},
+                          ensure_ascii=False, separators=(",", ":"))
+    PAT_NAV = ('<a href="#iv-green">⑦ Verdi</a><a href="#iv-scope">⑧ Portata</a>'
+               '<a href="#iv-collab">⑨ Ricerca pubblica</a>')
+    ratio = pat["green"] / pat["dirty"] if pat["dirty"] else 0
+    d10 = pat["size_dist"].get("10+", 0)
+    PAT_SECTIONS = f'''
+  <!-- ⑦ BREVETTI VERDI -->
+  <section id="iv-green">
+    <div class="sec-hd"><h2>⑦ I brevetti verdi dei beneficiari</h2><span class="sec-note">famiglie classificate cleantech · PATSTAT layer c</span></div>
+    <p class="note" style="margin:0 0 16px;max-width:880px;">Una famiglia è <strong>verde</strong> se ricade nella <em>IEA Clean Energy Technology Guide</em> oppure porta un'etichetta <em>Clean</em> nella classificazione EnergyEnv (elettricità pulita, trasporto pulito, altre tecnologie pulite). È <strong>fossile</strong> se ricade nelle etichette <em>Dirty</em> o nell'approvvigionamento di combustibili fossili. Le due categorie non si escludono: una famiglia può portarle entrambe.</p>
+    <div class="kpi-row" style="margin-bottom:22px;">
+      <div class="kpi"><div class="kpi-label">Famiglie verdi</div><div class="kpi-val">{it(pat['green_pct'],1)} %</div><div class="kpi-sub">{it(pat['green'])} su {it(pat['n_fam'])} famiglie</div></div>
+      <div class="kpi"><div class="kpi-label">Di cui cleantech <abbr title="International Energy Agency">IEA</abbr></div><div class="kpi-val">{it(pat['iea'])}</div><div class="kpi-sub">tecnologie della guida IEA</div></div>
+      <div class="kpi"><div class="kpi-label">Famiglie fossili</div><div class="kpi-val">{it(pat['dirty_pct'],1)} %</div><div class="kpi-sub">{it(pat['dirty'])} famiglie</div></div>
+      <div class="kpi"><div class="kpi-label">Rapporto verde / fossile</div><div class="kpi-val">{it(ratio,1)} ×</div><div class="kpi-sub">{it(pat['adapt'])} famiglie di adattamento</div></div>
+    </div>
+    <div class="card" style="margin-bottom:12px;">
+      <div class="card-title">La quota verde nel tempo</div>
+      <div class="card-sub">Quota delle famiglie <span style="color:var(--teal);">verdi</span> e delle <span style="color:#7F5330;">fossili</span> sul totale depositato in ciascun anno · anno di primo deposito</div>
+      <div class="chart-h" style="height:300px;"><canvas id="ivGreenTimeChart"></canvas></div>
+    </div>
+    <div class="g2">
+      <div class="card">
+        <div class="card-title">Chi deposita più brevetti verdi</div>
+        <div class="card-sub">Prime 15 imprese per <strong>numero</strong> di famiglie verdi · vince chi ha il portafoglio più grande</div>
+        <div class="chart-h" style="height:380px;"><canvas id="ivGreenFirmChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Chi è più specializzato nel verde</div>
+        <div class="card-sub">Prime 15 imprese per <strong>quota</strong> di famiglie verdi sul proprio portafoglio · almeno 100 famiglie · in etichetta il numero di famiglie verdi</div>
+        <div class="chart-h" style="height:380px;"><canvas id="ivGreenIntChart"></canvas></div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px;">
+      <div class="card-title">Quanto è verde ogni settore</div>
+      <div class="card-sub">Quota di famiglie verdi sul portafoglio del settore · <abbr title="Classificazione delle Attività Economiche">ATECO</abbr> con almeno 500 famiglie · in etichetta il numero di famiglie verdi</div>
+      <div class="chart-h" style="height:340px;"><canvas id="ivGreenSectChart"></canvas></div>
+    </div>
+    <p class="note" style="margin-top:12px;max-width:900px;">Da leggere accanto agli <a href="./green-digitale.html" style="color:var(--teal);">aiuti green</a>: l'aiuto classificato green vale il 13,0% dell'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr>, mentre solo il {it(pat['green_pct'],1)}% delle famiglie brevettuali dei beneficiari è verde. Il perimetro degli aiuti e quello dei brevetti misurano cose diverse — spesa erogata contro invenzioni protette — ma lo scarto indica che l'aiuto green non si concentra sulle imprese che brevettano tecnologie pulite.</p>
+  </section>
+
+  <!-- ⑧ PORTATA INTERNAZIONALE -->
+  <section id="iv-scope">
+    <div class="sec-hd"><h2>⑧ La portata delle invenzioni</h2><span class="sec-note">domande per famiglia · copertura di mercato</span></div>
+    <p class="note" style="margin:0 0 16px;max-width:880px;">Una famiglia <abbr title="Documentation Database — famiglia semplice EPO">DOCDB</abbr> raccoglie tutti i depositi della stessa invenzione nei vari paesi. Il <strong>numero di domande per famiglia</strong> è il proxy standard del valore atteso: proteggere un'invenzione in sei giurisdizioni costa molto più che depositarla solo in Italia, e si fa solo quando ci si aspetta un mercato. Conta le invenzioni, non i depositi.</p>
+    <div class="kpi-row" style="margin-bottom:22px;">
+      <div class="kpi"><div class="kpi-label">Domande per famiglia</div><div class="kpi-val">{it(pat['avg_size'],1)}</div><div class="kpi-sub">{it(pat['n_appln'])} domande · {it(pat['n_fam'])} famiglie</div></div>
+      <div class="kpi"><div class="kpi-label">Famiglie multi-deposito</div><div class="kpi-val">{it(pat['multi_pct'],1)} %</div><div class="kpi-sub">{it(pat['multi'])} con 2+ domande</div></div>
+      <div class="kpi"><div class="kpi-label">Deposito singolo</div><div class="kpi-val">{it(100-pat['multi_pct'],1)} %</div><div class="kpi-sub">{it(pat['size_dist'].get('1',0))} famiglie in un solo paese</div></div>
+      <div class="kpi"><div class="kpi-label">Portata ampia</div><div class="kpi-val">{it(d10)}</div><div class="kpi-sub">famiglie con 10+ domande</div></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Distribuzione delle famiglie per numero di domande</div>
+      <div class="card-sub">Famiglie brevettuali dei beneficiari · fonte PATSTAT TLS201</div>
+      <div class="chart-h" style="height:280px;"><canvas id="ivScopeChart"></canvas></div>
+    </div>
+  </section>
+
+  <!-- ⑨ COLLABORAZIONE CON LA RICERCA PUBBLICA -->
+  <section id="iv-collab">
+    <div class="sec-hd"><h2>⑨ Collaborazione con la ricerca pubblica</h2><span class="sec-note">famiglie co-depositate · settore del richiedente PATSTAT</span></div>
+    <p class="note" style="margin:0 0 16px;max-width:880px;">Una famiglia è <strong>co-depositata</strong> quando porta più di un richiedente, e <strong>con ricerca pubblica</strong> quando almeno uno di essi è classificato da PATSTAT come università, ospedale o ente pubblico di ricerca. Nella classifica sono esclusi università, politecnici, istituti e ospedali: per loro il co-deposito con la ricerca pubblica è una tautologia, non una collaborazione. Restano le fondazioni di ricerca private, che collaborano davvero.</p>
+    <div class="kpi-row" style="margin-bottom:22px;">
+      <div class="kpi"><div class="kpi-label">Famiglie co-depositate</div><div class="kpi-val">{it(pat['coappl_pct'],1)} %</div><div class="kpi-sub">{it(pat['coappl'])} con 2+ richiedenti</div></div>
+      <div class="kpi"><div class="kpi-label">Con ricerca pubblica</div><div class="kpi-val">{it(pat['pubcollab_pct'],1)} %</div><div class="kpi-sub">{it(pat['pubcollab'])} famiglie</div></div>
+      <div class="kpi"><div class="kpi-label">Quota dei co-depositi</div><div class="kpi-val">{it(pat['pubcollab']/pat['coappl']*100,1)} %</div><div class="kpi-sub">dei co-depositi coinvolge la ricerca pubblica</div></div>
+      <div class="kpi"><div class="kpi-label">Deposito singolo</div><div class="kpi-val">{it(100-pat['coappl_pct'],1)} %</div><div class="kpi-sub">un solo richiedente</div></div>
+    </div>
+    <div class="g2">
+      <div class="card">
+        <div class="card-title">Chi collabora di più</div>
+        <div class="card-sub">Primi 15 beneficiari per <strong>numero</strong> di famiglie co-depositate con la ricerca pubblica · almeno 10 famiglie</div>
+        <div class="chart-h" style="height:390px;"><canvas id="ivCollabChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Per chi la collaborazione è la regola</div>
+        <div class="card-sub">Primi 15 beneficiari per <strong>quota</strong> di famiglie co-depositate con la ricerca pubblica · almeno 25 famiglie e 5 co-depositi · in etichetta il numero di famiglie</div>
+        <div class="chart-h" style="height:390px;"><canvas id="ivCollabIntChart"></canvas></div>
+      </div>
+    </div>
+  </section>'''
 
 TPL = r'''<!DOCTYPE html>
 <html lang="it">
@@ -93,13 +189,17 @@ TPL = r'''<!DOCTYPE html>
     <h1 class="page-lead" style="font-size:34px;font-weight:700;">L'aiuto di Stato raggiunge chi innova?</h1>
     <p class="page-deck">
       Incrociando i beneficiari con i loro <strong>brevetti</strong> (famiglie DOCDB di PATSTAT, via codice Orbis BvD):
-      solo l'<strong>1,6% delle imprese aiutate</strong> detiene brevetti, ma cattura il <strong>10,7% dell'aiuto</strong>.
-      <strong>STMicroelectronics</strong> da sola pesa 7.127 famiglie brevettuali e € 2,6 mld di aiuti.
+      solo l'<strong>1,6% delle imprese aiutate</strong> detiene brevetti, ma cattura il <strong>%%PCTESL%% % dell'aiuto</strong>.
+      <strong>%%TOP1NM%%</strong> da sola pesa %%TOP1FAM%% famiglie brevettuali.%%GREENDECK%%
     </p>
-    <p class="src">~124.800 famiglie brevettuali collegate ai beneficiari <abbr title="Registro Nazionale Aiuti">RNA</abbr> · aiuto = <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> agganciato all'universo Orbis (88,8%)</p>
+    <p class="src">%%FAMK%% collegamenti impresa–brevetto verso i beneficiari <abbr title="Registro Nazionale Aiuti">RNA</abbr> · aiuto = <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> agganciato all'universo Orbis (88,8%)</p>
     <nav class="subnav-links" style="margin-left:0;margin-top:18px;gap:6px;" aria-label="Sezioni">
-      <a href="#iv-quanto">① Quanto</a><a href="#iv-chi">② Chi</a><a href="#iv-settori">③ Settori</a><a href="#iv-mappa">④ Dove</a>%%TIMENAV%%%%SOENAV%%
+      <a href="#iv-quanto">① Quanto</a><a href="#iv-chi">② Chi</a><a href="#iv-settori">③ Settori</a><a href="#iv-mappa">④ Dove</a>%%TIMENAV%%%%SOENAV%%%%PATNAV%%
     </nav>
+    <div style="background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--steel);border-radius:5px;padding:14px 18px;margin-top:22px;max-width:900px;">
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:6px;">Avvertenza · perimetro societario</div>
+      <p style="font-size:12px;color:var(--muted);line-height:1.65;">Ogni brevetto è attribuito al <strong>soggetto giuridico che ha ricevuto l'aiuto</strong>, agganciato tramite codice Orbis <abbr title="Bureau van Dijk">BvD</abbr>. All'interno di un gruppo, però, la proprietà intellettuale è spesso depositata da un'altra entità: la capogruppo, una società veicolo dedicata ai brevetti, un'affiliata estera. Un beneficiario può quindi risultare senza brevetti anche quando il suo gruppo innova, e l'entità che detiene i brevetti del gruppo può apparire più innovativa della propria attività effettiva. Lo stesso vale per la geografia: il brevetto segue la sede legale dell'entità, non il luogo in cui si è fatta la ricerca. <strong>I conteggi sono per entità giuridica, non per gruppo</strong>, e vanno letti come un limite inferiore dell'innovazione dei gruppi beneficiari.</p>
+    </div>
   </div>
 
   <!-- ① QUANTO -->
@@ -108,13 +208,13 @@ TPL = r'''<!DOCTYPE html>
     <div class="kpi-row" style="margin-bottom:22px;">
       <div class="kpi"><div class="kpi-label">Beneficiari che brevettano</div><div class="kpi-val">%%PCTFIRMS%% %</div><div class="kpi-sub">%%NPAT%% su %%NFIRMS%% imprese</div></div>
       <div class="kpi"><div class="kpi-label">Quota di aiuto che ricevono</div><div class="kpi-val">%%PCTESL%% %</div><div class="kpi-sub">€ %%PATESL%% mld su %%TOTESL%% mld</div></div>
-      <div class="kpi"><div class="kpi-label">Famiglie brevettuali</div><div class="kpi-val">%%FAMK%%</div><div class="kpi-sub">collegamenti impresa–brevetto</div></div>
-      <div class="kpi"><div class="kpi-label">Primo innovatore</div><div class="kpi-val">7.127</div><div class="kpi-sub">famiglie · STMicroelectronics</div></div>
+      <div class="kpi"><div class="kpi-label">Collegamenti impresa–brevetto</div><div class="kpi-val">%%FAMK%%</div><div class="kpi-sub">%%NFAMDIST%% famiglie distinte</div></div>
+      <div class="kpi"><div class="kpi-label">Primo innovatore</div><div class="kpi-val">%%TOP1FAM%%</div><div class="kpi-sub">famiglie · %%TOP1SHORT%%</div></div>
     </div>
     <div class="card">
       <div class="card-title">€ %%TOTESL%% mld di aiuto agganciato · dove va, per tipo di impresa</div>
       <div class="split-bar" style="margin-top:14px;">
-        <div style="width:%%PCTESL%%%;background:var(--teal);" title="Imprese che brevettano">brevettano · € %%PATESL%% mld (%%PCTESL%%%)</div>
+        <div style="width:%%PCTESLCSS%%%;background:var(--teal);" title="Imprese che brevettano">brevettano · € %%PATESL%% mld (%%PCTESL%%%)</div>
         <div style="flex:1;background:var(--steel);" title="Altre imprese">altre imprese · € %%RESTESL%% mld</div>
       </div>
     </div>
@@ -137,7 +237,7 @@ TPL = r'''<!DOCTYPE html>
       <div class="card-title">Aiuto e innovazione per settore (<abbr title="Classificazione delle Attività Economiche">ATECO</abbr>)</div>
       <div class="card-sub">Per ogni settore, la <span style="color:var(--steel);">●&nbsp;quota sugli aiuti</span> e la <span style="color:var(--teal);">●&nbsp;quota sui brevetti</span>: la distanza tra i due punti è lo <strong>scarto</strong> · scala logaritmica</div>
       <div class="chart-h" style="height:%%SECTH%%px;"><canvas id="ivSectChart"></canvas></div>
-      <p class="note" style="margin-top:12px;max-width:900px;">In alto i settori che <span style="color:var(--teal);">innovano più di quanto ricevono</span> — macchinari (16,7% dei brevetti, 3,1% degli aiuti) ed elettronica (8,5% vs 1,4%). In basso quelli che <span style="color:var(--steel);">ricevono più di quanto innovano</span> — commercio, energia, ristorazione, costruzioni: settori di micro-imprese e ditte individuali.</p>
+      <p class="note" style="margin-top:12px;max-width:900px;">In alto i settori che <span style="color:var(--teal);">innovano più di quanto ricevono</span> — macchinari (%%MACHPS%% dei brevetti, %%MACHAS%% degli aiuti) ed elettronica (%%ELECPS%% vs %%ELECAS%%). In basso quelli che <span style="color:var(--steel);">ricevono più di quanto innovano</span> — commercio, energia, ristorazione, costruzioni: settori di micro-imprese e ditte individuali.</p>
     </div>
   </section>
 
@@ -166,6 +266,7 @@ TPL = r'''<!DOCTYPE html>
   </section>
 %%TIMESECTION%%
 %%SOESECTION%%
+%%PATSECTIONS%%
 </div>
 </main>
 
@@ -182,7 +283,9 @@ Chart.defaults.plugins.tooltip.backgroundColor='#FBFAF6'; Chart.defaults.plugins
 Chart.defaults.plugins.tooltip.borderWidth=1; Chart.defaults.plugins.tooltip.padding=10; Chart.defaults.plugins.tooltip.cornerRadius=4;
 Chart.defaults.plugins.tooltip.titleColor='#1A1A17'; Chart.defaults.plugins.tooltip.bodyColor='#56524C';
 var GRID='rgba(205,199,188,.7)';
-var TOP=%%TOPFIRMS%%, SECT=%%SECTORS%%, NUTS=%%NUTS%%, GEOM=%%GEOM%%, BYYEAR=%%TIMEDATA%%, SOE=%%SOE%%;
+var TOP=%%TOPFIRMS%%, SECT=%%SECTORS%%, NUTS=%%NUTS%%, GEOM=%%GEOM%%, BYYEAR=%%TIMEDATA%%, SOE=%%SOE%%, PATD=%%PATDATA%%;
+var TEAL='rgba(78,138,107,.82)', STEEL='rgba(127,151,166,.85)', DEEP='rgba(31,86,115,.88)';
+var BROWN='#7F5330', BROWNFILL='rgba(127,83,48,.13)';   /* serie fossile — non in news.css */
 
 /* ② top firms */
 (function(){
@@ -305,6 +408,117 @@ if(SOE){
           y:{grid:{color:GRID},ticks:{color:'#9A938A'},border:{display:false}}}}});
   })();}
 }
+
+/* ⑦⑧⑨ metriche PATSTAT: verdi, portata, ricerca pubblica */
+if(PATD){
+  /* label drawn at the end of a horizontal bar (share of the firm's portfolio) */
+  function endLabel(texts){return {id:'endlab'+Math.random(),afterDatasetsDraw:function(ch){
+    var ctx=ch.ctx, meta=ch.getDatasetMeta(0), x0=ch.scales.x.getPixelForValue(0);
+    ctx.save(); ctx.font="10px 'DM Sans',system-ui,sans-serif";
+    meta.data.forEach(function(bar,i){var t=texts[i]; if(!t) return;
+      var w=ctx.measureText(t).width;
+      if(bar.x-x0 > w+16){ctx.fillStyle='rgba(255,255,255,.95)';ctx.textAlign='right';ctx.fillText(t,bar.x-7,bar.y+3.5);}
+      else{ctx.fillStyle='#8C867B';ctx.textAlign='left';ctx.fillText(t,bar.x+7,bar.y+3.5);}});
+    ctx.restore();}};}
+  function hbar(id,labels,values,colors,plugin,tip){
+    return new Chart(document.getElementById(id),{type:'bar',
+      data:{labels:labels,datasets:[{data:values,backgroundColor:colors,borderRadius:2,borderSkipped:false}]},
+      options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,animation:{duration:650},
+        layout:{padding:{right:56}},
+        plugins:{legend:{display:false},tooltip:{callbacks:tip}},
+        scales:{x:{grid:{color:GRID},ticks:{color:'#9A938A'},border:{display:false}},
+          y:{grid:{display:false},ticks:{color:'#56524C',font:{size:10}},border:{display:false}}}},
+      plugins:plugin?[plugin]:[]});}
+
+  /* ⑦a quota verde e fossile nel tempo */
+  (function(){
+    var Y=PATD.year, ys=Y.map(function(r){return r.y;});
+    function sh(k){return Y.map(function(r){return r.fam? +(r[k]/r.fam*100).toFixed(2) : null;});}
+    new Chart(document.getElementById('ivGreenTimeChart'),{type:'line',
+      data:{labels:ys,datasets:[
+        {label:'Quota verde',data:sh('gr'),borderColor:'#4E8A6B',backgroundColor:'rgba(78,138,107,.14)',borderWidth:2,pointRadius:0,pointHoverRadius:4,tension:.3,fill:true},
+        {label:'Quota fossile',data:sh('dy'),borderColor:BROWN,backgroundColor:BROWNFILL,borderWidth:2,pointRadius:0,pointHoverRadius:4,tension:.3,fill:true}]},
+      options:{responsive:true,maintainAspectRatio:false,animation:{duration:650},
+        interaction:{mode:'index',intersect:false},
+        plugins:{legend:{display:true,position:'top',align:'start',labels:{usePointStyle:true,boxWidth:8,padding:14,color:'#56524C'}},
+          tooltip:{callbacks:{label:function(c){var r=Y[c.dataIndex];
+            return c.dataset.label+': '+c.parsed.y.toFixed(1)+'% ('+(c.datasetIndex?r.dy:r.gr).toLocaleString('it-IT')+' su '+r.fam.toLocaleString('it-IT')+' famiglie)';}}}},
+        scales:{x:{grid:{display:false},ticks:{color:'#56524C',font:{size:9},maxRotation:0,autoSkip:true,maxTicksLimit:12},border:{display:false}},
+          y:{grid:{color:GRID},ticks:{color:'#9A938A',callback:function(v){return v+'%';}},border:{display:false}}}}});
+  })();
+
+  /* ⑦b imprese per NUMERO di famiglie verdi (volume) */
+  (function(){
+    var T=PATD.top;
+    hbar('ivGreenFirmChart',T.map(function(t){return t.nm;}),T.map(function(t){return t.gr;}),
+      T.map(function(){return TEAL;}),
+      endLabel(T.map(function(t){return t.gr.toLocaleString('it-IT');})),
+      {label:function(c){return c.parsed.x.toLocaleString('it-IT')+' famiglie verdi';},
+       afterLabel:function(c){var t=T[c.dataIndex];
+         return 'su '+t.fam.toLocaleString('it-IT')+' famiglie ('+(t.gr/t.fam*100).toFixed(1)+'% del portafoglio) · ATECO '+t.ateco+' · '+t.prov;}});
+  })();
+
+  /* ⑦b-bis imprese per QUOTA di famiglie verdi (intensità) */
+  (function(){
+    var T=PATD.gint;
+    hbar('ivGreenIntChart',T.map(function(t){return t.nm;}),
+      T.map(function(t){return +(t.gr/t.fam*100).toFixed(1);}),
+      T.map(function(){return TEAL;}),
+      endLabel(T.map(function(t){return t.gr.toLocaleString('it-IT');})),
+      {label:function(c){return c.parsed.x.toFixed(1)+'% del portafoglio è verde';},
+       afterLabel:function(c){var t=T[c.dataIndex];
+         return t.gr.toLocaleString('it-IT')+' famiglie verdi su '+t.fam.toLocaleString('it-IT')+' · ATECO '+t.ateco+' · '+t.prov;}});
+  })();
+
+  /* ⑦c settori per quota verde */
+  (function(){
+    var S=PATD.sec;
+    hbar('ivGreenSectChart',S.map(function(s){return s.code+'  '+s.lab;}),S.map(function(s){return s.gs;}),
+      S.map(function(){return TEAL;}),
+      endLabel(S.map(function(s){return s.gr.toLocaleString('it-IT');})),
+      {label:function(c){return c.parsed.x.toFixed(1)+'% di famiglie verdi';},
+       afterLabel:function(c){var s=S[c.dataIndex];
+         return s.gr.toLocaleString('it-IT')+' verdi su '+s.fam.toLocaleString('it-IT')+' famiglie · € '+s.esl+' mld di aiuti';}});
+  })();
+
+  /* ⑧ distribuzione della portata */
+  (function(){
+    var D=PATD.m.size_dist, ks=['1','2-3','4-9','10+'],
+        labs=['1 domanda','2–3 domande','4–9 domande','10+ domande'],
+        vals=ks.map(function(k){return D[k]||0;}),
+        tot=vals.reduce(function(a,b){return a+b;},0);
+    new Chart(document.getElementById('ivScopeChart'),{type:'bar',
+      data:{labels:labs,datasets:[{data:vals,backgroundColor:[STEEL,TEAL,TEAL,DEEP],borderRadius:3,borderSkipped:false}]},
+      options:{responsive:true,maintainAspectRatio:false,animation:{duration:650},
+        plugins:{legend:{display:false},tooltip:{callbacks:{
+          label:function(c){return c.parsed.y.toLocaleString('it-IT')+' famiglie ('+(c.parsed.y/tot*100).toFixed(1)+'%)';}}}},
+        scales:{x:{grid:{display:false},ticks:{color:'#56524C'},border:{display:false}},
+          y:{grid:{color:GRID},ticks:{color:'#9A938A',callback:function(v){return v.toLocaleString('it-IT');}},border:{display:false}}}}});
+  })();
+
+  /* ⑨ collaborazione: volume */
+  (function(){
+    var C=PATD.collab;
+    hbar('ivCollabChart',C.map(function(t){return t.nm;}),C.map(function(t){return t.pc;}),
+      C.map(function(){return DEEP;}),
+      endLabel(C.map(function(t){return t.pc.toLocaleString('it-IT');})),
+      {label:function(c){return c.parsed.x.toLocaleString('it-IT')+' famiglie con ricerca pubblica';},
+       afterLabel:function(c){var t=C[c.dataIndex];
+         return 'su '+t.fam.toLocaleString('it-IT')+' famiglie ('+(t.pc/t.fam*100).toFixed(1)+'% del portafoglio) · ATECO '+t.ateco+' · '+t.prov;}});
+  })();
+
+  /* ⑨-bis collaborazione: intensità */
+  (function(){
+    var C=PATD.cint;
+    hbar('ivCollabIntChart',C.map(function(t){return t.nm;}),
+      C.map(function(t){return +(t.pc/t.fam*100).toFixed(1);}),
+      C.map(function(){return DEEP;}),
+      endLabel(C.map(function(t){return t.pc.toLocaleString('it-IT');})),
+      {label:function(c){return c.parsed.x.toFixed(1)+'% del portafoglio è co-depositato';},
+       afterLabel:function(c){var t=C[c.dataIndex];
+         return t.pc.toLocaleString('it-IT')+' famiglie con ricerca pubblica su '+t.fam.toLocaleString('it-IT')+' · ATECO '+t.ateco+' · '+t.prov;}});
+  })();
+}
 </script>
 </body>
 </html>
@@ -320,17 +534,51 @@ for s in sel:
     s["disp"] = s["code"] + "  " + s["lab"]
 sect_h = len(sel) * 26 + 120
 
+top1 = data["top_firms"][0]
+sect_by_code = {s["code"]: s for s in data["sectors"]}
+
+# Orbis names are all-caps; title-casing them is right for prose but mangles the
+# brands that are genuinely capitalised. Extend the map when a new firm reaches #1.
+BRAND_CASE = {"Stmicroelectronics": "STMicroelectronics", "Ima": "IMA",
+              "Sacmi": "SACMI", "Eni": "ENI", "Cnh": "CNH", "Fca": "FCA"}
+def pretty(nm):
+    out = nm.title()
+    for legal in (" S.R.L.", " S.P.A.", " Srl", " Spa", " - S.R.L.", " S.C.A.R.L."):
+        out = out.replace(legal, "")
+    for k, v in BRAND_CASE.items():
+        out = out.replace(k, v)
+    return out.strip(" .,-")
+
+top1_nm = pretty(top1["nm"])
+green_deck = ""
+if pat:
+    green_deck = (f" Solo il <strong>{it(pat['green_pct'],1)}% delle famiglie</strong> "
+                  f"è cleantech, contro il {it(pat['dirty_pct'],1)}% in tecnologie fossili.")
+
 html = (TPL
   .replace("%%SECTH%%", str(sect_h))
   .replace("%%TIMESECTION%%", TIME_SECTION)
   .replace("%%SOESECTION%%", SOE_SECTION)
+  .replace("%%PATSECTIONS%%", PAT_SECTIONS)
   .replace("%%TIMENAV%%", '<a href="#iv-time">⑤ Tempo</a>' if byyear else "")
   .replace("%%SOENAV%%", SOE_NAV)
+  .replace("%%PATNAV%%", PAT_NAV)
   .replace("%%SOE%%", SOE_DATA)
   .replace("%%TIMEDATA%%", TIME_DATA)
-  .replace("%%PCTFIRMS%%", "1,6")
+  .replace("%%PATDATA%%", PAT_DATA)
+  .replace("%%GREENDECK%%", green_deck)
+  .replace("%%TOP1NM%%", top1_nm)
+  .replace("%%TOP1SHORT%%", top1_nm)
+  .replace("%%TOP1FAM%%", it(top1["fam"]))
+  .replace("%%PCTFIRMS%%", it(m["n_pat_firms"]/m["n_firms"]*100, 1))
+  .replace("%%NFAMDIST%%", it(m["pat"]["n_fam"]))
+  .replace("%%MACHPS%%", it(sect_by_code["C.28"]["ps"],1)+"%")
+  .replace("%%MACHAS%%", it(sect_by_code["C.28"]["as"],1)+"%")
+  .replace("%%ELECPS%%", it(sect_by_code["C.26"]["ps"],1)+"%")
+  .replace("%%ELECAS%%", it(sect_by_code["C.26"]["as"],1)+"%")
   .replace("%%NPAT%%", f"{m['n_pat_firms']:,}".replace(",", "."))
-  .replace("%%NFIRMS%%", "1,58 mln")
+  .replace("%%NFIRMS%%", it(m["n_firms"]/1e6, 2) + " mln")
+  .replace("%%PCTESLCSS%%", str(m["pat_esl_pct"]))
   .replace("%%PCTESL%%", str(m["pat_esl_pct"]).replace(".", ","))
   .replace("%%PATESL%%", str(m["pat_esl_mld"]).replace(".", ","))
   .replace("%%TOTESL%%", str(m["tot_esl_mld"]).replace(".", ","))

@@ -1,0 +1,17 @@
+{
+  "name": "aiuti-stato-rna",
+  "version": "1.0.0",
+  "description": "Dashboard interattiva RNA Aiuti di Stato italiani",
+  "type": "module",
+  "scripts": {
+    "dev": "observable preview",
+    "build": "observable build",
+    "deploy": "observable deploy"
+  },
+  "keywords": ["aiuti di stato", "RNA", "italia", "dashboard"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@observablehq/framework": "^1.13.4"
+  }
+}
