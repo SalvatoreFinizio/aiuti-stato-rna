@@ -120,7 +120,7 @@
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     btn = document.createElement('button'); btn.id = 'rna-lang'; btn.type = 'button';
     btn.addEventListener('click', function () {
-      apply((localStorage.getItem(KEY) === 'en') ? 'it' : 'en');
+      apply(lang === 'en' ? 'it' : 'en');
     });
     document.body.appendChild(btn);
     collect();
