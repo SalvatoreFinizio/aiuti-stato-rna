@@ -132,5 +132,23 @@
    "2025": 4.419,
    "2026": 0.321
   }
- }
+ },
+ "overrides": [
+  {
+   "car": "12527",
+   "titolo": "Mercato della capacita'",
+   "esl_mld": 14.1897,
+   "from_bucket": "OTHER",
+   "to_macro": "Ambiente ed energia",
+   "by_year": {
+    "2021": 7.758,
+    "2022": 4.462,
+    "2023": 0.075,
+    "2025": 0.014,
+    "2026": 1.887
+   },
+   "why": "Misura del settore elettrico (sicurezza/adeguatezza del sistema), classificata come energia e non come residuo. Nota: remunera soprattutto capacita' termica esistente, quindi non e' una misura di decarbonizzazione."
+  }
+ ],
+ "_nota_mappatura": "`tot` e `by_year` = somma dei bucket in `macro` PIU' le riclassificazioni elencate in `overrides`. Ricomporre i macro dai soli bucket di `macro` non riproduce `tot`."
 }

@@ -1,6 +1,17 @@
 /* Italian → English dictionary for the language toggle (assets/i18n.js).
    Keys are DOM text / attribute strings with internal whitespace collapsed. */
 window.RNA_DICT = {
+"«Green» qui significa": "\"Green\" here means",
+"settore energetico": "the energy sector",
+", non necessariamente decarbonizzazione: la definizione larga include per costruzione tutto l'ATECO D.35. Il solo": ", not necessarily decarbonisation: the broad definition includes all of ATECO D.35 by construction. The",
+"mercato della capacità": "capacity market",
+"— che remunera la disponibilità di capacità elettrica, in prevalenza impianti termici esistenti — vale": "alone — which pays for available electrical capacity, mostly existing thermal plants — is worth",
+"€ 12,3 mld": "€12.3 bn",
+", il": ", or",
+"19%": "19%",
+"del perimetro. La": "of the perimeter. The",
+"definizione stretta": "strict definition",
+"(€ 16,4 mld), basata sull'obiettivo dichiarato della misura, lo esclude.": "(€16.4 bn), based on the measure's declared objective, excludes it.",
 "(COVID + Ucraina) e solo l'11 % è": "(COVID + Ukraine) and only 11% is",
 "(COVID e Ucraina) vale € 352 miliardi, il": "(COVID and Ukraine) is worth €352 billion, the",
 "(Diretta MEF · catene CDP · altre holding) · mld €": "(Direct MEF · CDP chains · other holdings) · € bn",
