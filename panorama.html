@@ -100,9 +100,8 @@
       <div class="card-sub">In blu le società a partecipazione statale diretta o tramite Cassa Depositi e Prestiti</div>
       <div class="chart-h" style="height:560px;"><canvas id="beneficiariChart"></canvas></div>
       <p class="note" style="margin-top:14px;">
-        * <abbr title="Probabile errore di inserimento del concedente">VERCELLI SRL</abbr> e
-        ** <abbr title="€ 2,41 mld sproporzionato per una società in nome collettivo; probabile errore">BAR.MA SNC</abbr>
-        sono importi anomali, verosimilmente errori di inserimento, riportati come da registro.
+        * <abbr title="Probabile errore di inserimento del concedente">VERCELLI SRL</abbr> è un importo anomalo,
+        verosimilmente un errore di inserimento, riportato come da registro; BAR.MA SNC (€ 2,41 mld) è escluso come probabile errore.
         «Controllo pubblico» = quota diretta MEF o tramite CDP; esclusi enti municipali (A2A) e minoranze (TIM, FiberCop).
       </p>
     </div>
@@ -216,10 +215,10 @@ const GRID = 'rgba(205,199,188,.7)';
 
 /* ════════ ① AZIENDE ════════ */
 const D_BENE = {
-  labels:['ENEL SPA','FCA ITALY (FIAT/STELLANTIS)','ENEL PRODUZIONE','OPEN FIBER SPA','EDISON SPA','VERCELLI SRL *','STMicroelectronics','BAR.MA SNC **','TIM SPA','FIBERCOP SPA','A2A SPA','FINCANTIERI SPA','SNAM SPA','SAIPEM SPA','COSTA CROCIERE','EPP 2 SRL','EP CENTRALE TAVAZZANO','POSTE ITALIANE','ACCIAIERIE D\'ITALIA','ENI SPA'],
-  vals: [12.001,6.378,4.559,3.984,3.064,3.049,2.598,2.408,2.370,2.355,2.095,1.980,1.811,1.241,1.129,1.035,0.999,0.997,0.831,0.732]
+  labels:['ENEL SPA','FCA ITALY (FIAT/STELLANTIS)','ENEL PRODUZIONE','OPEN FIBER SPA','EDISON SPA','VERCELLI SRL *','STMicroelectronics','TIM SPA','FIBERCOP SPA','A2A SPA','FINCANTIERI SPA','SNAM SPA','SAIPEM SPA','COSTA CROCIERE','EPP 2 SRL','EP CENTRALE TAVAZZANO','POSTE ITALIANE','ACCIAIERIE D\'ITALIA','ENI SPA','ACCIAIERIA ARVEDI'],
+  vals: [12.001,6.378,4.559,3.984,3.064,3.049,2.598,2.370,2.355,2.095,1.980,1.811,1.241,1.129,1.035,0.999,0.997,0.831,0.732,0.713]
 };
-const PUBLIC_IDX = new Set([0,2,3,6,11,12,13,17,19]);
+const PUBLIC_IDX = new Set([0,2,3,6,10,11,12,16,18]);
 (function(){
   const TOT_ESL = 509.728;   // ESL totale (mld €) — denominatore sul totale, non sul solo top 20
   let pub = 0; PUBLIC_IDX.forEach(i => pub += D_BENE.vals[i]);
@@ -370,6 +369,8 @@ const LEGAL_COL = {COVID_TF:'#C0622E', UKRAINE_TF:'#1F5673', OTHER_NOTIFIED:'#4E
       .on('mouseleave',function(){d3.select(this).attr('stroke-opacity',.34);});
 })();
 </script>
+
+
 
 
 

@@ -776,7 +776,7 @@
         <div class="card-title">Top 20 Beneficiari per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr></div>
         <div class="card-sub">Miliardi di euro</div>
         <div class="chart-h" style="height:520px;"><canvas id="beneficiariChart"></canvas></div>
-        <p class="note" style="margin-top:14px;">* <abbr title="Codice Fiscale 02408030274 — valore di €2,41 mld sproporzionato per una società in nome collettivo; probabile errore di inserimento del concedente">BAR.MA SNC</abbr> (€ 2,41 mld, #8) è probabilmente un errore di inserimento del concedente.</p>
+        <p class="note" style="margin-top:14px;">* <abbr title="Probabile errore di inserimento del concedente">VERCELLI SRL</abbr> (€ 3,05 mld) è un importo anomalo, riportato come da registro. BAR.MA SNC (€ 2,41 mld, CF 02408030274) è escluso dalla classifica: probabile errore di inserimento del concedente; resta nei totali.</p>
       </div>
       <div class="gcol">
         <div class="card">
@@ -1107,7 +1107,7 @@
       L'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> di una garanzia è calcolato come
       percentuale del rischio assunto dallo Stato, quindi può sovrastimare il reale trasferimento netto.
       <abbr title="Codice Fiscale 02408030274 — Società in nome collettivo con ESL di € 2,41 mld, sproporzionato alla dimensione e forma giuridica">BAR.MA SNC</abbr>
-      (€ 2,41 mld) è probabile errore di inserimento del concedente.
+      (€ 2,41 mld) è probabile errore di inserimento del concedente: escluso dalle classifiche dei beneficiari, incluso nei totali.
       Le concessioni multi-regione (beneficiari con sede legale su più regioni) sono escluse
       dalla mappa coropletica per evitare doppi conteggi.
     </p>
@@ -1158,8 +1158,8 @@ const CS = (i, n) => `rgba(127,151,166,${Math.max(0.18, 0.82 - i * 0.6/n)})`;
 
 /* ── DATA ────────────────────────────────────────── */
 const D_BENE = {
-  labels:['ENEL SPA','FCA ITALY (FIAT/STELLANTIS)','ENEL PRODUZIONE','OPEN FIBER SPA','EDISON SPA','VERCELLI SRL *','STMicroelectronics','BAR.MA SNC **','TIM SPA','FIBERCOP SPA','A2A SPA','FINCANTIERI SPA','SNAM SPA','SAIPEM SPA','COSTA CROCIERE','EPP 2 SRL','EP CENTRALE TAVAZZANO','POSTE ITALIANE','ACCIAIERIE D\'ITALIA','ENI SPA'],
-  vals: [12.001,6.378,4.559,3.984,3.064,3.049,2.598,2.408,2.370,2.355,2.095,1.980,1.811,1.241,1.129,1.035,0.999,0.997,0.831,0.732]
+  labels:['ENEL SPA','FCA ITALY (FIAT/STELLANTIS)','ENEL PRODUZIONE','OPEN FIBER SPA','EDISON SPA','VERCELLI SRL *','STMicroelectronics','TIM SPA','FIBERCOP SPA','A2A SPA','FINCANTIERI SPA','SNAM SPA','SAIPEM SPA','COSTA CROCIERE','EPP 2 SRL','EP CENTRALE TAVAZZANO','POSTE ITALIANE','ACCIAIERIE D\'ITALIA','ENI SPA','ACCIAIERIA ARVEDI'],
+  vals: [12.001,6.378,4.559,3.984,3.064,3.049,2.598,2.370,2.355,2.095,1.980,1.811,1.241,1.129,1.035,0.999,0.997,0.831,0.732,0.713]
 };
 const D_GREEN_BENE = {
   labels:['ENEL PRODUZIONE','VERCELLI SRL','A2A SPA','EDISON SPA','EPP 2 SRL','EP CENTRALE TAVAZZANO','ENI SPA','ITALIANA PETROLI','SARAS SPA','SORGENIA SPA','METAENERGIAPRODUZIONE','MONTELLO SPA','HERA SPA','IREN ENERGIA','ISAB SRL'],
@@ -1945,6 +1945,8 @@ const D_SANKEY = {"nodes":[{"name":"De minimis","col":0},{"name":"Prestito","col
   }
 })();
 </script>
+
+
 
 
 
