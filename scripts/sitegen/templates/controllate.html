@@ -1,0 +1,17 @@
+<div class="band"><div class="wrap">
+    <h1><it>Le partecipate pubbliche che ricevono aiuti</it><en>State holdings that receive aid</en></h1>
+    <p class="deck">
+      <it>Dal 2016 le società partecipate dai ministeri, da Cassa Depositi e Prestiti e dai loro grandi gruppi hanno ricevuto {{ bn(statali["total"]) }}, il {{ pct(statali["share"], 1) }} di tutti gli aiuti. Ne concedono molti di più: {{ statali["the"]("il", statali["granted_share"]) }} del totale passa da loro.</it>
+      <en>Since 2016, companies held by Italian ministries, by Cassa Depositi e Prestiti and by their large groups have received {{ bn(statali["total"]) }}, or {{ pct(statali["share"], 1) }} of all aid. They grant far more: {{ pct(statali["granted_share"]) }} of the total goes through them.</en>
+    </p>
+</div></div>
+<div class="wrap">
+  <div class="page-head">
+    {{ statali_ruler() }}
+    {{ glossary }}
+  </div>
+</div>
+{{ toc([("statali", t("Chi riceve", "Who receives")), ("statali-concedenti", t("Chi concede", "Who grants")), ("statali-controllo", t("Catena di partecipazione", "Chain of ownership")), ("statali-anni", t("Anno per anno", "Year by year")), ("statali-sedi", t("Dove hanno sede", "Where they are based")), ("statali-tutte", t("Elenco completo", "Full list"))]) }}
+<div class="wrap">
+{{ section("sec_statali") }}
+</div>

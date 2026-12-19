@@ -1,0 +1,37 @@
+<section class="sec chap c-green-digitale" id="green">
+  <div class="txt">
+    <h2><it>Il perimetro green</it><en>The green scope</en></h2>
+    <p>
+      <it>«Green» qui significa soprattutto <strong>settore energetico</strong>, non per forza decarbonizzazione. La definizione larga comprende tutti gli aiuti registrati sotto l’energia ({{ sigla("ATECO") }} D.35) e altre sei divisioni, dalla raffinazione ai rifiuti, più le concessioni il cui obiettivo cita rinnovabili, efficienza, emissioni, economia circolare, decarbonizzazione o idrogeno.</it>
+      <en>“Green” here means mostly the <strong>energy sector</strong>, not necessarily decarbonisation. The broad definition includes all aid recorded under energy ({{ sigla("ATECO") }} D.35) and six other divisions, from refining to waste, plus awards whose objective mentions renewables, efficiency, emissions, circular economy, decarbonisation or hydrogen.</en>
+    </p>
+    <p>
+      <it>Conta il settore scritto nella concessione, non quello dell’impresa: la garanzia SACE a Enel da {{ num(D.sace_to["00811720580"]) }} miliardi, registrata sotto le holding (M.70), resta fuori.</it>
+      <en>What counts is the sector written on the award, not the firm’s: SACE’s €{{ num(D.sace_to["00811720580"]) }} billion guarantee to Enel, recorded under holding companies (M.70), is left out.</en>
+    </p>
+    <p>
+      <it>Una delle sei è quella delle costruzioni specializzate (F.43), come idraulici ed elettricisti: vi entrano {{ bn(green_nums["building"]) }}, {{ il_pct(green_nums["building"] / green_nums["total"] * 100) }} del perimetro, qualunque sia lo scopo dell’aiuto.</it>
+      <en>One of the six is specialised construction (F.43), plumbers and electricians for example: it accounts for {{ bn(green_nums["building"]) }}, {{ pct(green_nums["building"] / green_nums["total"] * 100) }} of the scope, whatever the aid is for.</en>
+    </p>
+    <p>
+      <it>Il perimetro non coincide con l’obiettivo <a href="panorama.html#obiettivi">ambiente ed energia</a>, {{ mld(D.energy) }}, che segue lo scopo di ogni misura. Quello comprende per esempio {{ mld(green_nums["intensive"]) }} di sgravi alle imprese energivore, che restano quasi tutti fuori da questo perimetro.</it>
+      <en>The scope is not the same as the <a href="panorama.html#obiettivi">environment and energy</a> objective, {{ mld(D.energy) }}, which follows the purpose of each scheme. That one includes, for example, {{ mld(green_nums["intensive"]) }} of relief to energy-intensive firms, almost all of which falls outside this scope.</en>
+    </p>
+    <p>
+      <it>Il solo mercato della capacità, che paga la disponibilità di potenza elettrica, vale {{ bn(D.capacity) }}, {{ il_pct(green_nums["capacity"]) }} del perimetro. La definizione stretta, che guarda solo allo scopo dichiarato, lo esclude e si ferma a {{ bn(green_nums["strict"]) }}.</it>
+      <en>The capacity market alone, which pays for available power capacity, is worth {{ bn(D.capacity) }}, {{ pct(green_nums["capacity"]) }} of the scope. The strict definition, which looks only at the stated purpose, leaves it out and stops at {{ bn(green_nums["strict"]) }}.</en>
+    </p>
+    <p>
+      <it>Il {{ D.bio_year }}{{ ", ancora parziale," if D.bio_year == D.PARTIAL else "" }} vale {{ bn(green_nums["year"]) }}. Per {{ il_pct(green_nums["bio_year"]) }} è <strong>biometano del PNRR</strong>: {{ num(green_nums["bio_n"]) }} concessioni del {{ sigla("GSE") }} per {{ bn(D.bio_in_year) }}, quasi tutte datate {{ green_nums["bio_days"] }}. Importi di questa dimensione, in media {{ num(green_nums["bio_mean"]) }} milioni l’uno, indicano che il registro somma il contributo all’investimento e l’intera tariffa incentivante dei 15 anni successivi: un impegno pluriennale, non spesa dell’anno.</it>
+      <en>{{ D.bio_year }}{{ ", still incomplete," if D.bio_year == D.PARTIAL else "" }} is worth {{ bn(green_nums["year"]) }}. {{ pct(green_nums["bio_year"]) }} of it is <strong>Recovery Plan biomethane</strong>: {{ num(green_nums["bio_n"]) }} awards by the {{ sigla("GSE") }} worth {{ bn(D.bio_in_year) }}, nearly all dated {{ green_nums["bio_days"] }}. Amounts of this size, €{{ num(green_nums["bio_mean"]) }} million each on average, indicate that the register adds up the investment grant and the whole incentive tariff for the following 15 years: a multi-year commitment, not spending in the year.</en>
+    </p>
+    <p>
+      <it>Con le concessioni precedenti la misura arriva a {{ bn(D.bio) }}, {{ il_pct(green_nums["bio_broad"]) }} del perimetro largo e {{ il_pct(green_nums["bio_strict"]) }} di quello stretto.</it>
+      <en>With earlier awards the scheme reaches {{ bn(D.bio) }}, {{ pct(green_nums["bio_broad"]) }} of the broad scope and {{ pct(green_nums["bio_strict"]) }} of the strict one.</en>
+    </p>
+    {{ green_facts() }}
+  </div>
+  <div class="figs">{{ green_months() }}{{ green_top() }}</div>
+  <div class="half">{{ green_bodies() }}</div>
+  <div class="half">{{ green_regions() }}</div>
+</section>

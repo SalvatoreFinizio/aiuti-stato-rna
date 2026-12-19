@@ -1,0 +1,29 @@
+<section class="sec chap c-controllate" id="statali-controllo">
+  <div class="txt">
+    <h2><it>La catena di partecipazione</it><en>The chain of ownership</en></h2>
+    <p>
+      <it>Le partecipate dirette del MEF ricevono {{ bn(statali["mef"]) }}, di cui {{ num(statali["enel"], 1) }} la sola Enel. Il gruppo CDP ne riceve {{ num(statali["cdp"], 1) }}; le partecipate dei grandi gruppi {{ num(statali["groups"], 1) }}; Eni e Poste, partecipate insieme da MEF e CDP, {{ num(statali["mixed"], 1) }}.</it>
+      <en>Direct MEF holdings receive {{ bn(statali["mef"]) }}, of which {{ mld(statali["enel"]) }} goes to Enel alone. The CDP group receives {{ mld(statali["cdp"]) }}; companies held by the large groups {{ mld(statali["groups"]) }}; Eni and Poste, held jointly by the MEF and CDP, {{ mld(statali["mixed"]) }}.</en>
+    </p>
+    <a class="more" style="text-wrap:balance" href="esploratore.html"><it>Esplora il grafo delle partecipazioni: {{ statali["nodes"] }} entità, {{ statali["links"] }} legami</it><en>Explore the ownership graph: {{ statali["nodes"] }} entities, {{ statali["links"] }} links</en></a>
+  </div>
+  <div class="figs">{{ statali_chain() }}</div>
+  <div class="txt">
+    <p>
+      <it>Il picco del {{ statali["peak"] }} è quasi per intero una sola operazione. Il {{ statali["peak_date"] }} SACE ha concesso a Enel, nel quadro Ucraina, una garanzia registrata per {{ bn(statali["loan"]) }}: {{ statali["the"]("il", statali["loan_share"]) }} di quanto le partecipate pubbliche ricevono quell’anno.</it>
+      <en>The {{ statali["peak"] }} peak is almost entirely one transaction. On {{ statali["peak_date"] }} SACE granted Enel, under the Ukraine framework, a guarantee booked at {{ bn(statali["loan"]) }}: {{ pct(statali["loan_share"]) }} of what State holdings receive that year.</en>
+    </p>
+    <p>
+      <it>Nel {{ statali["peak"] }} questi aiuti toccano lo {{ pct(statali["peak_gdp"], 2) }} del PIL. Il secondo valore più alto è quello del {{ statali["second"] }}, lo {{ pct(statali["second_gdp"], 2) }}.</it>
+      <en>In {{ statali["peak"] }} this aid reaches {{ pct(statali["peak_gdp"], 2) }} of GDP. The next highest is {{ statali["second"] }}, with {{ pct(statali["second_gdp"], 2) }}.</en>
+    </p>
+  </div>
+  <div class="figs">{{ statali_chain_years() }}</div>
+  <div class="txt">
+    <p>
+      <it>In percentuale nessuna catena prevale stabilmente. La quota maggiore va {{ statali["ahead"] }}.</it>
+      <en>In percentage terms no chain leads consistently. The largest share goes to {{ statali["ahead"] }}.</en>
+    </p>
+  </div>
+  <div class="figs">{{ statali_chain_shares() }}</div>
+</section>

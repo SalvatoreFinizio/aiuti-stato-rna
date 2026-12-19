@@ -1,0 +1,18 @@
+{{ claim(D.sect["Manifattura"]["esl"] == max(r["esl"] for r in D.sect.values()) and D.sect["Manifattura"]["crisis"] / D.sect["Manifattura"]["esl"] > 2 / 3, "La manifattura guida, per oltre due terzi è risposta alle crisi") }}
+{{ claim(sum(r["esl"] > D.sect["Energia"]["esl"] for r in D.sect.values()) == 2, "energia, salita al terzo posto") }}
+{{ claim([n for n, r in sorted(D.sect.items(), key=lambda x: -x[1]["esl"])[:7] if r["struct"] > r["crisis"]] == ["Energia"], "Tra i sette settori maggiori l’energia è l’unico in cui prevalgono gli aiuti ordinari") }}
+<section class="sec chap c-panorama" id="settori-sez">
+  <div class="txt">
+    <h2><it>Dove vanno, settore per settore</it><en>Where it goes, sector by sector</en></h2>
+    <p>
+      <it>La <strong>manifattura</strong> guida con {{ bn(D.sect["Manifattura"]["esl"], 0) }}, ma per oltre due terzi è risposta a COVID e crisi energetica, non politica industriale ordinaria.</it>
+      <en><strong>Manufacturing</strong> leads with {{ bn(D.sect["Manifattura"]["esl"], 0) }}, but more than two thirds of that is COVID and energy-crisis response, not ordinary industrial policy.</en>
+    </p>
+    <p>
+      <it>Tra i sette settori maggiori l’<strong>energia</strong> è l’unico in cui prevalgono gli aiuti ordinari. È salita al terzo posto nel 2026 con il biometano del PNRR: {{ mld(D.bio_in_year) }} nell’anno, {{ num(D.bio, 1) }} in tutto, che a giudicare dagli importi includono l’intera tariffa di 15 anni.</it>
+      <en>Among the seven largest sectors, <strong>energy</strong> is the only one where ordinary aid prevails. It rose to third place in 2026 with Recovery Plan biomethane: {{ mld(D.bio_in_year) }} in the year and {{ mld(D.bio) }} in all, which the amounts indicate was booked with its full 15-year tariff.</en>
+    </p>
+  </div>
+  <div class="figs">{{ sectors() }}{{ ateco() }}</div>
+  {{ flow_sectors() }}
+</section>

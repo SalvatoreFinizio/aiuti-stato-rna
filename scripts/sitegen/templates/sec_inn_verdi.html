@@ -1,0 +1,30 @@
+{{ claim(inn["green_20s"] > inn["green_90s"] and inn["fossil"][2] > 1.3 * inn["fossil"][0] and abs(inn["fossil"][3] - inn["fossil"][2]) < .3, "Quota verde e quota fossile sono salite dagli anni Novanta, la fossile è ferma dagli anni Dieci") }}
+<section class="sec chap c-innovazione" id="iv-green">
+  <div class="txt">
+    <h2><it>I brevetti verdi dei beneficiari</it><en>The beneficiaries’ green patents</en></h2>
+    <p>
+      <it>Una famiglia è <strong>verde</strong> se rientra nella guida dell’<abbr title="International Energy Agency: Clean Energy Technology Guide">IEA</abbr> alle tecnologie pulite, oppure se ha un’etichetta «Clean» nella classificazione EnergyEnv: elettricità, trasporto o altre tecnologie pulite. È <strong>fossile</strong> se ha un’etichetta «Dirty» o riguarda la fornitura di combustibili fossili. Può essere entrambe le cose.</it>
+      <en>A family is <strong>green</strong> if it falls within the <abbr title="International Energy Agency: Clean Energy Technology Guide">IEA</abbr>’s guide to clean technologies, or carries a “Clean” label in the EnergyEnv classification: clean electricity, clean transport or other clean technologies. It is <strong>fossil</strong> if it carries a “Dirty” label or concerns the supply of fossil fuels. It can be both.</en>
+    </p>
+    <p>
+      <it>La quota verde è salita {{ inn["prep"]("da", inn["green_90s"]) }} degli anni Novanta {{ inn["prep"]("a", inn["green_20s"]) }} dal 2020. Anche quella fossile è salita, {{ inn["prep"]("da", inn["fossil"][0]) }} degli anni Novanta {{ inn["prep"]("a", inn["fossil"][2]) }} degli anni Dieci, e da allora è ferma.</it>
+      <en>The green share rose from {{ pct(inn["green_90s"], 1) }} in the 1990s to {{ pct(inn["green_20s"], 1) }} since 2020. The fossil share rose too, from {{ pct(inn["fossil"][0], 1) }} in the 1990s to {{ pct(inn["fossil"][2], 1) }} in the 2010s, and has been flat since.</en>
+    </p>
+    {{ inn_green_facts() }}
+  </div>
+  <div class="figs">{{ inn_green_years() }}</div>
+  <div class="half">{{ inn_green_n() }}</div>
+  <div class="half">{{ inn_green_share() }}</div>
+  <div class="txt">
+    <h2><it>Aiuti verdi, brevetti verdi</it><en>Green aid, green patents</en></h2>
+    <p>
+      <it>Gli aiuti del <a href="green-digitale.html">perimetro green</a> sono {{ inn["il"](D.meta["pct_green"]) }} del registro, i brevetti verdi {{ inn["il"](inn["P"]["green_pct"]) }} delle famiglie dei beneficiari. Le due quote misurano cose diverse, aiuti concessi e invenzioni protette. Un confronto più diretto: tra i 5.000 maggiori beneficiari, le imprese con almeno un brevetto verde ricevono {{ inn["il"](inn["holders"]["green"], 0) }} degli aiuti green e {{ inn["il"](inn["holders"]["all"], 0) }} di tutti gli aiuti. Senza Enel, {{ inn["il"](inn["holders"]["green_but_enel"], 0) }} e {{ inn["il"](inn["holders"]["all_but_enel"], 0) }}.</it>
+      <en>Aid in the <a href="green-digitale.html">green scope</a> makes up {{ pct(D.meta["pct_green"], 1) }} of the register, green patents {{ pct(inn["P"]["green_pct"], 1) }} of the beneficiaries’ families. The two measure different things, aid granted and inventions protected. A more direct comparison: among the 5,000 largest beneficiaries, firms with at least one green patent receive {{ pct(inn["holders"]["green"]) }} of green aid and {{ pct(inn["holders"]["all"]) }} of all aid. Leaving out Enel, {{ pct(inn["holders"]["green_but_enel"]) }} and {{ pct(inn["holders"]["all_but_enel"]) }}.</en>
+    </p>
+    <p class="note">
+      <it>{{ inn["il"](inn["bio_pct"], 0).capitalize() }} degli aiuti green, {{ mld(D.bio) }}, è biometano del PNRR, che a giudicare dagli importi include l’intera tariffa di 15 anni.</it>
+      <en>{{ pct(inn["bio_pct"]) }} of green aid, {{ mld(D.bio) }}, is Recovery Plan biomethane, which the amounts indicate was booked with its full <span style="white-space:nowrap">15-year</span> tariff.</en>
+    </p>
+  </div>
+  <div class="figs">{{ inn_green_sectors() }}</div>
+</section>

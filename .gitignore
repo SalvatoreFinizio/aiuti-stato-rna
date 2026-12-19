@@ -29,8 +29,11 @@ data/generated/region_top_firm.json
 __pycache__/
 *.pyc
 
-# legacy Observable build sources
-src/
-figs/
-observablehq.config.js
-package-lock.json
+# legacy Observable build sources (root only: web/ has its own src/ and package-lock.json, which are versioned)
+/src/
+/figs/
+/observablehq.config.js
+/package-lock.json
+
+# pages and scripts replaced by the December 2026 redesign (local copy)
+legacy/

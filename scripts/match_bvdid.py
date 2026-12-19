@@ -46,8 +46,19 @@ print(f"  {len(firms):,} firms loaded", file=sys.stderr)
 # matched: codice_fiscale -> dict(company_name, bvdid, nuts2, nuts3, nace, matched_on)
 matched = {}
 
+def rank(bvd, cf_key):
+    """Which of several Orbis records sharing a tax code is the company itself.
+    0 its own ID (IT + tax code); 1 another ordinary ID; 2 an ID with '*', which
+    has no address; 3 a branch (suffix 'B'): the branch's address, no patents."""
+    if bvd == "IT" + cf_key:
+        return 0
+    return 3 if bvd.endswith("B") else 2 if "*" in bvd else 1
+
 def consider(cf_key, bvd, name, nuts2, nuts3, nace, src):
-    if cf_key in firms and cf_key not in matched and bvd:
+    # The files are not read in order of size (the one with the largest companies
+    # comes last), so "first record wins" used to pick branches: best rank wins.
+    if cf_key in firms and bvd and (
+            cf_key not in matched or rank(bvd, cf_key) < rank(matched[cf_key]["bvdid"], cf_key)):
         matched[cf_key] = {
             "bvdid": bvd,
             "orbis_name": name,

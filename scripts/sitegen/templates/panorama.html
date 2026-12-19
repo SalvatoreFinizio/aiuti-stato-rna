@@ -1,0 +1,19 @@
+<div class="band"><div class="wrap">
+    <h1><it>Aziende, settori e obiettivi</it><en>Companies, sectors and objectives</en></h1>
+    <p class="deck">
+      <it>Tre sguardi sulla stessa cifra, {{ bn(tot) }} di aiuti dal 2016: chi li riceve, in quali settori finiscono e per quali obiettivi sono concessi.</it>
+      <en>Three views of the same figure, {{ bn(tot) }} of aid since 2016: who receives it, which sectors it reaches and what it is granted for.</en>
+    </p>
+</div></div>
+<div class="wrap">
+  <div class="page-head">
+    {{ ruler(tot, [("var(--red)", t("risposta alle crisi", "crisis response"), D.crisis), ("var(--blue)", t("altri obiettivi", "other objectives"), tot - D.crisis - D.energy), ("var(--green)", t("ambiente ed energia", "environment and energy"), D.energy)]) }}
+    {{ glossary }}
+  </div>
+</div>
+{{ toc([("chi", t("Chi riceve di più", "Top beneficiaries")), ("settori-sez", t("Settori", "Sectors")), ("obiettivi-sez", t("Obiettivi", "Objectives"))]) }}
+<div class="wrap">
+{{ section("sec_beneficiari") }}
+{{ section("sec_settori") }}
+{{ section("sec_obiettivi") }}
+</div>

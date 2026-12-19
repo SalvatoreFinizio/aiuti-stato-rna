@@ -1,0 +1,258 @@
+{
+ "top30_pct": 11.04,
+ "top30_pct_no_guarantee": 12.26,
+ "green": [
+  {
+   "denom": "ENEL - SPA (CON ENEL PRODUZIONE S.P.A.)",
+   "cf": "00811720580",
+   "esl_mld": 6.0583
+  },
+  {
+   "denom": "A2A S.P.A.",
+   "cf": "11957540153",
+   "esl_mld": 2.3046
+  },
+  {
+   "denom": "EDISON S.P.A.",
+   "cf": "06722600019",
+   "esl_mld": 2.2458
+  },
+  {
+   "denom": "TTEP OSTIGLIA S.P.A.",
+   "cf": "16234051007",
+   "esl_mld": 1.8568
+  },
+  {
+   "denom": "EP CENTRALE TAVAZZANO MONTANASO S.P.A.",
+   "cf": "16160691008",
+   "esl_mld": 0.9991
+  },
+  {
+   "denom": "ENI S.P.A.",
+   "cf": "00484960588",
+   "esl_mld": 0.8954
+  },
+  {
+   "denom": "BYS SOCIETA' AGRICOLA IMPIANTI S.R.L.",
+   "cf": "01553030337",
+   "esl_mld": 0.8826
+  },
+  {
+   "denom": "ENIBIOCH4IN QUADRUVIUM - S.R.L. SOCIETA' AGRICOLA",
+   "cf": "02489380309",
+   "esl_mld": 0.7521
+  },
+  {
+   "denom": "SOCIETA' AGRICOLA AGRIMAN S.R.L.",
+   "cf": "04048850277",
+   "esl_mld": 0.7212
+  },
+  {
+   "denom": "SOCIETA' ESTENSE SERVIZI AMBIENTALI SPA CON SIGLA S.E.S.A. S.P.A.",
+   "cf": "02599280282",
+   "esl_mld": 0.7208
+  },
+  {
+   "denom": "ITALIANA PETROLI S.P.A.",
+   "cf": "00051570893",
+   "esl_mld": 0.6813
+  },
+  {
+   "denom": "SORGENIA S.P.A.",
+   "cf": "07756640012",
+   "esl_mld": 0.675
+  },
+  {
+   "denom": "SARAS S.P.A. O IN FORMA ESTESA SARAS S.P.A. - RAFFINERIE SARDE",
+   "cf": "00136440922",
+   "esl_mld": 0.6629
+  },
+  {
+   "denom": "UNIGRA' S.P.A.",
+   "cf": "02403240399",
+   "esl_mld": 0.5674
+  },
+  {
+   "denom": "SOCIETA' AGRICOLA AGRIVAL S.R.L.",
+   "cf": "02641440215",
+   "esl_mld": 0.5341
+  },
+  {
+   "denom": "MONTELLO S.P.A.",
+   "cf": "01078620166",
+   "esl_mld": 0.5164
+  },
+  {
+   "denom": "IME POWER S.R.L.",
+   "cf": "13049541009",
+   "esl_mld": 0.5155
+  },
+  {
+   "denom": "HERA S.P.A.",
+   "cf": "04245520376",
+   "esl_mld": 0.5138
+  },
+  {
+   "denom": "IREN ENERGIA S.P.A.",
+   "cf": "09357630012",
+   "esl_mld": 0.4961
+  },
+  {
+   "denom": "ISAB S.R.L.",
+   "cf": "01629050897",
+   "esl_mld": 0.4153
+  },
+  {
+   "denom": "SOCIETA' AGRICOLA ECOLIFE BIOGAS - SOCIETA' A RESPONSABILITA' LIM ITATA",
+   "cf": "17678511001",
+   "esl_mld": 0.3687
+  },
+  {
+   "denom": "DOLOMITI ENERGIA S.P.A.",
+   "cf": "01614640223",
+   "esl_mld": 0.3602
+  },
+  {
+   "denom": "SOCIETA' AGRICOLA BIO POWER S.R.L.",
+   "cf": "01315860294",
+   "esl_mld": 0.3541
+  },
+  {
+   "denom": "SOCIETA' AGRICOLA VIVARO BIOGAS SRL",
+   "cf": "01704590932",
+   "esl_mld": 0.3541
+  },
+  {
+   "denom": "SARLUX S.R.L.",
+   "cf": "02093140925",
+   "esl_mld": 0.3137
+  }
+ ],
+ "digital": [
+  {
+   "denom": "OPEN FIBER S.P.A.",
+   "cf": "09320630966",
+   "esl_mld": 3.9843
+  },
+  {
+   "denom": "FIBERCOP S.P.A.",
+   "cf": "11459900962",
+   "esl_mld": 3.0671
+  },
+  {
+   "denom": "TELECOM ITALIA SPA O TIM S.P.A.",
+   "cf": "00488410010",
+   "esl_mld": 2.3699
+  },
+  {
+   "denom": "FASTWEB SPA",
+   "cf": "12878470157",
+   "esl_mld": 0.2743
+  },
+  {
+   "denom": "CONSIGLIO NAZIONALE DELLE RICERCHE - Istituto di Scienza e Tecnologie dell Informazione - ISTI - Sede Pisa",
+   "cf": "80054330586",
+   "esl_mld": 0.2367
+  },
+  {
+   "denom": "WILDSIDE S.R.L.",
+   "cf": "10585551004",
+   "esl_mld": 0.2188
+  },
+  {
+   "denom": "CAMGRAPHIC S.R.L.",
+   "cf": "11059130960",
+   "esl_mld": 0.2114
+  },
+  {
+   "denom": "CATTLEYA S.R.L",
+   "cf": "04970321008",
+   "esl_mld": 0.1822
+  },
+  {
+   "denom": "LUXVIDE FINANZIARIA PER INIZIATIVE AUDIOVISIVE E TELEMATICHE - S.P.A.",
+   "cf": "03880321009",
+   "esl_mld": 0.1696
+  },
+  {
+   "denom": "PALOMAR S.P.A.",
+   "cf": "04639660580",
+   "esl_mld": 0.1646
+  },
+  {
+   "denom": "SIPARIO MOVIES S.P.A. IN LIQUIDAZIONE",
+   "cf": "11636381003",
+   "esl_mld": 0.1444
+  },
+  {
+   "denom": "INDIANA PRODUCTION S.P.A.",
+   "cf": "05011130969",
+   "esl_mld": 0.1437
+  },
+  {
+   "denom": "GROENLANDIA S.R.L.",
+   "cf": "13097601002",
+   "esl_mld": 0.143
+  },
+  {
+   "denom": "LOTUS PRODUCTION SOCIETA'  A RESPONSABILITA' LIMITATA",
+   "cf": "06343071004",
+   "esl_mld": 0.1405
+  },
+  {
+   "denom": "EAGLE PICTURES S.P.A.",
+   "cf": "08338170155",
+   "esl_mld": 0.138
+  },
+  {
+   "denom": "Politecnico di Torino",
+   "cf": "00518460019",
+   "esl_mld": 0.1202
+  },
+  {
+   "denom": "INFRASTRUTTURE WIRELESS ITALIANE S.P.A. O, IN FORMA ABBREVIATA, INWIT S.P.A.",
+   "cf": "08936640963",
+   "esl_mld": 0.1107
+  },
+  {
+   "denom": "LUCKY RED -SOCIETA A RESPONSABILITA LIMITATA-",
+   "cf": "07824900588",
+   "esl_mld": 0.1089
+  },
+  {
+   "denom": "PICOMEDIA S.R.L.",
+   "cf": "10733111008",
+   "esl_mld": 0.0961
+  },
+  {
+   "denom": "GIUNTI EDITORE S.P.A.",
+   "cf": "80009810484",
+   "esl_mld": 0.096
+  },
+  {
+   "denom": "PANORAMA FILMS S.R.L.",
+   "cf": "05393151005",
+   "esl_mld": 0.0941
+  },
+  {
+   "denom": "ITALIAN INTERNATIONAL FILM - SOCIETA A RESPONSABILITA LIMITATA",
+   "cf": "00437990583",
+   "esl_mld": 0.0909
+  },
+  {
+   "denom": "GPI S.P.A.",
+   "cf": "01944260221",
+   "esl_mld": 0.0908
+  },
+  {
+   "denom": "THE APARTMENT S.R.L.",
+   "cf": "15503741009",
+   "esl_mld": 0.0902
+  },
+  {
+   "denom": "NUOVO PIGNONE TECNOLOGIE - S.R.L.",
+   "cf": "06593380485",
+   "esl_mld": 0.0898
+  }
+ ]
+}

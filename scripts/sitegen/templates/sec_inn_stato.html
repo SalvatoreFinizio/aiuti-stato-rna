@@ -1,0 +1,15 @@
+<section class="sec chap c-innovazione" id="iv-soe">
+  <div class="txt">
+    <h2><it>I brevetti delle partecipate pubbliche</it><en>Patents of State holdings</en></h2>
+    <p>
+      <it>Tra le <a href="controllate.html">partecipate pubbliche</a> che ricevono aiuti l’abbinamento trova brevetti per {{ inn["soe"]["n_entities"] }} società, {{ num(inn["soe"]["n_families"]) }} famiglie in tutto: {{ inn["il"](inn["soe_top"]["fam"] / inn["soe"]["n_families"] * 100, 0) }} è di <strong>{{ inn["soe_top"]["nm"] }}</strong> (microelettronica, partecipata dal MEF).</it>
+      <en>Among the <a href="controllate.html">State holdings</a> that receive aid, the match finds patents for {{ inn["soe"]["n_entities"] }} companies, {{ num(inn["soe"]["n_families"]) }} families in all: {{ pct(inn["soe_top"]["fam"] / inn["soe"]["n_families"] * 100) }} belong to the chipmaker <strong>{{ inn["soe_top"]["nm"] }}</strong>, part-owned by the MEF.</en>
+    </p>
+    <p>
+      <it>Seguono i grandi gruppi industriali: {{ inn["soe_next"] }}.</it>
+      <en>The large industrial groups follow: {{ inn["soe_next"] }}.</en>
+    </p>
+  </div>
+  <div class="figs">{{ inn_soe() }}</div>
+  {{ inn_soe_years() }}
+</section>

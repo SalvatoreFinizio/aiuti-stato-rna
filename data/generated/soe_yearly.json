@@ -31,150 +31,84 @@
    "Diretta MEF": 0.012,
    "Gruppo CDP": 1.485,
    "Mista (MEF + CDP)": 0.0,
-   "Grandi gruppi (capofila)": 0.0037,
+   "Grandi gruppi (capofila)": 0.0062,
    "Altri Ministeri": 0.0
   },
   "2018": {
-   "Diretta MEF": 0.0651,
-   "Gruppo CDP": 0.0078,
+   "Diretta MEF": 0.066,
+   "Gruppo CDP": 0.0077,
    "Mista (MEF + CDP)": 0.0128,
-   "Grandi gruppi (capofila)": 0.0204,
+   "Grandi gruppi (capofila)": 0.0324,
    "Altri Ministeri": 0.0
   },
   "2019": {
-   "Diretta MEF": 0.0165,
+   "Diretta MEF": 0.0185,
    "Gruppo CDP": 0.1107,
    "Mista (MEF + CDP)": 0.0009,
-   "Grandi gruppi (capofila)": 0.0151,
+   "Grandi gruppi (capofila)": 0.0268,
    "Altri Ministeri": 0.0
   },
   "2020": {
-   "Diretta MEF": 0.0451,
-   "Gruppo CDP": 0.0012,
+   "Diretta MEF": 0.043,
+   "Gruppo CDP": 0.0007,
    "Mista (MEF + CDP)": 0.0529,
-   "Grandi gruppi (capofila)": 0.0393,
+   "Grandi gruppi (capofila)": 0.1187,
    "Altri Ministeri": 0.0
   },
   "2021": {
-   "Diretta MEF": 0.0405,
-   "Gruppo CDP": 1.2183,
+   "Diretta MEF": 2.4284,
+   "Gruppo CDP": 1.2177,
    "Mista (MEF + CDP)": 0.381,
-   "Grandi gruppi (capofila)": 0.3336,
+   "Grandi gruppi (capofila)": 0.6111,
    "Altri Ministeri": 0.0001
   },
   "2022": {
-   "Diretta MEF": 0.1368,
-   "Gruppo CDP": 1.8361,
+   "Diretta MEF": 1.7789,
+   "Gruppo CDP": 1.8359,
    "Mista (MEF + CDP)": 0.6881,
-   "Grandi gruppi (capofila)": 1.2092,
+   "Grandi gruppi (capofila)": 3.5136,
    "Altri Ministeri": 0.0003
   },
   "2023": {
-   "Diretta MEF": 12.3048,
-   "Gruppo CDP": 0.9553,
+   "Diretta MEF": 12.3524,
+   "Gruppo CDP": 0.9554,
    "Mista (MEF + CDP)": 0.013,
-   "Grandi gruppi (capofila)": 0.568,
+   "Grandi gruppi (capofila)": 0.6337,
    "Altri Ministeri": 0.0005
   },
   "2024": {
-   "Diretta MEF": 0.1571,
-   "Gruppo CDP": 1.8182,
+   "Diretta MEF": 0.1616,
+   "Gruppo CDP": 1.8181,
    "Mista (MEF + CDP)": 0.0343,
-   "Grandi gruppi (capofila)": 0.0307,
+   "Grandi gruppi (capofila)": 0.0499,
    "Altri Ministeri": 0.0001
   },
   "2025": {
-   "Diretta MEF": 2.1359,
+   "Diretta MEF": 2.1434,
    "Gruppo CDP": 0.5722,
    "Mista (MEF + CDP)": 0.0184,
-   "Grandi gruppi (capofila)": 0.1803,
+   "Grandi gruppi (capofila)": 0.26,
    "Altri Ministeri": 0.0
   },
   "2026": {
-   "Diretta MEF": 0.0142,
-   "Gruppo CDP": 0.0059,
-   "Mista (MEF + CDP)": 0.5266,
-   "Grandi gruppi (capofila)": 0.0113,
-   "Altri Ministeri": 0.0
+   "Diretta MEF": 2.046,
+   "Gruppo CDP": 0.044,
+   "Mista (MEF + CDP)": 0.7061,
+   "Grandi gruppi (capofila)": 0.4582,
+   "Altri Ministeri": 0.0002
   }
  },
  "n_by_year": {
-  "2016": {
-   "Diretta MEF": 3,
-   "Gruppo CDP": 2,
-   "Mista (MEF + CDP)": 0,
-   "Grandi gruppi (capofila)": 0,
-   "Altri Ministeri": 0
-  },
-  "2017": {
-   "Diretta MEF": 7,
-   "Gruppo CDP": 21,
-   "Mista (MEF + CDP)": 0,
-   "Grandi gruppi (capofila)": 7,
-   "Altri Ministeri": 0
-  },
-  "2018": {
-   "Diretta MEF": 84,
-   "Gruppo CDP": 12,
-   "Mista (MEF + CDP)": 4,
-   "Grandi gruppi (capofila)": 47,
-   "Altri Ministeri": 0
-  },
-  "2019": {
-   "Diretta MEF": 83,
-   "Gruppo CDP": 19,
-   "Mista (MEF + CDP)": 4,
-   "Grandi gruppi (capofila)": 56,
-   "Altri Ministeri": 1
-  },
-  "2020": {
-   "Diretta MEF": 49,
-   "Gruppo CDP": 11,
-   "Mista (MEF + CDP)": 6,
-   "Grandi gruppi (capofila)": 41,
-   "Altri Ministeri": 1
-  },
-  "2021": {
-   "Diretta MEF": 70,
-   "Gruppo CDP": 17,
-   "Mista (MEF + CDP)": 40,
-   "Grandi gruppi (capofila)": 71,
-   "Altri Ministeri": 3
-  },
-  "2022": {
-   "Diretta MEF": 79,
-   "Gruppo CDP": 37,
-   "Mista (MEF + CDP)": 77,
-   "Grandi gruppi (capofila)": 151,
-   "Altri Ministeri": 3
-  },
-  "2023": {
-   "Diretta MEF": 82,
-   "Gruppo CDP": 18,
-   "Mista (MEF + CDP)": 57,
-   "Grandi gruppi (capofila)": 204,
-   "Altri Ministeri": 7
-  },
-  "2024": {
-   "Diretta MEF": 96,
-   "Gruppo CDP": 32,
-   "Mista (MEF + CDP)": 82,
-   "Grandi gruppi (capofila)": 111,
-   "Altri Ministeri": 8
-  },
-  "2025": {
-   "Diretta MEF": 104,
-   "Gruppo CDP": 35,
-   "Mista (MEF + CDP)": 85,
-   "Grandi gruppi (capofila)": 168,
-   "Altri Ministeri": 6
-  },
-  "2026": {
-   "Diretta MEF": 29,
-   "Gruppo CDP": 14,
-   "Mista (MEF + CDP)": 85,
-   "Grandi gruppi (capofila)": 81,
-   "Altri Ministeri": 2
-  }
+  "2016": 5,
+  "2017": 43,
+  "2018": 162,
+  "2019": 211,
+  "2020": 129,
+  "2021": 225,
+  "2022": 432,
+  "2023": 415,
+  "2024": 333,
+  "2025": 470,
+  "2026": 674
  }
 }

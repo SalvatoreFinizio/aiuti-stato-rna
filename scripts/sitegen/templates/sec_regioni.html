@@ -1,0 +1,10 @@
+<section class="sec row chap c-geografia" id="regioni">
+  <div class="txt">
+    <h2><it>Regione per regione</it><en>Region by region</en></h2>
+    <div><p>
+      <it>In valore assoluto guidano le regioni con più imprese e quelle dove hanno sede i grandi gruppi. Per abitante l’ordine cambia. La concentrazione mostra dove pesano di più poche imprese: nel Lazio la prima, Enel, raccoglie {{ il_pct(geo["lazio"]) }} degli aiuti.</it>
+      <en>In absolute terms the lead goes to regions with more firms and to those where large groups have their head offices. Per resident, the order changes. Concentration shows where a few firms weigh most: in Lazio the top firm, Enel, collects {{ pct(geo["lazio"]) }} of the aid.</en>
+    </p></div>
+  </div>
+  {{ map_regions() }}
+</section>

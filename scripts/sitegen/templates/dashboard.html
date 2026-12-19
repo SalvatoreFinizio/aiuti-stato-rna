@@ -1,0 +1,35 @@
+<div class="band"><div class="wrap">
+    <h1><it>Gli aiuti di Stato in Italia, {{ D.years[0] }}–{{ D.years[-1] }}</it><en>State aid in Italy, {{ D.years[0] }}–{{ D.years[-1] }}</en></h1>
+    <p class="deck">
+      <it>Le sezioni principali del sito in un’unica pagina, da leggere di seguito o da stampare, con il metodo e le fonti in fondo. Province, brevetti ed esploratore hanno le loro pagine.</it>
+      <en>The main sections of the site on one page, to read in sequence or print, with method and sources at the end. Provinces, patents and the explorer have their own pages.</en>
+    </p>
+</div></div>
+<div class="wrap">
+  <div class="page-head">
+    {{ ruler(tot, [("var(--red)", t("risposta alle crisi", "crisis response"), D.crisis), ("var(--blue)", t("altri obiettivi", "other objectives"), tot - D.crisis - D.energy), ("var(--green)", t("ambiente ed energia", "environment and energy"), D.energy)]) }}
+    <div class="figures">
+      <div><b>{{ mld(tot) }}</b><span><it>di aiuti, da maggio 2016 {{ last_day }}</it><en>of aid, May 2016 to {{ last_day }}</en></span></div>
+      <div><b>{{ mln(D.n / 1e6) }}</b><span><it>di concessioni</it><en>awards</en></span></div>
+      <div><b>{{ mld(D.meta["esl_green_mld"]) }}</b><span><it>nel perimetro green, {{ il_pct(D.meta["pct_green"]) }}</it><en>in the green scope, {{ pct(D.meta["pct_green"]) }}</en></span></div>
+      <div><b>{{ mld(D.meta["esl_digital_mld"]) }}</b><span><it>nel perimetro digitale, {{ il_pct(D.meta["pct_digital"]) }}</it><en>in the digital scope, {{ pct(D.meta["pct_digital"]) }}</en></span></div>
+    </div>
+    <div class="notes">{{ caveat_2026() }}{{ dates_note() }}</div>
+    {{ glossary }}
+  </div>
+</div>
+{{ toc([("regioni", t("Regioni", "Regions")), ("anni-sez", t("Anni", "Years")), ("regole", t("Regole", "Rules")), ("strumenti", t("Strumenti", "Instruments")), ("settori-sez", t("Settori", "Sectors")), ("statali", t("Partecipate", "State holdings")), ("chi", t("Beneficiari", "Beneficiaries")), ("obiettivi-sez", t("Obiettivi", "Objectives")), ("green", "Green"), ("digitale", t("Digitale", "Digital")), ("metodo", t("Metodo", "Method"))]) }}
+<div class="wrap">
+{{ section("sec_regioni") }}
+{{ section("sec_anni") }}
+{{ section("sec_regole") }}
+{{ section("sec_strumenti") }}
+{{ section("sec_settori") }}
+{{ section("sec_statali") }}
+{{ section("sec_beneficiari") }}
+{{ section("sec_obiettivi") }}
+{{ section("sec_green") }}
+{{ section("sec_misure") }}
+{{ section("sec_digitale") }}
+{{ section("sec_metodo") }}
+</div>

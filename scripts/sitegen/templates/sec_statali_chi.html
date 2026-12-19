@@ -1,0 +1,21 @@
+<section class="sec row chap c-controllate" id="statali">
+  <div class="txt">
+    <h2><it>Quali partecipate pubbliche ricevono aiuti</it><en>Which State holdings receive aid</en></h2>
+    <div style="grid-row:1 / span 2">
+      <p>
+        <it>Il perimetro è l’elenco ufficiale del MEF delle società partecipate dai ministeri, con sette società aggiunte, incrociato con i beneficiari del registro. Il primo livello comprende le società in cui il MEF o un altro ministero ha una quota diretta. Il secondo e il terzo comprendono le società partecipate dai grandi gruppi e dalla catena di Cassa Depositi e Prestiti. Non tutte sono a maggioranza pubblica: in {{ statali["minority"] }} dei {{ statali["known"] }} casi in cui le quote sono note, la loro somma resta sotto il 50%.</it>
+        <en>The scope is the official table of companies held by ministries, drawn up by the MEF, the Italian Treasury, with seven companies added. It is matched with the beneficiaries in the register. The first level covers companies in which the MEF or another ministry holds a direct stake. The second and third cover companies in which the large groups or the Cassa Depositi e Prestiti chain hold a stake. Not all of them are majority-held: in {{ statali["minority"] }} of the {{ statali["known"] }} cases where the stakes are known, they add up to less than 50%.</en>
+      </p>
+      <p>
+        <it><strong>Enel</strong>, contata insieme a Enel Produzione, raccoglie da sola {{ statali["the"]("il", statali["enel_share"]) }} degli aiuti alle partecipate pubbliche, {{ bn(statali["enel"]) }}. Di questi, {{ num(statali["loan"], 1) }} sono una garanzia del {{ statali["peak"] }}; gli altri {{ num(statali["enel_rest"], 1) }} vengono quasi tutti dal mercato della capacità e dagli accumuli <abbr title="Meccanismo di approvvigionamento a termine di nuova capacità di stoccaggio elettrico">MACSE</abbr>.</it>
+        <en><strong>Enel</strong>, counted together with Enel Produzione, alone collects {{ pct(statali["enel_share"]) }} of the aid to State holdings, {{ bn(statali["enel"]) }}. Of this, {{ mld(statali["loan"]) }} is one guarantee in {{ statali["peak"] }}; almost all of the other {{ mld(statali["enel_rest"]) }} comes from the capacity market and from <abbr title="Forward procurement mechanism for new electricity storage capacity">MACSE</abbr> storage.</en>
+      </p>
+      <p>
+        <it>Tra le aggiunte c’è <strong>TIM</strong>, che Poste controlla da settembre 2026 con {{ statali["the"]("il", statali["tim_now"]) }} delle azioni ordinarie. Dei suoi {{ mld(statali["tim"]) }}, però, {{ num(statali["tim_loan"], 1) }} sono una garanzia di SACE del 2022, quando lo Stato aveva solo una quota di minoranza, il {{ pct(statali["tim_2022"], 1) }} di CDP.</it>
+        <en>One of the seven additions is <strong>TIM</strong>, which Poste has controlled since September 2026 with {{ pct(statali["tim_now"]) }} of the ordinary shares. But {{ mld(statali["tim_loan"]) }} of its {{ mld(statali["tim"]) }} is a SACE guarantee of 2022, when the State had only a minority stake, CDP’s {{ pct(statali["tim_2022"], 1) }}.</en>
+      </p>
+    </div>
+    {{ statali_facts() }}
+  </div>
+  {{ statali_drill() }}
+</section>

@@ -1,212 +1,176 @@
 {
   "totals": [
     {
-      "bucket": "TAX_CREDIT",
-      "esl_mld": 75.686,
-      "n": 8477730
-    },
-    {
       "bucket": "GUARANTEE",
-      "esl_mld": 293.99,
-      "n": 4561681
+      "esl_mld": 295.632,
+      "n": 4734374
     },
     {
       "bucket": "GRANT",
-      "esl_mld": 128.207,
-      "n": 9711777
+      "esl_mld": 183.498,
+      "n": 9973723
+    },
+    {
+      "bucket": "TAX_CREDIT",
+      "esl_mld": 84.162,
+      "n": 9159749
     },
     {
       "bucket": "RISK_FINANCE",
-      "esl_mld": 7.609,
-      "n": 2260586
+      "esl_mld": 7.634,
+      "n": 2260945
     },
     {
       "bucket": "LOAN",
-      "esl_mld": 4.235,
-      "n": 181643
+      "esl_mld": 4.917,
+      "n": 191236
     }
   ],
   "by_year": {
-    "2022": {
-      "LOAN": 0.619,
-      "GRANT": 20.107,
-      "TAX_CREDIT": 12.494,
-      "GUARANTEE": 46.663,
-      "RISK_FINANCE": 0.151
-    },
-    "2023": {
-      "GRANT": 15.802,
-      "TAX_CREDIT": 13.368,
-      "LOAN": 0.513,
-      "RISK_FINANCE": 6.48,
-      "GUARANTEE": 47.002
-    },
-    "2021": {
-      "GRANT": 20.95,
-      "LOAN": 0.647,
-      "GUARANTEE": 95.688,
-      "RISK_FINANCE": 0.027,
-      "TAX_CREDIT": 6.059
-    },
-    "2020": {
-      "GRANT": 7.174,
-      "LOAN": 0.647,
-      "GUARANTEE": 94.145,
-      "RISK_FINANCE": 0.153,
-      "TAX_CREDIT": 4.291
-    },
-    "2019": {
-      "LOAN": 0.081,
-      "GRANT": 5.315,
-      "GUARANTEE": 0.982,
-      "TAX_CREDIT": 1.011,
-      "RISK_FINANCE": 0.113
-    },
-    "2018": {
-      "LOAN": 0.1,
-      "GRANT": 6.413,
-      "GUARANTEE": 1.005,
-      "RISK_FINANCE": 0.09,
-      "TAX_CREDIT": 1.118
+    "2016": {
+      "GRANT": 0.203,
+      "GUARANTEE": 0.0,
+      "LOAN": 0.016,
+      "RISK_FINANCE": 0.002,
+      "TAX_CREDIT": 0.005
     },
     "2017": {
       "GRANT": 3.532,
-      "RISK_FINANCE": 0.094,
-      "LOAN": 0.045,
       "GUARANTEE": 0.294,
+      "LOAN": 0.045,
+      "RISK_FINANCE": 0.094,
       "TAX_CREDIT": 0.622
     },
-    "2016": {
-      "TAX_CREDIT": 0.005,
-      "GRANT": 0.203,
-      "LOAN": 0.016,
-      "RISK_FINANCE": 0.002,
-      "GUARANTEE": 0.0
+    "2018": {
+      "GRANT": 6.413,
+      "GUARANTEE": 1.005,
+      "LOAN": 0.1,
+      "RISK_FINANCE": 0.09,
+      "TAX_CREDIT": 1.118
+    },
+    "2019": {
+      "GRANT": 5.314,
+      "GUARANTEE": 0.982,
+      "LOAN": 0.081,
+      "RISK_FINANCE": 0.113,
+      "TAX_CREDIT": 1.012
+    },
+    "2020": {
+      "GRANT": 7.173,
+      "GUARANTEE": 94.145,
+      "LOAN": 0.647,
+      "RISK_FINANCE": 0.153,
+      "TAX_CREDIT": 4.291
+    },
+    "2021": {
+      "GRANT": 20.95,
+      "GUARANTEE": 95.688,
+      "LOAN": 0.647,
+      "RISK_FINANCE": 0.027,
+      "TAX_CREDIT": 6.059
+    },
+    "2022": {
+      "GRANT": 20.105,
+      "GUARANTEE": 46.664,
+      "LOAN": 0.619,
+      "RISK_FINANCE": 0.151,
+      "TAX_CREDIT": 12.495
+    },
+    "2023": {
+      "GRANT": 15.8,
+      "GUARANTEE": 47.004,
+      "LOAN": 0.513,
+      "RISK_FINANCE": 6.48,
+      "TAX_CREDIT": 13.368
     },
     "2024": {
-      "GRANT": 26.237,
-      "RISK_FINANCE": 0.237,
-      "GUARANTEE": 5.591,
+      "GRANT": 26.235,
+      "GUARANTEE": 5.593,
       "LOAN": 0.675,
+      "RISK_FINANCE": 0.237,
       "TAX_CREDIT": 12.364
     },
     "2025": {
+      "GRANT": 17.848,
+      "GUARANTEE": 2.105,
       "LOAN": 0.721,
-      "GRANT": 17.849,
-      "GUARANTEE": 2.104,
-      "TAX_CREDIT": 22.109,
-      "RISK_FINANCE": 0.253
+      "RISK_FINANCE": 0.253,
+      "TAX_CREDIT": 22.109
     },
     "2026": {
-      "GRANT": 4.627,
-      "LOAN": 0.171,
-      "GUARANTEE": 0.517,
-      "TAX_CREDIT": 2.246,
-      "RISK_FINANCE": 0.008
+      "GRANT": 59.925,
+      "GUARANTEE": 2.152,
+      "LOAN": 0.852,
+      "RISK_FINANCE": 0.033,
+      "TAX_CREDIT": 10.721
     }
   },
   "cross": [
     {
-      "legal": "DE_MINIMIS",
-      "instr": "LOAN",
-      "esl_mld": 1.395,
-      "n": 130877
-    },
-    {
-      "legal": "GBER",
-      "instr": "GRANT",
-      "esl_mld": 34.329,
-      "n": 719491
-    },
-    {
-      "legal": "DE_MINIMIS",
-      "instr": "GRANT",
-      "esl_mld": 16.468,
-      "n": 2257502
-    },
-    {
       "legal": "COVID_TF",
-      "instr": "TAX_CREDIT",
-      "esl_mld": 22.062,
-      "n": 5329182
-    },
-    {
-      "legal": "DE_MINIMIS",
       "instr": "GUARANTEE",
-      "esl_mld": 10.239,
-      "n": 1431084
+      "esl_mld": 221.711,
+      "n": 2920118
     },
     {
       "legal": "OTHER_NOTIFIED",
       "instr": "GRANT",
-      "esl_mld": 47.032,
-      "n": 386204
-    },
-    {
-      "legal": "COVID_TF",
-      "instr": "GRANT",
-      "esl_mld": 25.782,
-      "n": 6331252
-    },
-    {
-      "legal": "GBER",
-      "instr": "LOAN",
-      "esl_mld": 1.22,
-      "n": 15766
-    },
-    {
-      "legal": "SIEG",
-      "instr": "GRANT",
-      "esl_mld": 2.894,
-      "n": 2992
-    },
-    {
-      "legal": "DE_MINIMIS",
-      "instr": "TAX_CREDIT",
-      "esl_mld": 4.752,
-      "n": 880910
-    },
-    {
-      "legal": "COVID_TF",
-      "instr": "GUARANTEE",
-      "esl_mld": 221.709,
-      "n": 2920044
-    },
-    {
-      "legal": "DE_MINIMIS",
-      "instr": "RISK_FINANCE",
-      "esl_mld": 0.985,
-      "n": 18388
-    },
-    {
-      "legal": "GBER",
-      "instr": "GUARANTEE",
-      "esl_mld": 1.416,
-      "n": 62226
-    },
-    {
-      "legal": "GBER",
-      "instr": "RISK_FINANCE",
-      "esl_mld": 0.135,
-      "n": 689
+      "esl_mld": 94.817,
+      "n": 409159
     },
     {
       "legal": "UKRAINE_TF",
       "instr": "GUARANTEE",
       "esl_mld": 60.527,
-      "n": 146756
+      "n": 146762
     },
     {
       "legal": "GBER",
-      "instr": "TAX_CREDIT",
-      "esl_mld": 17.642,
-      "n": 798508
+      "instr": "GRANT",
+      "esl_mld": 39.701,
+      "n": 789383
+    },
+    {
+      "legal": "COVID_TF",
+      "instr": "GRANT",
+      "esl_mld": 25.782,
+      "n": 6331404
     },
     {
       "legal": "OTHER_NOTIFIED",
       "instr": "TAX_CREDIT",
-      "esl_mld": 20.164,
-      "n": 77650
+      "esl_mld": 23.729,
+      "n": 118339
+    },
+    {
+      "legal": "COVID_TF",
+      "instr": "TAX_CREDIT",
+      "esl_mld": 22.243,
+      "n": 5381622
+    },
+    {
+      "legal": "GBER",
+      "instr": "TAX_CREDIT",
+      "esl_mld": 19.941,
+      "n": 905054
+    },
+    {
+      "legal": "DE_MINIMIS",
+      "instr": "GRANT",
+      "esl_mld": 18.455,
+      "n": 2426027
+    },
+    {
+      "legal": "UKRAINE_TF",
+      "instr": "TAX_CREDIT",
+      "esl_mld": 11.892,
+      "n": 1504465
+    },
+    {
+      "legal": "DE_MINIMIS",
+      "instr": "GUARANTEE",
+      "esl_mld": 11.631,
+      "n": 1593761
     },
     {
       "legal": "COVID_TF",
@@ -215,22 +179,70 @@
       "n": 2241497
     },
     {
-      "legal": "COVID_TF",
-      "instr": "LOAN",
-      "esl_mld": 1.386,
-      "n": 34825
+      "legal": "DE_MINIMIS",
+      "instr": "TAX_CREDIT",
+      "esl_mld": 6.341,
+      "n": 1250246
     },
     {
-      "legal": "UKRAINE_TF",
-      "instr": "TAX_CREDIT",
-      "esl_mld": 11.05,
-      "n": 1391457
+      "legal": "SIEG",
+      "instr": "GRANT",
+      "esl_mld": 2.999,
+      "n": 3027
+    },
+    {
+      "legal": "DE_MINIMIS",
+      "instr": "LOAN",
+      "esl_mld": 1.865,
+      "n": 138823
     },
     {
       "legal": "UKRAINE_TF",
       "instr": "GRANT",
-      "esl_mld": 1.702,
-      "n": 14336
+      "esl_mld": 1.743,
+      "n": 14723
+    },
+    {
+      "legal": "GBER",
+      "instr": "GUARANTEE",
+      "esl_mld": 1.663,
+      "n": 72157
+    },
+    {
+      "legal": "GBER",
+      "instr": "LOAN",
+      "esl_mld": 1.411,
+      "n": 17316
+    },
+    {
+      "legal": "COVID_TF",
+      "instr": "LOAN",
+      "esl_mld": 1.386,
+      "n": 34915
+    },
+    {
+      "legal": "DE_MINIMIS",
+      "instr": "RISK_FINANCE",
+      "esl_mld": 1.004,
+      "n": 18736
+    },
+    {
+      "legal": "OTHER_NOTIFIED",
+      "instr": "LOAN",
+      "esl_mld": 0.18,
+      "n": 83
+    },
+    {
+      "legal": "GBER",
+      "instr": "RISK_FINANCE",
+      "esl_mld": 0.14,
+      "n": 699
+    },
+    {
+      "legal": "OTHER_NOTIFIED",
+      "instr": "GUARANTEE",
+      "esl_mld": 0.099,
+      "n": 1576
     },
     {
       "legal": "UKRAINE_TF",
@@ -240,21 +252,9 @@
     },
     {
       "legal": "OTHER_NOTIFIED",
-      "instr": "LOAN",
-      "esl_mld": 0.16,
-      "n": 76
-    },
-    {
-      "legal": "OTHER_NOTIFIED",
-      "instr": "GUARANTEE",
-      "esl_mld": 0.099,
-      "n": 1571
-    },
-    {
-      "legal": "SIEG",
       "instr": "RISK_FINANCE",
-      "esl_mld": 0.009,
-      "n": 7
+      "esl_mld": 0.044,
+      "n": 5
     },
     {
       "legal": "SIEG",
@@ -263,10 +263,10 @@
       "n": 23
     },
     {
-      "legal": "OTHER_NOTIFIED",
+      "legal": "SIEG",
       "instr": "RISK_FINANCE",
-      "esl_mld": 0.044,
-      "n": 5
+      "esl_mld": 0.011,
+      "n": 8
     }
   ]
 }

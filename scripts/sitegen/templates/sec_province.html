@@ -1,0 +1,39 @@
+{{ claim(D.unmatched_big == 1, "Tra i beneficiari con più di 100 milioni di euro ne manca uno solo") }}
+{{ claim(geo["second"]["esl_mld"] > 1.5 * geo["third"]["esl_mld"], "Milano e Roma staccano nettamente le altre province") }}
+<section class="sec row chap c-geografia" id="province">
+  <div class="txt">
+    <h2><it>Provincia per provincia</it><en>Province by province</en></h2>
+    <div>
+      <p>
+        <it>{{ geo["town"](geo["first"]) }} ({{ mld(geo["first"]["esl_mld"]) }}) e {{ geo["town"](geo["second"]) }} ({{ mld(geo["second"]["esl_mld"]) }}) staccano nettamente le altre. Ogni impresa porta nella propria provincia tutti i suoi aiuti, anche quelli per progetti altrove o su più regioni: per questo Roma supera l’intero Lazio della mappa delle regioni ({{ mld(D.region["all"]["LAZ"]) }}). La media per impresa dipende da pochi grandi beneficiari e da dove Orbis li colloca: va letta con cautela.</it>
+        <en>{{ geo["town"](geo["first"]) }} ({{ mld(geo["first"]["esl_mld"]) }}) and {{ geo["town"](geo["second"]) }} ({{ mld(geo["second"]["esl_mld"]) }}) stand well clear of the rest. Each firm brings all its aid to its own province, including aid for projects elsewhere or across several regions: this is why Rome exceeds the whole of Lazio on the regional map ({{ mld(D.region["all"]["LAZ"]) }}). The average per firm depends on a few large beneficiaries and on where Orbis places them, so it should be read with care.</en>
+      </p>
+      <p>
+        <it>La provincia viene dall’abbinamento con la banca dati Orbis, che riconosce {{ mln(geo["firms"] / 1e6, 2) }} di beneficiari su {{ num(D.nuts_meta["firms_total"] / 1e6, 2) }}. L’abbinamento copre {{ il_pct(geo["matched"] / tot * 100, 1) }} degli aiuti, e {{ il_pct(geo["mapped"] / tot * 100, 1) }} finisce sulla mappa.</it>
+        <en>The province comes from a match with the Orbis database, which recognises {{ num(geo["firms"] / 1e6, 2) }} of {{ mln(D.nuts_meta["firms_total"] / 1e6, 2) }} beneficiaries. The match covers {{ pct(geo["matched"] / tot * 100, 1) }} of aid, and {{ pct(geo["mapped"] / tot * 100, 1) }} ends up on the map.</en>
+      </p>
+    </div>
+  </div>
+  {{ map_provinces() }}
+  <div class="txt" id="non-localizzati">
+    <h2><it>Chi manca dalla mappa</it><en>Who is missing from the map</en></h2>
+    <div>
+      <p>
+        <it>{{ il_pct(geo["missing"] / tot * 100, 1, "Il") }} degli aiuti, {{ bn(geo["missing"]) }}, non trova corrispondenza in Orbis. Vanno in larga parte a persone e microimprese: la mappa coglie soprattutto le imprese strutturate. Altri {{ mld(geo["placeless"]) }} sono abbinati, ma Orbis non indica la provincia.</it>
+        <en>{{ pct(geo["missing"] / tot * 100, 1) }} of aid, {{ bn(geo["missing"]) }}, has no match in Orbis. It goes largely to individuals and micro-firms: the map mostly captures larger, organised firms. Another {{ mld(geo["placeless"]) }} is matched, but Orbis gives no province for it.</en>
+      </p>
+      <p>
+        <it><strong>Persone fisiche, {{ mld(geo["U"]["people_bn"]) }}.</strong> Sono {{ mln(geo["U"]["people_m"], 2) }} di ditte individuali, agricoltori e imprenditori con codice fiscale di 16 caratteri che non risultano in Orbis. Un altro milione di ditte individuali è invece presente ed è abbinato.</it>
+        <en><strong>Individuals, {{ mld(geo["U"]["people_bn"]) }}.</strong> {{ mln(geo["U"]["people_m"], 2) }} sole traders, farmers and entrepreneurs identified by a personal tax code are not in Orbis. Another million sole traders do appear in Orbis and are matched.</en>
+      </p>
+      <p>
+        <it><strong>Partite IVA non abbinate, {{ mld(geo["U"]["firms_bn"]) }}.</strong> Sono {{ num(geo["U"]["firms_k"]) }} mila. Le maggiori sono società agricole con impianti di biometano ed enti che Orbis copre male: agenzie per la casa, autorità portuali, comuni, università, ENEA, consorzi, istituti religiosi.</it>
+        <en><strong>Unmatched VAT numbers, {{ mld(geo["U"]["firms_bn"]) }}.</strong> There are {{ num(geo["U"]["firms_k"]) }},000 of them. The largest are farming companies with biomethane plants and bodies that Orbis covers poorly: housing agencies, port authorities, municipalities, universities, ENEA, consortia, religious institutes.</en>
+      </p>
+      <p class="note">
+        <it>Per settore, gli importi non abbinati più grandi sono nel commercio al dettaglio ({{ mld(geo["U"]["retail"]) }}), nella ristorazione ({{ mld(geo["U"]["food"]) }}), nell’energia ({{ mld(geo["U"]["energy"]) }}) e nelle costruzioni specializzate ({{ mld(geo["U"]["building"]) }}). Tra i beneficiari con più di 100 milioni di euro ne manca uno solo, un’impresa individuale.</it>
+        <en>By sector, the largest unmatched amounts are in retail ({{ mld(geo["U"]["retail"]) }}), restaurants and bars ({{ mld(geo["U"]["food"]) }}), energy ({{ mld(geo["U"]["energy"]) }}) and specialised construction ({{ mld(geo["U"]["building"]) }}). Of the beneficiaries with more than €100 million, only one is missing, a sole trader.</en>
+      </p>
+    </div>
+  </div>
+</section>

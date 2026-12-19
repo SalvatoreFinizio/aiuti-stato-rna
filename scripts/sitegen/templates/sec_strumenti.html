@@ -1,0 +1,23 @@
+{{ claim(0.42 < D.inps_csea / D.instr["TAX_CREDIT"] < 0.5, "Quasi metà dei crediti d’imposta sono sgravi INPS e CSEA") }}
+<section class="sec chap c-quadro-giuridico" id="strumenti-sez">
+  <div class="txt">
+    <h2><it>Con quale strumento</it><en>Through which instrument</en></h2>
+    <p>
+      <it>I {{ bn(tot) }} sommano strumenti molto diversi. L’{{ sigla("ESL") }} esprime ogni aiuto come se fosse una sovvenzione: <strong>non è il costo per lo Stato</strong>.</it>
+      <en>The {{ bn(tot) }} combines very different instruments. The {{ sigla("ESL") }} expresses each award as if it were a grant: <strong>it is not the cost to the State</strong>.</en>
+    </p>
+    <p>
+      <it>Le garanzie sono {{ il_pct(D.instr["GUARANTEE"] / tot * 100) }} del totale, quasi tutte di Mediocredito Centrale e SACE. Quelle dei quadri COVID e Ucraina, {{ mld(D.crisis_guarantees) }}, sono registrate <strong>per l’intero importo nominale</strong>, che per SACE è tutto il prestito e non solo la parte garantita; nelle altre l’aiuto è in media il {{ pct(D.other_guarantees) }} dell’importo. Una garanzia diventa una spesa per lo Stato solo se viene escussa, cioè se l’impresa non rimborsa il prestito.</it>
+      <en>Guarantees are {{ pct(D.instr["GUARANTEE"] / tot * 100) }} of the total, almost all from Mediocredito Centrale and SACE. Those under the COVID and Ukraine frameworks, {{ mld(D.crisis_guarantees) }}, are recorded <strong>at their full nominal value</strong>, which for SACE is the whole loan and not just the guaranteed part; for other guarantees the aid averages {{ pct(D.other_guarantees) }} of the amount guaranteed. A guarantee becomes a cost to the State only if it is called, that is, if the firm does not repay the loan.</en>
+    </p>
+    <p>
+      <it>Le sovvenzioni, {{ il_pct(D.instr["GRANT"] / tot * 100) }}, sono di norma cassa. Fanno eccezione gli incentivi pluriennali all’energia, primo fra tutti il biometano del PNRR: gli importi indicano che i {{ mld(D.bio) }} concessi dal {{ sigla("GSE") }} contengono 15 anni di tariffe ancora da pagare.</it>
+      <en>Direct grants, {{ pct(D.instr["GRANT"] / tot * 100) }}, are normally cash. The exception is multi-year energy incentives, above all Recovery Plan biomethane: the amounts indicate that the {{ mld(D.bio) }} awarded by the {{ sigla("GSE") }} contains 15 years of tariffs yet to be paid.</en>
+    </p>
+    <p>
+      <it>Crediti d’imposta e sgravi valgono {{ il_pct(D.instr["TAX_CREDIT"] / tot * 100) }}. Quasi metà sono sgravi sui contributi INPS e sconti in bolletta che la {{ sigla("CSEA") }} riconosce alle imprese energivore.</it>
+      <en>Tax credits and relief are {{ pct(D.instr["TAX_CREDIT"] / tot * 100) }}. Nearly half is relief on INPS social contributions and the discounts on energy bills that {{ sigla("CSEA") }} grants to energy-intensive firms.</en>
+    </p>
+  </div>
+  <div class="figs">{{ instr_list() }}{{ instr_years() }}</div>
+</section>

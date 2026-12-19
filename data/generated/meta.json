@@ -1,13 +1,16 @@
 {
-  "totale_concessioni": 24441855,
-  "totale_esl": 509728124343.93,
-  "totale_esl_mld": 509.728,
-  "esl_green_mld": 67.826,
-  "pct_green": 13.31,
-  "esl_digital_mld": 30.69,
-  "pct_digital": 6.02,
+  "totale_concessioni": 25552200,
+  "totale_esl": 575843426403.16,
+  "totale_esl_mld": 575.843,
+  "esl_green_mld": 116.674,
+  "pct_green": 20.26,
+  "esl_green_strict_mld": 57.854,
+  "n_green": 1963759,
+  "esl_digital_mld": 34.096,
+  "pct_digital": 5.92,
   "data_min": "2016-05",
-  "data_max": "2026-03",
-  "n_mesi": 119,
-  "generato": "2026-05-28T21:03:57"
+  "data_max": "2026-12",
+  "ultima_concessione": "2026-12-02",
+  "n_mesi": 128,
+  "generato": "2026-12-19T09:11:57"
 }

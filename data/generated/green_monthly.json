@@ -11,7 +11,7 @@
   },
   {
     "mese": "2016-07",
-    "broad_mld": 0.0028,
+    "broad_mld": 0.0029,
     "strict_mld": 0.0001
   },
   {
@@ -46,27 +46,27 @@
   },
   {
     "mese": "2017-02",
-    "broad_mld": 0.003,
+    "broad_mld": 0.0036,
     "strict_mld": 0.0018
   },
   {
     "mese": "2017-03",
-    "broad_mld": 0.0019,
+    "broad_mld": 0.002,
     "strict_mld": 0.0011
   },
   {
     "mese": "2017-04",
-    "broad_mld": 0.0007,
+    "broad_mld": 0.0044,
     "strict_mld": 0.0039
   },
   {
     "mese": "2017-05",
-    "broad_mld": 0.0059,
+    "broad_mld": 0.0063,
     "strict_mld": 0.0057
   },
   {
     "mese": "2017-06",
-    "broad_mld": 0.003,
+    "broad_mld": 0.0031,
     "strict_mld": 0.0024
   },
   {
@@ -81,22 +81,22 @@
   },
   {
     "mese": "2017-09",
-    "broad_mld": 0.0197,
+    "broad_mld": 0.02,
     "strict_mld": 0.0015
   },
   {
     "mese": "2017-10",
-    "broad_mld": 0.1758,
+    "broad_mld": 0.1759,
     "strict_mld": 0.001
   },
   {
     "mese": "2017-11",
-    "broad_mld": 0.2199,
+    "broad_mld": 0.2206,
     "strict_mld": 0.0035
   },
   {
     "mese": "2017-12",
-    "broad_mld": 0.1371,
+    "broad_mld": 0.1372,
     "strict_mld": 0.0041
   },
   {
@@ -106,7 +106,7 @@
   },
   {
     "mese": "2018-02",
-    "broad_mld": 0.1112,
+    "broad_mld": 0.1113,
     "strict_mld": 0.0032
   },
   {
@@ -116,7 +116,7 @@
   },
   {
     "mese": "2018-04",
-    "broad_mld": 0.1097,
+    "broad_mld": 0.1098,
     "strict_mld": 0.0016
   },
   {
@@ -126,217 +126,217 @@
   },
   {
     "mese": "2018-06",
-    "broad_mld": 0.2637,
+    "broad_mld": 0.2641,
     "strict_mld": 0.1195
   },
   {
     "mese": "2018-07",
-    "broad_mld": 0.1431,
+    "broad_mld": 0.1442,
     "strict_mld": 0.0111
   },
   {
     "mese": "2018-08",
-    "broad_mld": 0.0728,
+    "broad_mld": 0.0733,
     "strict_mld": 0.0023
   },
   {
     "mese": "2018-09",
-    "broad_mld": 0.2131,
+    "broad_mld": 0.2133,
     "strict_mld": 0.0031
   },
   {
     "mese": "2018-10",
-    "broad_mld": 0.131,
+    "broad_mld": 0.1333,
     "strict_mld": 0.0065
   },
   {
     "mese": "2018-11",
-    "broad_mld": 0.0957,
+    "broad_mld": 0.0994,
     "strict_mld": 0.0075
   },
   {
     "mese": "2018-12",
-    "broad_mld": 0.491,
+    "broad_mld": 0.4954,
     "strict_mld": 0.3923
   },
   {
     "mese": "2019-01",
-    "broad_mld": 0.0675,
+    "broad_mld": 0.0688,
     "strict_mld": 0.0031
   },
   {
     "mese": "2019-02",
-    "broad_mld": 0.156,
+    "broad_mld": 0.1567,
     "strict_mld": 0.0785
   },
   {
     "mese": "2019-03",
-    "broad_mld": 0.1193,
+    "broad_mld": 0.1203,
     "strict_mld": 0.0042
   },
   {
     "mese": "2019-04",
-    "broad_mld": 0.1521,
+    "broad_mld": 0.1522,
     "strict_mld": 0.0151
   },
   {
     "mese": "2019-05",
-    "broad_mld": 0.2171,
+    "broad_mld": 0.2175,
     "strict_mld": 0.1215
   },
   {
     "mese": "2019-06",
-    "broad_mld": 0.0841,
+    "broad_mld": 0.0843,
     "strict_mld": 0.0099
   },
   {
     "mese": "2019-07",
-    "broad_mld": 0.2439,
+    "broad_mld": 0.245,
     "strict_mld": 0.1095
   },
   {
     "mese": "2019-08",
-    "broad_mld": 0.067,
+    "broad_mld": 0.0673,
     "strict_mld": 0.0009
   },
   {
     "mese": "2019-09",
-    "broad_mld": 0.1289,
+    "broad_mld": 0.1293,
     "strict_mld": 0.0504
   },
   {
     "mese": "2019-10",
-    "broad_mld": 0.1018,
+    "broad_mld": 0.1039,
     "strict_mld": 0.0036
   },
   {
     "mese": "2019-11",
-    "broad_mld": 0.1307,
+    "broad_mld": 0.1325,
     "strict_mld": 0.0206
   },
   {
     "mese": "2019-12",
-    "broad_mld": 0.0934,
+    "broad_mld": 0.0947,
     "strict_mld": 0.0225
   },
   {
     "mese": "2020-01",
-    "broad_mld": 0.0449,
+    "broad_mld": 0.0457,
     "strict_mld": 0.0252
   },
   {
     "mese": "2020-02",
-    "broad_mld": 0.0731,
+    "broad_mld": 0.0737,
     "strict_mld": 0.0034
   },
   {
     "mese": "2020-03",
-    "broad_mld": 0.1071,
+    "broad_mld": 0.1101,
     "strict_mld": 0.0872
   },
   {
     "mese": "2020-04",
-    "broad_mld": 0.136,
+    "broad_mld": 0.137,
     "strict_mld": 0.0734
   },
   {
     "mese": "2020-05",
-    "broad_mld": 0.2163,
+    "broad_mld": 0.2171,
     "strict_mld": 0.0496
   },
   {
     "mese": "2020-06",
-    "broad_mld": 0.3205,
+    "broad_mld": 0.3211,
     "strict_mld": 0.0018
   },
   {
     "mese": "2020-07",
-    "broad_mld": 0.4744,
+    "broad_mld": 0.4796,
     "strict_mld": 0.0128
   },
   {
     "mese": "2020-08",
-    "broad_mld": 0.3796,
+    "broad_mld": 0.3803,
     "strict_mld": 0.0235
   },
   {
     "mese": "2020-09",
-    "broad_mld": 0.0871,
+    "broad_mld": 0.0882,
     "strict_mld": 0.0028
   },
   {
     "mese": "2020-10",
-    "broad_mld": 0.2845,
+    "broad_mld": 0.287,
     "strict_mld": 0.0114
   },
   {
     "mese": "2020-11",
-    "broad_mld": 2.2926,
+    "broad_mld": 2.2943,
     "strict_mld": 0.2565
   },
   {
     "mese": "2020-12",
-    "broad_mld": 3.9987,
+    "broad_mld": 4.0027,
     "strict_mld": 0.0281
   },
   {
     "mese": "2021-01",
-    "broad_mld": 0.8525,
+    "broad_mld": 0.8532,
     "strict_mld": 0.2491
   },
   {
     "mese": "2021-02",
-    "broad_mld": 0.4815,
+    "broad_mld": 0.4823,
     "strict_mld": 0.0129
   },
   {
     "mese": "2021-03",
-    "broad_mld": 8.6366,
+    "broad_mld": 8.6374,
     "strict_mld": 0.286
   },
   {
     "mese": "2021-04",
-    "broad_mld": 3.5254,
+    "broad_mld": 3.5259,
     "strict_mld": 3.0744
   },
   {
     "mese": "2021-05",
-    "broad_mld": 2.1273,
+    "broad_mld": 2.1278,
     "strict_mld": 0.1161
   },
   {
     "mese": "2021-06",
-    "broad_mld": 0.5717,
+    "broad_mld": 0.5743,
     "strict_mld": 0.0281
   },
   {
     "mese": "2021-07",
-    "broad_mld": 0.3915,
+    "broad_mld": 0.3919,
     "strict_mld": 0.0541
   },
   {
     "mese": "2021-08",
-    "broad_mld": 0.116,
+    "broad_mld": 0.1172,
     "strict_mld": 0.065
   },
   {
     "mese": "2021-09",
-    "broad_mld": 0.2198,
+    "broad_mld": 0.2218,
     "strict_mld": 0.0335
   },
   {
     "mese": "2021-10",
-    "broad_mld": 0.2238,
+    "broad_mld": 0.2241,
     "strict_mld": 0.0291
   },
   {
     "mese": "2021-11",
-    "broad_mld": 0.7752,
+    "broad_mld": 0.7754,
     "strict_mld": 0.1043
   },
   {
     "mese": "2021-12",
-    "broad_mld": 2.0336,
+    "broad_mld": 2.0339,
     "strict_mld": 0.0308
   },
   {
@@ -346,12 +346,12 @@
   },
   {
     "mese": "2022-02",
-    "broad_mld": 0.4977,
+    "broad_mld": 0.5044,
     "strict_mld": 0.0357
   },
   {
     "mese": "2022-03",
-    "broad_mld": 0.5381,
+    "broad_mld": 0.5386,
     "strict_mld": 0.076
   },
   {
@@ -361,237 +361,282 @@
   },
   {
     "mese": "2022-05",
-    "broad_mld": 0.7763,
+    "broad_mld": 0.7774,
     "strict_mld": 0.0314
   },
   {
     "mese": "2022-06",
-    "broad_mld": 1.3067,
+    "broad_mld": 1.3181,
     "strict_mld": 0.1237
   },
   {
     "mese": "2022-07",
-    "broad_mld": 0.2218,
+    "broad_mld": 0.2225,
     "strict_mld": 0.0979
   },
   {
     "mese": "2022-08",
-    "broad_mld": 0.1139,
+    "broad_mld": 0.1143,
     "strict_mld": 0.0506
   },
   {
     "mese": "2022-09",
-    "broad_mld": 0.1524,
+    "broad_mld": 0.1538,
     "strict_mld": 0.0094
   },
   {
     "mese": "2022-10",
-    "broad_mld": 0.4105,
+    "broad_mld": 0.412,
     "strict_mld": 0.0498
   },
   {
     "mese": "2022-11",
-    "broad_mld": 0.7398,
+    "broad_mld": 0.7428,
     "strict_mld": 0.0832
   },
   {
     "mese": "2022-12",
-    "broad_mld": 2.0368,
+    "broad_mld": 2.0675,
     "strict_mld": 0.1276
   },
   {
     "mese": "2023-01",
-    "broad_mld": 0.3598,
+    "broad_mld": 0.3599,
     "strict_mld": 0.0584
   },
   {
     "mese": "2023-02",
-    "broad_mld": 0.5002,
+    "broad_mld": 0.5013,
     "strict_mld": 0.1343
   },
   {
     "mese": "2023-03",
-    "broad_mld": 0.6726,
+    "broad_mld": 0.6789,
     "strict_mld": 0.171
   },
   {
     "mese": "2023-04",
-    "broad_mld": 0.9866,
+    "broad_mld": 0.9875,
     "strict_mld": 0.2101
   },
   {
     "mese": "2023-05",
-    "broad_mld": 0.9759,
+    "broad_mld": 0.9815,
     "strict_mld": 0.0738
   },
   {
     "mese": "2023-06",
-    "broad_mld": 0.4447,
+    "broad_mld": 0.4511,
     "strict_mld": 0.0239
   },
   {
     "mese": "2023-07",
-    "broad_mld": 0.4263,
+    "broad_mld": 0.4457,
     "strict_mld": 0.1088
   },
   {
     "mese": "2023-08",
-    "broad_mld": 0.1896,
+    "broad_mld": 0.21,
     "strict_mld": 0.058
   },
   {
     "mese": "2023-09",
-    "broad_mld": 0.4889,
+    "broad_mld": 0.4939,
     "strict_mld": 0.1
   },
   {
     "mese": "2023-10",
-    "broad_mld": 0.6166,
+    "broad_mld": 0.6227,
     "strict_mld": 0.1699
   },
   {
     "mese": "2023-11",
-    "broad_mld": 0.6064,
+    "broad_mld": 0.6239,
     "strict_mld": 0.161
   },
   {
     "mese": "2023-12",
-    "broad_mld": 1.2776,
+    "broad_mld": 1.3392,
     "strict_mld": 0.2163
   },
   {
     "mese": "2024-01",
-    "broad_mld": 0.4394,
+    "broad_mld": 0.4402,
     "strict_mld": 0.1155
   },
   {
     "mese": "2024-02",
-    "broad_mld": 0.5718,
+    "broad_mld": 0.5775,
     "strict_mld": 0.1542
   },
   {
     "mese": "2024-03",
-    "broad_mld": 0.9286,
+    "broad_mld": 0.9468,
     "strict_mld": 0.4702
   },
   {
     "mese": "2024-04",
-    "broad_mld": 0.6405,
+    "broad_mld": 0.6483,
     "strict_mld": 0.1628
   },
   {
     "mese": "2024-05",
-    "broad_mld": 0.3323,
+    "broad_mld": 0.3421,
     "strict_mld": 0.2306
   },
   {
     "mese": "2024-06",
-    "broad_mld": 0.4262,
+    "broad_mld": 0.51,
     "strict_mld": 0.3876
   },
   {
     "mese": "2024-07",
-    "broad_mld": 0.2693,
+    "broad_mld": 0.2733,
     "strict_mld": 0.1969
   },
   {
     "mese": "2024-08",
-    "broad_mld": 0.2988,
+    "broad_mld": 0.3357,
     "strict_mld": 0.2805
   },
   {
     "mese": "2024-09",
-    "broad_mld": 0.3969,
+    "broad_mld": 0.4034,
     "strict_mld": 0.0772
   },
   {
     "mese": "2024-10",
-    "broad_mld": 0.4307,
+    "broad_mld": 0.44,
     "strict_mld": 0.2456
   },
   {
     "mese": "2024-11",
-    "broad_mld": 0.4933,
+    "broad_mld": 0.5138,
     "strict_mld": 0.1281
   },
   {
     "mese": "2024-12",
-    "broad_mld": 0.4617,
+    "broad_mld": 0.4729,
     "strict_mld": 0.2599
   },
   {
     "mese": "2025-01",
-    "broad_mld": 0.3113,
+    "broad_mld": 0.3199,
     "strict_mld": 0.1856
   },
   {
     "mese": "2025-02",
-    "broad_mld": 0.5896,
+    "broad_mld": 0.5922,
     "strict_mld": 0.2186
   },
   {
     "mese": "2025-03",
-    "broad_mld": 0.5031,
+    "broad_mld": 0.5102,
     "strict_mld": 0.3359
   },
   {
     "mese": "2025-04",
-    "broad_mld": 0.4305,
+    "broad_mld": 0.4395,
     "strict_mld": 0.3609
   },
   {
     "mese": "2025-05",
-    "broad_mld": 2.9197,
+    "broad_mld": 2.9342,
     "strict_mld": 2.8394
   },
   {
     "mese": "2025-06",
-    "broad_mld": 0.517,
+    "broad_mld": 0.5435,
     "strict_mld": 0.3419
   },
   {
     "mese": "2025-07",
-    "broad_mld": 0.2416,
+    "broad_mld": 0.2594,
     "strict_mld": 0.1129
   },
   {
     "mese": "2025-08",
-    "broad_mld": 0.094,
+    "broad_mld": 0.0992,
     "strict_mld": 0.0324
   },
   {
     "mese": "2025-09",
-    "broad_mld": 0.3952,
+    "broad_mld": 0.4054,
     "strict_mld": 0.1762
   },
   {
     "mese": "2025-10",
-    "broad_mld": 0.3028,
+    "broad_mld": 0.3392,
     "strict_mld": 0.1824
   },
   {
     "mese": "2025-11",
-    "broad_mld": 0.5977,
+    "broad_mld": 0.9463,
     "strict_mld": 0.4659
   },
   {
     "mese": "2025-12",
-    "broad_mld": 0.6731,
+    "broad_mld": 0.7971,
     "strict_mld": 0.2358
   },
   {
     "mese": "2026-01",
-    "broad_mld": 0.1668,
+    "broad_mld": 0.1717,
     "strict_mld": 0.052
   },
   {
     "mese": "2026-02",
-    "broad_mld": 0.1836,
+    "broad_mld": 0.191,
     "strict_mld": 0.044
   },
   {
     "mese": "2026-03",
-    "broad_mld": 2.1159,
+    "broad_mld": 2.1675,
     "strict_mld": 0.1524
+  },
+  {
+    "mese": "2026-04",
+    "broad_mld": 0.6024,
+    "strict_mld": 0.2171
+  },
+  {
+    "mese": "2026-05",
+    "broad_mld": 26.6324,
+    "strict_mld": 26.4738
+  },
+  {
+    "mese": "2026-06",
+    "broad_mld": 15.3998,
+    "strict_mld": 13.3363
+  },
+  {
+    "mese": "2026-07",
+    "broad_mld": 0.5869,
+    "strict_mld": 0.4141
+  },
+  {
+    "mese": "2026-08",
+    "broad_mld": 1.0723,
+    "strict_mld": 0.3026
+  },
+  {
+    "mese": "2026-09",
+    "broad_mld": 2.1789,
+    "strict_mld": 0.1578
+  },
+  {
+    "mese": "2026-10",
+    "broad_mld": 0.4496,
+    "strict_mld": 0.3153
+  },
+  {
+    "mese": "2026-11",
+    "broad_mld": 0.5294,
+    "strict_mld": 0.248
+  },
+  {
+    "mese": "2026-12",
+    "broad_mld": 0.2379,
+    "strict_mld": 0.0231
   }
 ]

@@ -1,0 +1,15 @@
+<section class="sec chap c-innovazione" id="iv-chi">
+  <div class="txt">
+    <h2><it>Chi innova tra i beneficiari</it><en>Who innovates among the beneficiaries</en></h2>
+    <p>
+      <it><strong>{{ inn["top_name"] }}</strong> stacca tutti per numero di brevetti{{ inn["top_aid"] }}, con {{ bn(inn["top"]["esl"] / 1000) }} di aiuti.</it>
+      <en><strong>{{ inn["top_name"] }}</strong> is far ahead in patents{{ inn["top_aid"] }}, with {{ bn(inn["top"]["esl"] / 1000) }} of aid.</en>
+    </p>
+    <p>
+      <it>Università e politecnici occupano {{ inn["uni"] }} dei primi venti posti, ma per l’Università di Bari l’abbinamento è dubbio.</it>
+      <en>Universities hold {{ inn["uni"] }} of the top twenty places, but the match for the University of Bari is doubtful.</en>
+    </p>
+    {{ inn_top_facts() }}
+  </div>
+  <div class="figs">{{ inn_top() }}</div>
+</section>

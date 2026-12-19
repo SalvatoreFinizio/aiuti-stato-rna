@@ -6,6 +6,7 @@ cached files that scripts/build_innovation_data.py then reads instead of PATSTAT
 
   data/patstat_firm_metrics.csv   one row per bvdid (counts of patent families)
   data/patstat_year_metrics.csv   one row per filing year (aid recipients' families)
+  data/patstat_soe_year.csv       families per filing year, state-owned firms only
   data/patstat_meta.json          universe totals + the family-size distribution
 
 Nothing else in the site build touches Dropbox. To drop these metrics entirely,
@@ -98,6 +99,9 @@ def main():
         SELECT DISTINCT bvdid FROM read_csv('{ROOT}/data/firms_bvdid.csv',
             {DIALECT}, header=true, all_varchar=true)
         WHERE bvdid IS NOT NULL AND bvdid <> ''
+          -- individuals (16-character fiscal code) are left out: the correspondence
+          -- links them to patents by personal name alone, i.e. mostly to namesakes
+          AND length(codice_fiscale) <> 16
     """)
     n_ours = con.execute("SELECT count(*) FROM ours").fetchone()[0]
     print(f"bvdid in firms_bvdid.csv: {n_ours:,}", flush=True)
@@ -209,6 +213,19 @@ def main():
             FROM fam WHERE year BETWEEN 1900 AND 2026
             GROUP BY 1 ORDER BY 1
         ) TO '{ROOT}/data/patstat_year_metrics.csv' (HEADER, DELIMITER ',')
+    """)
+    # ...and over the families of the state-owned perimeter (soe.json)
+    soe = [x["cf"] for x in json.loads((ROOT / "data/generated/soe.json").read_text())["top_bene"]]
+    soe.append("05617841001")            # Enel Produzione, counted with Enel
+    con.execute(f"""
+        COPY (
+            SELECT f.year, count(DISTINCT f.fam) AS n_fam
+            FROM fam f JOIN links l ON l.fam = f.fam
+            JOIN read_csv('{ROOT}/data/firms_bvdid.csv', {DIALECT}, header=true, all_varchar=true) b
+              ON b.bvdid = l.bvdid
+            WHERE b.codice_fiscale IN ({','.join(repr(c) for c in soe)}) AND f.year BETWEEN 1990 AND 2024
+            GROUP BY f.year ORDER BY f.year
+        ) TO '{ROOT}/data/patstat_soe_year.csv' (HEADER, DELIMITER ',')
     """)
 
     # 7) universe totals + family-size distribution --------------------------

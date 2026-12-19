@@ -1,0 +1,16 @@
+<section class="sec row chap c-controllate" id="statali-tutte">
+  <div class="txt">
+    <h2><it>L’elenco completo</it><en>The full list</en></h2>
+    <div>
+      <p>
+        <it>L’<a href="https://github.com/SalvatoreFinizio/aiuti-stato-rna/blob/main/data/Quadro_Societa_Partecipate_Ministeri.csv">elenco del MEF</a> è abbinato al registro per codice fiscale. Le holding sono ricondotte alla società operativa che riceve gli aiuti: Acciaierie d’Italia, Open Fiber e STMicroelectronics compaiono nell’elenco con la loro holding. Sette società che l’elenco non riporta sono state aggiunte, perché partecipate da altre che vi compaiono: TIM, Enel Produzione, contata con Enel, Enel Green Power Italia, Enel X Way Italia, Eni Storage Systems, Eni Plenitude Storage Italy e Mercitalia Intermodal.</it>
+        <en>The <a href="https://github.com/SalvatoreFinizio/aiuti-stato-rna/blob/main/data/Quadro_Societa_Partecipate_Ministeri.csv">MEF table</a> is matched with the register by tax code. Holding companies are traced to the operating company that receives the aid: Acciaierie d’Italia, Open Fiber and STMicroelectronics appear in the table through their holding company. Seven companies that the table does not list have been added, because others that are in it hold a stake in them: TIM, Enel Produzione, counted with Enel, Enel Green Power Italia, Enel X Way Italia, Eni Storage Systems, Eni Plenitude Storage Italy and Mercitalia Intermodal.</en>
+      </p>
+      <p class="note">
+        <it>{{ statali["dated"] }} Ognuna è la quota di chi compare sotto «Tramite»: per Eni e Poste la sola quota diretta del MEF, per le tre società qui sopra quella nella holding. Quella di Eni Plenitude Storage Italy non è verificata (n.d.).</it>
+        <en>{{ statali["dated"] }} Each is the stake of the holder named under “Held through”: for Eni and Poste the MEF’s direct stake only, for the three companies above, the stake in the holding company. That of Eni Plenitude Storage Italy is not verified (n/a).</en>
+      </p>
+    </div>
+  </div>
+  {{ statali_list() }}
+</section>

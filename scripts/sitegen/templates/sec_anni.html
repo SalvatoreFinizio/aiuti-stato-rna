@@ -1,0 +1,15 @@
+{{ claim(D.yearly[D.bio_year]["esl"] > 1.4 * D.yearly[D.years[D.years.index(D.bio_year) - 1]]["esl"], "Il balzo del 2026 viene dal biometano") }}
+<section class="sec chap c-panorama" id="anni-sez">
+  <div class="txt">
+    <h2><it>Anno per anno</it><en>Year by year</en></h2>
+    <p>
+      <it>Il 2020 e il 2021 valgono da soli {{ bn(covid_years) }}, {{ il_pct(covid_years / tot * 100) }} del totale: sono gli anni dei grandi programmi di garanzia contro il COVID, il Fondo di garanzia PMI, gestito da Mediocredito Centrale, e Garanzia Italia di SACE.</it>
+      <en>2020 and 2021 alone are worth {{ bn(covid_years) }}, {{ pct(covid_years / tot * 100) }} of the total: these were the years of the large COVID guarantee schemes, the SME Guarantee Fund, run by Mediocredito Centrale, and SACE’s Garanzia Italia.</en>
+    </p>
+    <p>
+      <it>Il balzo del {{ D.bio_year }} viene dal biometano del PNRR, {{ mld(D.bio_in_year) }}. Gli importi indicano che il registro contabilizza subito tutti i 15 anni di tariffa.</it>
+      <en>The {{ D.bio_year }} jump comes from Recovery Plan biomethane, {{ mld(D.bio_in_year) }}. The amounts indicate that the register books all 15 years of tariff up front.</en>
+    </p>
+  </div>
+  <div class="figs">{{ by_year() }}</div>
+</section>

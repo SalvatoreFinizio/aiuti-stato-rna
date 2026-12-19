@@ -1,0 +1,19 @@
+<section class="sec chap c-quadro-giuridico" id="regole">
+  <div class="txt">
+    <h2><it>Con quale regola europea</it><en>Under which EU rule</en></h2>
+    <p>
+      <it>I trattati vietano gli aiuti di Stato salvo eccezioni, e ogni concessione cita la regola che la rende possibile. <strong>{{ il_pct(crisis_rules, art="Il") }} degli aiuti</strong> poggia sui due quadri temporanei nati per il COVID-19 e per la guerra in Ucraina.</it>
+      <en>The EU treaties ban State aid with some exceptions, and every award cites the rule that makes it possible. <strong>{{ pct(crisis_rules) }} of aid</strong> rests on the two temporary frameworks created for COVID-19 and for the war in Ukraine.</en>
+    </p>
+    <p>
+      <it>Le regole ordinarie pesano meno. L’esenzione per categoria ({{ sigla("GBER") }}), che risparmia la notifica preventiva a Bruxelles, vale {{ il_pct(D.legal["GBER"] / tot * 100) }}. Il de minimis, riservato alle somme piccole, vale {{ il_pct(D.legal["DE_MINIMIS"] / tot * 100) }} ma conta {{ mln(D.legal_n["DE_MINIMIS"] / 1e6) }} di concessioni.</it>
+      <en>The ordinary rules carry less weight. The block exemption ({{ sigla("GBER") }}), which does away with prior notification to Brussels, covers {{ pct(D.legal["GBER"] / tot * 100) }}. De minimis aid, reserved for small sums, is {{ pct(D.legal["DE_MINIMIS"] / tot * 100) }} of the total but accounts for {{ mln(D.legal_n["DE_MINIMIS"] / 1e6) }} awards.</en>
+    </p>
+    <p>
+      <it>Gli altri aiuti notificati sono approvati caso per caso dalla Commissione e vanno per {{ il_pct(D.legal_obj["OTHER_NOTIFIED|Ambiente ed energia"] / D.legal["OTHER_NOTIFIED"] * 100) }} ad ambiente ed energia. Comprendono i {{ mld(D.bio) }} del biometano del PNRR, che a giudicare dagli importi includono l’intera tariffa di 15 anni, e {{ mld(D.middle_east) }} del quadro temporaneo del 2026 per la crisi in Medio Oriente.</it>
+      <en>Other notified aid is approved case by case by the Commission, and {{ pct(D.legal_obj["OTHER_NOTIFIED|Ambiente ed energia"] / D.legal["OTHER_NOTIFIED"] * 100) }} of it goes to environment and energy. It includes the {{ mld(D.bio) }} of Recovery Plan biomethane, which the amounts indicate was booked with its full 15-year tariff, and {{ mld(D.middle_east) }} under the 2026 temporary framework for the Middle East crisis.</en>
+    </p>
+    <a class="more" href="panorama.html#flusso-obiettivi"><it>Quale regola per quale obiettivo</it><en>Which rule for which objective</en></a>
+  </div>
+  <div class="figs">{{ legal_list() }}</div>
+</section>

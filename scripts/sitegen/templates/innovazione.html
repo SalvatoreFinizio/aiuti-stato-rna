@@ -1,0 +1,41 @@
+<div class="band"><div class="wrap">
+    <h1><it>L’aiuto di Stato raggiunge chi innova?</it><en>Does State aid reach innovators?</en></h1>
+    <p class="deck">
+      <it>Su {{ mln(inn["M"]["n_firms"] / 1e6, 2) }} di imprese aiutate e rintracciate in Orbis, {{ inn["il"](inn["firm_pct"]) }} ha almeno un brevetto e riceve {{ inn["il"](inn["aid_pct"]) }} dei loro aiuti. Delle loro invenzioni {{ inn["il"](inn["P"]["green_pct"]) }} è in tecnologie pulite, {{ inn["il"](inn["P"]["dirty_pct"]) }} in tecnologie fossili.</it>
+      <en>Of the {{ mln(inn["M"]["n_firms"] / 1e6, 2) }} aided firms found in Orbis, {{ pct(inn["firm_pct"], 1) }} hold at least one patent; they received {{ pct(inn["aid_pct"], 1) }} of the aid going to those firms. Of their inventions, {{ pct(inn["P"]["green_pct"], 1) }} are in clean technologies and {{ pct(inn["P"]["dirty_pct"], 1) }} in fossil ones.</en>
+    </p>
+</div></div>
+<div class="wrap">
+  <div class="page-head">
+    {{ inn_ruler() }}
+    <div class="notes">
+      <p class="note">
+        <it><strong>I conteggi sono per entità giuridica, non per gruppo.</strong> Ogni brevetto è attribuito alla società che ha ricevuto l’aiuto, abbinata con il codice Orbis BvD. Nei gruppi, però, la proprietà intellettuale è spesso depositata da un’altra società: la capogruppo, un veicolo dedicato ai brevetti, un’affiliata estera. Un beneficiario può quindi risultare senza brevetti anche se il suo gruppo innova, e la società che detiene i brevetti del gruppo può sembrare più innovativa di quanto la sua attività giustifichi.</it>
+        <en><strong>Counts are by legal entity, not by group.</strong> Each patent is attributed to the company that received the aid, matched through its Orbis BvD code. Within groups, however, intellectual property is often filed by another company: the parent, a dedicated patent vehicle, a foreign affiliate. A beneficiary can therefore show no patents even though its group innovates, and the company that holds the group’s patents can look more innovative than its own activity warrants.</en>
+      </p>
+      <div>
+      <p class="note">
+        <it><strong>L’abbinamento può sbagliare.</strong> Ad alcune società Orbis attribuisce i brevetti di un’omonima o di un altro ente. I casi più evidenti, circa {{ inn["il"](inn["doubtful"], 0) }} delle famiglie, hanno un asterisco: restano nei totali, non nei conteggi per settore e per provincia.</it>
+        <en><strong>The match can be wrong.</strong> Orbis credits some companies with the patents of a namesake or of another body. The clearest cases, about {{ pct(inn["doubtful"]) }} of families, carry an asterisk: they stay in the totals, but not in the counts by sector and by province.</en>
+      </p>
+      <p class="note" style="margin-top:12px">
+        <it>La geografia segue la provincia dell’impresa in Orbis, non il luogo in cui si è fatta la ricerca. La base è l’aiuto alle imprese con partita IVA presenti in Orbis, {{ bn(inn["M"]["tot_esl_mld"]) }}, {{ inn["il"](inn["match_pct"]) }} del registro. Le ditte individuali sono escluse, perché il loro legame con un brevetto poggerebbe solo sul nome della persona. I brevetti vengono da PATSTAT, edizione di {{ inn["edition"] }}.</it>
+        <en>Geography follows the firm’s province in Orbis, not the place where the research was done. The base is aid to firms with a VAT number found in Orbis, {{ bn(inn["M"]["tot_esl_mld"]) }}, or {{ pct(inn["match_pct"], 1) }} of the register. Sole traders are left out, because their link to a patent would rest on a personal name alone. Patents come from PATSTAT, {{ inn["edition"] }} edition.</en>
+      </p>
+      </div>
+    </div>
+    {{ glossary }}
+  </div>
+</div>
+{{ toc([("iv-quanto", t("Quanto", "How much")), ("iv-chi", t("Chi", "Who")), ("iv-settori", t("Settori", "Sectors")), ("iv-mappa", t("Dove", "Where")), ("iv-time", t("Nel tempo", "Over time")), ("iv-soe", t("Partecipate pubbliche", "State holdings")), ("iv-green", t("Brevetti verdi", "Green patents")), ("iv-scope", t("Portata", "Reach")), ("iv-collab", t("Ricerca pubblica", "Public research"))]) }}
+<div class="wrap">
+{{ section("sec_inn_quanto") }}
+{{ section("sec_inn_chi") }}
+{{ section("sec_inn_settori") }}
+{{ section("sec_inn_mappa") }}
+{{ section("sec_inn_tempo") }}
+{{ section("sec_inn_stato") }}
+{{ section("sec_inn_verdi") }}
+{{ section("sec_inn_portata") }}
+{{ section("sec_inn_ricerca") }}
+</div>

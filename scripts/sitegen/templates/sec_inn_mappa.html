@@ -1,0 +1,16 @@
+<section class="sec row chap c-innovazione" id="iv-mappa">
+  <div class="txt">
+    <h2><it>La geografia dell’innovazione</it><en>The geography of innovation</en></h2>
+    <div>
+      <p>
+        <it><strong>{{ inn["town"](inn["first"]["nm"]) }}</strong> è prima con {{ num(inn["first"]["fam"]) }} famiglie brevettuali. Segue <strong>{{ inn["town"](inn["second"]["nm"]) }}</strong> con {{ num(inn["second"]["fam"]) }}{{ inn["of_top"] }}. Poi {{ inn["then"] }}.</it>
+        <en><strong>{{ inn["town"](inn["first"]["nm"]) }}</strong> comes first with {{ num(inn["first"]["fam"]) }} patent families. <strong>{{ inn["town"](inn["second"]["nm"]) }}</strong> follows with {{ num(inn["second"]["fam"]) }}{{ inn["of_top"] }}. Next come {{ inn["then"] }}.</en>
+      </p>
+      <p>
+        <it>In rapporto alle imprese la classifica cambia. Roma, {{ inn["rome_is"] }} anche nella <a href="geografia.html">mappa degli aiuti</a>, ha {{ num(inn["rome"]["per"]) }} famiglie ogni 1.000 imprese, contro le {{ num(inn["mean"]) }} della media italiana e le {{ num(inn["bologna"]["per"]) }} di Bologna. Napoli, terza per aiuti, è {{ inn["naples"] }} per numero di famiglie.</it>
+        <en>Relative to the number of firms the ranking changes. Rome, also {{ inn["rome_is"] }} on the <a href="geografia.html">map of aid</a>, has {{ num(inn["rome"]["per"]) }} families per 1,000 firms, against an Italian average of {{ num(inn["mean"]) }} and {{ num(inn["bologna"]["per"]) }} in Bologna. Naples, third for aid, is {{ inn["naples"] }} for the number of families.</en>
+      </p>
+    </div>
+  </div>
+  {{ inn_map() }}
+</section>

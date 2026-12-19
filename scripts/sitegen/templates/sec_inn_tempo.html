@@ -1,0 +1,15 @@
+{{ claim(inn["before_pct"] > 55, "La maggior parte dei brevetti è anteriore ai dati del registro") }}
+<section class="sec chap c-innovazione" id="iv-time">
+  <div class="txt">
+    <h2><it>I brevetti nel tempo</it><en>Patents over time</en></h2>
+    <p>
+      <it>La maggior parte dei brevetti è anteriore ai dati del registro: {{ inn["il"](inn["before_pct"], 0) }} delle famiglie depositate tra il {{ inn["y0"] }} e il {{ inn["y1"] }} precede il {{ inn["start"] }}.</it>
+      <en>Most of the patents predate the register’s data: {{ pct(inn["before_pct"]) }} of the families filed between {{ inn["y0"] }} and {{ inn["y1"] }} were filed before {{ inn["start"] }}.</en>
+    </p>
+    <p>
+      <it>Il grafico mostra quindi quanto depositavano queste imprese, in gran parte prima degli aiuti qui censiti. <strong>Non dice nulla sull’effetto degli aiuti.</strong></it>
+      <en>The chart therefore shows how much these firms were filing, largely before the aid recorded here. <strong>It says nothing about the effect of aid.</strong></en>
+    </p>
+  </div>
+  <div class="figs">{{ inn_years() }}</div>
+</section>

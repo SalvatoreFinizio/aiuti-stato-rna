@@ -30,11 +30,15 @@ fam = {b:d['n_fam'] for b,d in PM.items()}
 
 # aggregate firms_bvdid to ONE row per bvdid (dedup the multi-CF rows)
 F = {}  # bvdid -> dict
+matched = 0.0  # aid of every matched beneficiary, sole proprietors included
 csv.field_size_limit(10**7)
 with open(ROOT/'data/firms_bvdid.csv') as f:
     for x in csv.DictReader(f):
         b = x['bvdid']
-        if not b: continue
+        matched += float(x['esl_eur'] or 0)
+        # sole proprietors (16-character fiscal code) are outside this analysis:
+        # their patent links rest on the personal name alone (see build_patstat_metrics.py)
+        if not b or len(x['codice_fiscale']) == 16: continue
         try: esl=float(x['esl_eur'])
         except: esl=0.0
         d = F.get(b)
@@ -103,6 +107,18 @@ collab_int = [firm_row(b) for b in
                       and PM[b]['n_pubcollab'] >= COLLAB_INT_MIN_N),
                      key=lambda b:-(PM[b]['n_pubcollab']/fam[b]))[:15]]
 
+# Patents that clearly belong to a namesake or another body (Orbis-PATSTAT correspondence):
+# a winery with the car maker's portfolio, small local firms with a multinational's. They stay
+# in the firm rankings, flagged on the page, but not in the sector and province totals,
+# where a single one can decide the ranking.
+WRONG_PATENTS = re.compile(r"^(PIAGGIO S\.R\.L|MEFINA|COGEMA|A\.G\. F\.LLI ROBERTO DI PIERO|SIR S\.P\.A|S\.I\.R\. S\.R\.L|"
+                           r"UNIVERSITA' DEGLI STUDI DI BARI|FERRARI F\.LLI LUNELLI|FPT INDUSTRIE|CAMPAGNOLO - S\.R\.L|"
+                           r"LEPETIT S\.R\.L|IBSA FARMACEUTICI ITALIA)", re.I)
+wrong = {b for b in pat_bvdids if WRONG_PATENTS.match((F[b]['nm'] or '').strip('" '))}
+fam_ok = {b:n for b,n in fam.items() if b not in wrong}
+links_ok = sum(fam_ok[b] for b in pat_bvdids if b in fam_ok)
+print("left out of sector and province totals:", sorted((F[b]['nm'], fam[b], F[b]['nuts3'][-12:]) for b in wrong))
+
 # ---- SECTORS (NACE 2-digit) ----
 NACE2 = {
  '01':'Agricoltura','03':'Pesca','05':'Estraz. carbone','06':'Estraz. petrolio/gas','08':'Estraz. minerali',
@@ -131,13 +147,13 @@ for b,d in F.items():
     sect_letter, div2 = ad.split('.')
     sec[div2][0]+=d['esl']; sec[div2][2]+=1
     domsec[div2][sect_letter]+=d['esl']
-    if b in fam:
+    if b in fam_ok:
         sec[div2][1]+=fam[b]; sec[div2][3]+=PM[b]['n_green']; sec[div2][4]+=PM[b]['n_appln']
 sectors=[]
 for div2,(e,fa,nf,gr,ap) in sec.items():
     dom = nace_section(div2)
     sectors.append({"code":dom+'.'+div2, "lab":NACE2.get(div2,div2), "esl":round(e/1e9,3), "fam":fa,
-                    "as":round(e/tot_esl*100,3), "ps":round(fa/fam_links*100,3),
+                    "as":round(e/tot_esl*100,3), "ps":round(fa/links_ok*100,3),
                     "gr":gr, "gs":round(gr/fa*100,1) if fa else 0.0,
                     "sz":round(ap/fa,1) if fa else 0.0})
 sectors=[s for s in sectors if s['as']>=0.3 or s['ps']>=0.3]
@@ -150,7 +166,7 @@ for b,d in F.items():
     if not d['nuts3']: continue
     code=d['nuts3'].split(' - ')[0].strip(); name[code]=d['nuts3'].split(' - ',1)[-1].strip()
     prov[code][2]+=1
-    if b in fam:
+    if b in fam_ok:
         prov[code][0]+=fam[b]; prov[code][1]+=1; prov[code][3]+=PM[b]['n_green']
 nuts3={c:{"nm":name[c],"fam":fa,"pf":pf,"nf":nf,"gr":gr}
        for c,(fa,pf,nf,gr) in prov.items() if c not in ('N/D','')}
@@ -177,7 +193,7 @@ green_year = [{"y":int(r['year']), "fam":int(r['n_fam']), "gr":int(r['n_green'])
 green_sectors = sorted([s for s in sectors if s['fam'] >= 500],
                        key=lambda s:-s['gs'])[:12]
 
-out={"meta":{"tot_esl_mld":round(tot_esl/1e9,1),"pat_esl_mld":round(pat_esl/1e9,1),
+out={"meta":{"matched_mld":round(matched/1e9,3),"tot_esl_mld":round(tot_esl/1e9,1),"pat_esl_mld":round(pat_esl/1e9,1),
              "pat_esl_pct":round(pat_esl/tot_esl*100,1),"n_pat_firms":len(pat_bvdids),
              "n_firms":len(F),"fam_links":fam_links,"pat":pat_meta},
      "top_firms":top_firms,"sectors":sectors,"nuts3":nuts3,
@@ -187,12 +203,38 @@ out={"meta":{"tot_esl_mld":round(tot_esl/1e9,1),"pat_esl_mld":round(pat_esl/1e9,
 # time charts on the page agree); previously carried forward from an older run
 out["by_year"] = {str(r['year']): int(r['n_fam']) for r in PYEAR
                   if 1990 <= int(r['year']) <= 2024}
-# preserve the SOE patents section (built by build_soe_data.py from /tmp
-# intermediates that are not regenerated here)
+# ---- STATE-OWNED FIRMS ----
+# Same PATSTAT edition and same Orbis match as the rest. The technology label (top CPC
+# subclass) needs the raw CPC table: it is carried over from the July 2026 build
+# (build_soe_data.py) and left empty for firms that build had missed.
 prev = ROOT/'data/generated/innovation.json'
-if prev.exists():
-    old = json.loads(prev.read_text())
-    if old.get("soe"): out["soe"] = old["soe"]
+old_soe = {e["nm"].lower(): e for e in json.loads(prev.read_text()).get("soe", {}).get("entities", [])} if prev.exists() else {}
+NICE = {"Stm Holding NV":"STMicroelectronics","SAIPEM":"Saipem","VERSALIS":"Versalis","ANSALDO ENERGIA":"Ansaldo Energia","SNAM":"Snam",
+        "AVIO":"Avio","FINCANTIERI":"Fincantieri","ELETTRONICA":"Elettronica","TERNA - RETE ELETTRICA NAZIONALE":"Terna",
+        "ENEL GREEN POWER":"Enel Green Power","TELESPAZIO":"Telespazio","LARIMART":"Larimart","ENEL X WAY":"Enel X Way","ENEL X":"Enel X",
+        "ANAS":"Anas","ENEL GRIDS":"Enel Grids","CERAMICA DOLOMITE":"Ceramica Dolomite","FSTECHNOLOGY":"FS Technology","Poste italiane":"Poste Italiane",
+        "Ferrovie dello Stato Italiane":"Ferrovie dello Stato","G.E.M. ELETTRONICA":"G.E.M. Elettronica","ENI REWIND":"Eni Rewind","REITHERA":"ReiThera",
+        "POSTEL":"Postel","ITALGAS":"Italgas","Gse":"GSE","ENEL GLOBAL TRADING":"Enel Global Trading","TEKLA":"Tekla","SICAMB":"Sicamb","POSTEPAY":"PostePay",
+        "ORIZZONTE - SISTEMI NAVALI":"Orizzonte Sistemi Navali","MONTE PASCHI FIDUCIARIA":"MPS Fiduciaria","ENIPOWER":"EniPower","ENEL ITALIA":"Enel Italia","AUDITEL":"Auditel"}
+GRP = {"STM HOLDING":"STMicroelectronics","LEONARDO":"Leonardo","ENI":"ENI","CDP":"CDP","ENEL":"Enel",
+       "FERROVIE DELLO STATO ITALIANE":"Ferrovie dello Stato","POSTE ITALIANE":"Poste","AGENZIA ATTR INVEST INVITALIA":"Invitalia"}
+per = {x["cf"]:x for x in json.loads((ROOT/'data/generated/soe.json').read_text())["top_bene"]}
+branch = {n["cf"]:n["branch"] for n in json.loads((ROOT/'data/generated/soe_graph.json').read_text())["nodes"] if n.get("cf")}
+GROUP = {"05617841001":"00811720580"}   # Enel Produzione counts with Enel, as in build_datamarts.py
+ent = {}
+with open(ROOT/'data/firms_bvdid.csv') as f:
+    for x in csv.DictReader(f):
+        cf = GROUP.get(x['codice_fiscale'], x['codice_fiscale'])
+        if cf in per and x['bvdid'] in PM:
+            p, br = per[cf], branch.get(cf, "")
+            nm = NICE.get(p["denom"], p["denom"]); o = old_soe.get(nm.lower(), {})
+            e = ent.setdefault(cf, {"nm":nm, "fam":0, "esl":round(p["esl_mld"],3), "grp":GRP.get(br, br.title()),
+                                    "cpc":o.get("cpc"), "tech":o.get("tech")})
+            e["fam"] += PM[x['bvdid']]['n_fam']
+ent = list(ent.values())
+ent.sort(key=lambda e:(-e["fam"], e["nm"]))
+out["soe"] = {"meta":{"n_entities":len(ent), "n_families":sum(e["fam"] for e in ent)}, "entities":ent,
+              "by_year":{r["year"]:int(r["n_fam"]) for r in csv.DictReader(open(ROOT/'data/patstat_soe_year.csv'))}}
 prev.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':')))
 
 m=out['meta']

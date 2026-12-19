@@ -1,0 +1,19 @@
+<div class="band"><div class="wrap">
+    <h1><it>Gli aiuti all’energia e al digitale</it><en>Aid to energy and digital firms</en></h1>
+    <p class="deck">
+      <it>Il perimetro green raccoglie {{ bn(green_nums["total"]) }} di aiuti, {{ il_pct(green_nums["share"]) }} del totale; quello digitale {{ bn(digital_nums["total"]) }}, {{ il_pct(digital_nums["share"]) }}. Qui che cosa comprendono, chi li riceve e, per il green, chi li concede.</it>
+      <en>The green scope covers {{ bn(green_nums["total"]) }} of aid, {{ pct(green_nums["share"]) }} of the total; the digital scope {{ bn(digital_nums["total"]) }}, {{ pct(digital_nums["share"]) }}. Here is what each includes, who receives it and, for green, who grants it.</en>
+    </p>
+</div></div>
+<div class="wrap">
+  <div class="page-head">
+    {{ twin_rulers() }}
+    {{ glossary }}
+  </div>
+</div>
+{{ toc([("green", t("Perimetro green", "Green scope")), ("misure-sez", t("Le dieci misure più grandi", "The ten largest schemes")), ("digitale", t("Digitale", "Digital"))]) }}
+<div class="wrap">
+{{ section("sec_green") }}
+{{ section("sec_misure") }}
+{{ section("sec_digitale") }}
+</div>

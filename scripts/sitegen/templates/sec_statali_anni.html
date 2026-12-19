@@ -1,0 +1,20 @@
+<section class="sec chap c-controllate" id="statali-anni">
+  <div class="txt">
+    <h2><it>Poche grandi operazioni fanno i picchi</it><en>A few large awards make the peaks</en></h2>
+    <p>
+      <it>Negli anni con più di un miliardo di aiuti alle partecipate pubbliche, le prime due ne ricevono sempre almeno {{ statali["the"]("il", statali["top_two"]) }}. Al primo posto si alternano {{ statali["leads"] }}.</it>
+      <en>In every year with more than €1 billion of aid to State holdings, the top two receive at least {{ pct(statali["top_two"]) }} of it. The top spot goes in turn to {{ statali["leads"] }}.</en>
+    </p>
+    <p>
+      <it>I quadri COVID e Ucraina valgono {{ bn(statali["crisis"]) }}, {{ statali["the"]("il", statali["crisis_share"]) }} degli aiuti alle partecipate pubbliche; sull’intero registro sono {{ statali["the"]("il", statali["register_crisis"]) }}. Altri {{ bn(statali["notified"]) }} vengono da misure notificate alla Commissione fuori dai quadri di crisi, come il mercato della capacità.</it>
+      <en>The COVID and Ukraine frameworks account for {{ bn(statali["crisis"]) }}, {{ pct(statali["crisis_share"]) }} of the aid to State holdings; across the whole register they are {{ pct(statali["register_crisis"]) }}. Another {{ bn(statali["notified"]) }} comes from measures notified to the Commission outside the crisis frameworks, such as the capacity market.</en>
+    </p>
+    <p>
+      <it>Le garanzie valgono {{ bn(statali["guarantee"]) }}, di cui {{ num(statali["guarantee_peak"], 1) }} nel solo {{ statali["peak"] }}. Le sovvenzioni, {{ bn(statali["grant"]) }}, sono distribuite su più anni.</it>
+      <en>Guarantees are worth {{ bn(statali["guarantee"]) }}, of which {{ mld(statali["guarantee_peak"]) }} in {{ statali["peak"] }} alone. Direct grants, {{ bn(statali["grant"]) }}, are spread over several years.</en>
+    </p>
+  </div>
+  <div class="figs">{{ statali_firms() }}</div>
+  <div class="half">{{ statali_legal() }}</div>
+  <div class="half">{{ statali_instr() }}</div>
+</section>

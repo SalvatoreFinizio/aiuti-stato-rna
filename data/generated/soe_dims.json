@@ -17,146 +17,146 @@
    "Enel (C)",
    "OPEN FIBER HOLDINGS S.p.a.",
    "Stm Holding NV (B)",
+   "TIM",
    "FINCANTIERI S.p.a.",
    "SNAM S.p.a.",
    "SAIPEM S.p.a.",
-   "Poste italiane (C D)",
-   "ACCIAIERIE D'ITALIA HOLDING S.p.a."
+   "Poste italiane (C D)"
   ],
   "by_year": {
    "2016": {
     "Enel (C)": 0.0,
     "OPEN FIBER HOLDINGS S.p.a.": 0.0,
     "Stm Holding NV (B)": 0.0001,
+    "TIM": 0.0,
     "FINCANTIERI S.p.a.": 0.0019,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.0,
-    "Poste italiane (C D)": 0.0,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.0
+    "Poste italiane (C D)": 0.0
    },
    "2017": {
     "Enel (C)": 0.0,
     "OPEN FIBER HOLDINGS S.p.a.": 1.4819,
     "Stm Holding NV (B)": 0.0119,
+    "TIM": 0.0,
     "FINCANTIERI S.p.a.": 0.0004,
     "SNAM S.p.a.": 0.0001,
     "SAIPEM S.p.a.": 0.0,
-    "Poste italiane (C D)": 0.0,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.0
+    "Poste italiane (C D)": 0.0
    },
    "2018": {
-    "Enel (C)": 0.0,
+    "Enel (C)": 0.0009,
     "OPEN FIBER HOLDINGS S.p.a.": 0.0,
     "Stm Holding NV (B)": 0.0514,
+    "TIM": 0.0005,
     "FINCANTIERI S.p.a.": 0.0041,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.0,
-    "Poste italiane (C D)": 0.0115,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.0
+    "Poste italiane (C D)": 0.0115
    },
    "2019": {
-    "Enel (C)": 0.0,
+    "Enel (C)": 0.002,
     "OPEN FIBER HOLDINGS S.p.a.": 0.1032,
     "Stm Holding NV (B)": 0.0126,
+    "TIM": 0.0005,
     "FINCANTIERI S.p.a.": 0.0046,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.0,
-    "Poste italiane (C D)": 0.0007,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.0
+    "Poste italiane (C D)": 0.0007
    },
    "2020": {
     "Enel (C)": 0.0,
     "OPEN FIBER HOLDINGS S.p.a.": 0.0,
     "Stm Holding NV (B)": 0.0094,
+    "TIM": 0.0041,
     "FINCANTIERI S.p.a.": 0.0,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.0,
-    "Poste italiane (C D)": 0.0107,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.0
+    "Poste italiane (C D)": 0.0107
    },
    "2021": {
-    "Enel (C)": 0.0,
+    "Enel (C)": 2.3888,
     "OPEN FIBER HOLDINGS S.p.a.": 0.0,
     "Stm Holding NV (B)": 0.0217,
+    "TIM": 0.0838,
     "FINCANTIERI S.p.a.": 1.1531,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.0,
-    "Poste italiane (C D)": 0.024,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.3
+    "Poste italiane (C D)": 0.024
    },
    "2022": {
-    "Enel (C)": 0.0,
+    "Enel (C)": 1.6361,
     "OPEN FIBER HOLDINGS S.p.a.": 1.8287,
     "Stm Holding NV (B)": 0.0384,
+    "TIM": 2.2775,
     "FINCANTIERI S.p.a.": 0.006,
     "SNAM S.p.a.": 0.0013,
     "SAIPEM S.p.a.": 0.8516,
-    "Poste italiane (C D)": 0.5607,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.3201
+    "Poste italiane (C D)": 0.5607
    },
    "2023": {
-    "Enel (C)": 12.0,
+    "Enel (C)": 12.0495,
     "OPEN FIBER HOLDINGS S.p.a.": 0.0,
     "Stm Holding NV (B)": 0.296,
+    "TIM": 0.0004,
     "FINCANTIERI S.p.a.": 0.8001,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.3874,
-    "Poste italiane (C D)": 0.0038,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.109
+    "Poste italiane (C D)": 0.0038
    },
    "2024": {
-    "Enel (C)": 0.0,
+    "Enel (C)": 0.0039,
     "OPEN FIBER HOLDINGS S.p.a.": 0.0001,
     "Stm Holding NV (B)": 0.0269,
+    "TIM": 0.0031,
     "FINCANTIERI S.p.a.": 0.0074,
     "SNAM S.p.a.": 1.81,
     "SAIPEM S.p.a.": 0.0002,
-    "Poste italiane (C D)": 0.0294,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.001
+    "Poste italiane (C D)": 0.0294
    },
    "2025": {
-    "Enel (C)": 0.0004,
+    "Enel (C)": 0.0016,
     "OPEN FIBER HOLDINGS S.p.a.": 0.5697,
     "Stm Holding NV (B)": 2.1279,
+    "TIM": 0.0,
     "FINCANTIERI S.p.a.": 0.0024,
     "SNAM S.p.a.": 0.0,
     "SAIPEM S.p.a.": 0.001,
-    "Poste italiane (C D)": 0.0024,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.101
+    "Poste italiane (C D)": 0.0024
    },
    "2026": {
-    "Enel (C)": 0.0002,
-    "OPEN FIBER HOLDINGS S.p.a.": 0.0006,
-    "Stm Holding NV (B)": 0.0022,
-    "FINCANTIERI S.p.a.": 0.0003,
-    "SNAM S.p.a.": 0.0,
+    "Enel (C)": 1.9755,
+    "OPEN FIBER HOLDINGS S.p.a.": 0.001,
+    "Stm Holding NV (B)": 0.0317,
+    "TIM": 0.0,
+    "FINCANTIERI S.p.a.": 0.0239,
+    "SNAM S.p.a.": 0.002,
     "SAIPEM S.p.a.": 0.0006,
-    "Poste italiane (C D)": 0.3534,
-    "ACCIAIERIE D'ITALIA HOLDING S.p.a.": 0.0
+    "Poste italiane (C D)": 0.3594
    }
   },
   "other_by_year": {
    "2016": 0.0021,
-   "2017": 0.0063,
-   "2018": 0.039,
-   "2019": 0.0222,
-   "2020": 0.1185,
-   "2021": 0.4748,
-   "2022": 0.2639,
-   "2023": 0.2454,
-   "2024": 0.1656,
-   "2025": 0.1021,
-   "2026": 0.2007
+   "2017": 0.0088,
+   "2018": 0.0505,
+   "2019": 0.0334,
+   "2020": 0.1911,
+   "2021": 0.967,
+   "2022": 0.6169,
+   "2023": 0.4178,
+   "2024": 0.1832,
+   "2025": 0.2891,
+   "2026": 0.8604
   },
   "firms_clean": [
    "ENEL",
    "Open Fiber",
    "STMicroelectronics",
+   "TIM",
    "Fincantieri",
    "Snam",
    "Saipem",
-   "Poste Italiane",
-   "Acciaierie d'Italia"
+   "Poste Italiane"
   ]
  },
  "legal": {
@@ -175,92 +175,92 @@
   ],
   "by_year": {
    "2016": {
-    "COVID_TF": 0.0,
     "UKRAINE_TF": 0.0,
+    "COVID_TF": 0.0,
     "GBER": 0.004,
     "DE_MINIMIS": 0.0,
     "SIEG": 0.0,
     "OTHER_NOTIFIED": 0.0
    },
    "2017": {
-    "COVID_TF": 0.0,
     "UKRAINE_TF": 0.0,
-    "GBER": 0.0108,
+    "COVID_TF": 0.0,
+    "GBER": 0.011,
     "DE_MINIMIS": 0.0001,
     "SIEG": 0.0,
-    "OTHER_NOTIFIED": 1.4897
+    "OTHER_NOTIFIED": 1.492
    },
    "2018": {
-    "COVID_TF": 0.0,
     "UKRAINE_TF": 0.0,
-    "GBER": 0.0808,
-    "DE_MINIMIS": 0.0002,
+    "COVID_TF": 0.0,
+    "GBER": 0.0818,
+    "DE_MINIMIS": 0.0001,
     "SIEG": 0.0106,
-    "OTHER_NOTIFIED": 0.0144
+    "OTHER_NOTIFIED": 0.0265
    },
    "2019": {
-    "COVID_TF": 0.0,
     "UKRAINE_TF": 0.0,
-    "GBER": 0.0291,
-    "DE_MINIMIS": 0.0005,
+    "COVID_TF": 0.0,
+    "GBER": 0.0324,
+    "DE_MINIMIS": 0.0004,
     "SIEG": 0.0,
-    "OTHER_NOTIFIED": 0.1137
+    "OTHER_NOTIFIED": 0.1241
    },
    "2020": {
-    "COVID_TF": 0.0248,
     "UKRAINE_TF": 0.0,
-    "GBER": 0.0456,
-    "DE_MINIMIS": 0.0003,
+    "COVID_TF": 0.0226,
+    "GBER": 0.0502,
+    "DE_MINIMIS": 0.0006,
     "SIEG": 0.0103,
-    "OTHER_NOTIFIED": 0.0575
+    "OTHER_NOTIFIED": 0.1316
    },
    "2021": {
-    "COVID_TF": 1.5455,
     "UKRAINE_TF": 0.0,
-    "GBER": 0.0312,
-    "DE_MINIMIS": 0.0004,
+    "COVID_TF": 1.7072,
+    "GBER": 0.0341,
+    "DE_MINIMIS": 0.0003,
     "SIEG": 0.0239,
-    "OTHER_NOTIFIED": 0.3725
+    "OTHER_NOTIFIED": 2.8727
    },
    "2022": {
-    "COVID_TF": 1.1424,
-    "UKRAINE_TF": 0.0064,
-    "GBER": 0.1139,
-    "DE_MINIMIS": 0.0006,
+    "UKRAINE_TF": 0.007,
+    "COVID_TF": 3.1433,
+    "GBER": 0.1246,
+    "DE_MINIMIS": 0.0005,
     "SIEG": 0.0,
-    "OTHER_NOTIFIED": 2.6073
+    "OTHER_NOTIFIED": 4.5415
    },
    "2023": {
-    "COVID_TF": 0.0051,
-    "UKRAINE_TF": 13.3763,
-    "GBER": 0.115,
-    "DE_MINIMIS": 0.0004,
+    "UKRAINE_TF": 13.4299,
+    "COVID_TF": 0.0065,
+    "GBER": 0.1262,
+    "DE_MINIMIS": 0.0006,
     "SIEG": 0.0,
-    "OTHER_NOTIFIED": 0.3449
+    "OTHER_NOTIFIED": 0.3919
    },
    "2024": {
-    "COVID_TF": 0.002,
-    "UKRAINE_TF": 1.9019,
-    "GBER": 0.0909,
-    "DE_MINIMIS": 0.0009,
+    "UKRAINE_TF": 1.9024,
+    "COVID_TF": 0.0023,
+    "GBER": 0.1003,
+    "DE_MINIMIS": 0.0012,
     "SIEG": 0.0236,
-    "OTHER_NOTIFIED": 0.0211
+    "OTHER_NOTIFIED": 0.0344
    },
    "2025": {
-    "COVID_TF": 0.0059,
-    "UKRAINE_TF": 0.0118,
-    "GBER": 0.0267,
+    "UKRAINE_TF": 0.0131,
+    "COVID_TF": 0.0068,
+    "GBER": 0.0733,
     "DE_MINIMIS": 0.0007,
     "SIEG": 0.0,
-    "OTHER_NOTIFIED": 2.8618
+    "OTHER_NOTIFIED": 2.9002
    },
    "2026": {
-    "COVID_TF": 0.0037,
-    "UKRAINE_TF": 0.0035,
-    "GBER": 0.0325,
-    "DE_MINIMIS": 0.0004,
+    "UKRAINE_TF": 0.0122,
+    "COVID_TF": 0.004,
+    "GBER": 0.1496,
+    "DE_MINIMIS": 0.0011,
     "SIEG": 0.3499,
-    "OTHER_NOTIFIED": 0.168
+    "OTHER_NOTIFIED": 2.7377
    }
   }
  },
@@ -288,73 +288,73 @@
    },
    "2017": {
     "GUARANTEE": 0.0001,
-    "GRANT": 1.497,
-    "TAX_CREDIT": 0.0034,
+    "GRANT": 1.4971,
+    "TAX_CREDIT": 0.0057,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.0002
    },
    "2018": {
-    "GUARANTEE": 0.0003,
-    "GRANT": 0.0973,
-    "TAX_CREDIT": 0.0079,
+    "GUARANTEE": 0.0002,
+    "GRANT": 0.1018,
+    "TAX_CREDIT": 0.0164,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.0006
    },
    "2019": {
-    "GUARANTEE": 0.0002,
-    "GRANT": 0.1379,
-    "TAX_CREDIT": 0.0052,
+    "GUARANTEE": 0.0001,
+    "GRANT": 0.1477,
+    "TAX_CREDIT": 0.009,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.0001
    },
    "2020": {
-    "GUARANTEE": 0.0242,
-    "GRANT": 0.0965,
-    "TAX_CREDIT": 0.0179,
+    "GUARANTEE": 0.0219,
+    "GRANT": 0.1748,
+    "TAX_CREDIT": 0.0186,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.0
    },
    "2021": {
-    "GUARANTEE": 1.5422,
-    "GRANT": 0.4097,
-    "TAX_CREDIT": 0.0216,
-    "RISK_FINANCE": 0.0001,
+    "GUARANTEE": 1.7039,
+    "GRANT": 2.8947,
+    "TAX_CREDIT": 0.0398,
+    "RISK_FINANCE": 0.0,
     "LOAN": 0.0
    },
    "2022": {
-    "GUARANTEE": 1.1158,
-    "GRANT": 2.6719,
-    "TAX_CREDIT": 0.0529,
+    "GUARANTEE": 3.1147,
+    "GRANT": 4.6096,
+    "TAX_CREDIT": 0.0626,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.03
    },
    "2023": {
-    "GUARANTEE": 13.3768,
-    "GRANT": 0.4272,
-    "TAX_CREDIT": 0.0376,
-    "RISK_FINANCE": 0.0002,
+    "GUARANTEE": 13.4155,
+    "GRANT": 0.4996,
+    "TAX_CREDIT": 0.0398,
+    "RISK_FINANCE": 0.0001,
     "LOAN": 0.0
    },
    "2024": {
-    "GUARANTEE": 1.8903,
-    "GRANT": 0.1166,
-    "TAX_CREDIT": 0.033,
+    "GUARANTEE": 1.8908,
+    "GRANT": 0.1388,
+    "TAX_CREDIT": 0.034,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.0005
    },
    "2025": {
-    "GUARANTEE": 0.0004,
-    "GRANT": 2.7204,
-    "TAX_CREDIT": 0.186,
+    "GUARANTEE": 0.0002,
+    "GRANT": 2.7977,
+    "TAX_CREDIT": 0.1961,
     "RISK_FINANCE": 0.0,
     "LOAN": 0.0
    },
    "2026": {
     "GUARANTEE": 0.0001,
-    "GRANT": 0.5428,
-    "TAX_CREDIT": 0.0149,
+    "GRANT": 3.1633,
+    "TAX_CREDIT": 0.0759,
     "RISK_FINANCE": 0.0,
-    "LOAN": 0.0002
+    "LOAN": 0.0152
    }
   }
  }

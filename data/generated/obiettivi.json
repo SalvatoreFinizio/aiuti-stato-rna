@@ -2,277 +2,278 @@
   "totals": [
     {
       "bucket": "CRISIS_RESPONSE",
-      "esl_mld": 351.997,
-      "n": 18647434
+      "esl_mld": 353.554,
+      "n": 18897938
     },
     {
       "bucket": "ENVIRONMENT",
-      "esl_mld": 34.587,
-      "n": 93408
-    },
-    {
-      "bucket": "REGIONAL",
-      "esl_mld": 23.171,
-      "n": 644898
+      "esl_mld": 78.105,
+      "n": 130692
     },
     {
       "bucket": "SME",
-      "esl_mld": 21.64,
-      "n": 2483607
+      "esl_mld": 30.337,
+      "n": 3278910
+    },
+    {
+      "bucket": "REGIONAL",
+      "esl_mld": 26.667,
+      "n": 684453
     },
     {
       "bucket": "OTHER",
-      "esl_mld": 19.074,
-      "n": 647837
+      "esl_mld": 25.933,
+      "n": 868621
     },
     {
       "bucket": "R_D",
-      "esl_mld": 12.846,
-      "n": 118121
-    },
-    {
-      "bucket": "TRAINING",
-      "esl_mld": 9.285,
-      "n": 994764
-    },
-    {
-      "bucket": "BROADBAND",
-      "esl_mld": 7.199,
-      "n": 229
-    },
-    {
-      "bucket": "EMPLOYMENT",
-      "esl_mld": 7.174,
-      "n": 1067312
+      "esl_mld": 14.513,
+      "n": 138814
     },
     {
       "bucket": "SECTORAL",
-      "esl_mld": 7.12,
-      "n": 114106
+      "esl_mld": 12.278,
+      "n": 136265
+    },
+    {
+      "bucket": "TRAINING",
+      "esl_mld": 7.995,
+      "n": 1087394
+    },
+    {
+      "bucket": "BROADBAND",
+      "esl_mld": 7.912,
+      "n": 238
     },
     {
       "bucket": "CULTURE",
-      "esl_mld": 6.023,
-      "n": 53951
+      "esl_mld": 6.791,
+      "n": 58721
     },
     {
       "bucket": "DISASTER",
-      "esl_mld": 3.561,
-      "n": 68761
+      "esl_mld": 3.668,
+      "n": 70561
+    },
+    {
+      "bucket": "EMPLOYMENT",
+      "esl_mld": 3.419,
+      "n": 911680
     },
     {
       "bucket": "SIEG",
-      "esl_mld": 2.958,
-      "n": 6572
+      "esl_mld": 3.085,
+      "n": 7357
     },
     {
       "bucket": "SPORT_LEISURE",
-      "esl_mld": 2.58,
-      "n": 105227
+      "esl_mld": 1.003,
+      "n": 3661
     },
     {
       "bucket": "RISK_FINANCE",
-      "esl_mld": 0.325,
-      "n": 28231
+      "esl_mld": 0.394,
+      "n": 31259
     },
     {
       "bucket": "RESCUE",
-      "esl_mld": 0.189,
-      "n": 13315
+      "esl_mld": 0.19,
+      "n": 13463
     }
   ],
   "by_year": {
     "2016": {
-      "REGIONAL": 0.045,
-      "SPORT_LEISURE": 0.004,
-      "R_D": 0.091,
-      "SME": 0.015,
-      "RISK_FINANCE": 0.0,
-      "CULTURE": 0.01,
-      "TRAINING": 0.017,
-      "EMPLOYMENT": 0.0,
-      "OTHER": 0.015,
-      "ENVIRONMENT": 0.0,
-      "SIEG": 0.02,
-      "SECTORAL": 0.0,
       "BROADBAND": 0.007,
-      "DISASTER": 0.0
+      "CULTURE": 0.01,
+      "DISASTER": 0.0,
+      "EMPLOYMENT": 0.0,
+      "ENVIRONMENT": 0.0,
+      "OTHER": 0.015,
+      "REGIONAL": 0.045,
+      "RISK_FINANCE": 0.0,
+      "R_D": 0.091,
+      "SECTORAL": 0.004,
+      "SIEG": 0.02,
+      "SME": 0.015,
+      "SPORT_LEISURE": 0.003,
+      "TRAINING": 0.013
     },
     "2017": {
-      "R_D": 0.56,
-      "SECTORAL": 0.011,
-      "SME": 0.579,
-      "OTHER": 0.147,
-      "TRAINING": 0.159,
-      "EMPLOYMENT": 0.407,
-      "REGIONAL": 0.427,
-      "SPORT_LEISURE": 0.032,
-      "CULTURE": 0.031,
-      "SIEG": 0.141,
-      "DISASTER": 0.035,
-      "ENVIRONMENT": 0.554,
-      "RISK_FINANCE": 0.008,
       "BROADBAND": 1.489,
       "CRISIS_RESPONSE": 0.001,
-      "RESCUE": 0.007
+      "CULTURE": 0.031,
+      "DISASTER": 0.035,
+      "EMPLOYMENT": 0.231,
+      "ENVIRONMENT": 0.554,
+      "OTHER": 0.167,
+      "REGIONAL": 0.427,
+      "RESCUE": 0.007,
+      "RISK_FINANCE": 0.007,
+      "R_D": 0.56,
+      "SECTORAL": 0.011,
+      "SIEG": 0.141,
+      "SME": 0.755,
+      "SPORT_LEISURE": 0.012,
+      "TRAINING": 0.159
     },
     "2018": {
-      "SME": 1.811,
-      "REGIONAL": 0.795,
-      "OTHER": 0.252,
-      "R_D": 1.322,
-      "ENVIRONMENT": 2.38,
-      "TRAINING": 0.528,
-      "EMPLOYMENT": 1.077,
-      "SPORT_LEISURE": 0.156,
-      "SECTORAL": 0.022,
-      "RISK_FINANCE": 0.005,
+      "BROADBAND": 0.0,
+      "CRISIS_RESPONSE": 0.0,
       "CULTURE": 0.096,
       "DISASTER": 0.134,
-      "SIEG": 0.147,
+      "EMPLOYMENT": 0.718,
+      "ENVIRONMENT": 2.38,
+      "OTHER": 0.313,
+      "REGIONAL": 0.795,
       "RESCUE": 0.0,
-      "CRISIS_RESPONSE": 0.0,
-      "BROADBAND": 0.0
+      "RISK_FINANCE": 0.004,
+      "R_D": 1.322,
+      "SECTORAL": 0.138,
+      "SIEG": 0.147,
+      "SME": 2.171,
+      "SPORT_LEISURE": 0.079,
+      "TRAINING": 0.428
     },
     "2019": {
-      "SME": 1.758,
-      "REGIONAL": 0.816,
-      "EMPLOYMENT": 0.715,
-      "R_D": 0.795,
-      "SPORT_LEISURE": 0.114,
-      "DISASTER": 0.237,
-      "OTHER": 0.227,
-      "TRAINING": 0.505,
-      "SECTORAL": 0.085,
-      "RISK_FINANCE": 0.006,
+      "BROADBAND": 0.109,
       "CULTURE": 0.068,
+      "DISASTER": 0.237,
+      "EMPLOYMENT": 0.445,
       "ENVIRONMENT": 1.872,
-      "SIEG": 0.168,
+      "OTHER": 0.282,
+      "REGIONAL": 0.816,
       "RESCUE": 0.025,
-      "BROADBAND": 0.109
+      "RISK_FINANCE": 0.007,
+      "R_D": 0.795,
+      "SECTORAL": 0.166,
+      "SIEG": 0.168,
+      "SME": 2.025,
+      "SPORT_LEISURE": 0.058,
+      "TRAINING": 0.429
     },
     "2020": {
-      "SME": 2.936,
-      "R_D": 0.809,
-      "SPORT_LEISURE": 0.252,
-      "REGIONAL": 3.007,
-      "OTHER": 0.358,
-      "DISASTER": 0.518,
-      "TRAINING": 0.418,
-      "EMPLOYMENT": 0.494,
-      "ENVIRONMENT": 2.046,
-      "SIEG": 0.341,
-      "SECTORAL": 0.437,
-      "CULTURE": 0.076,
+      "BROADBAND": 0.008,
       "CRISIS_RESPONSE": 94.667,
+      "CULTURE": 0.076,
+      "DISASTER": 0.518,
+      "EMPLOYMENT": 0.202,
+      "ENVIRONMENT": 2.046,
+      "OTHER": 0.552,
+      "REGIONAL": 3.007,
       "RESCUE": 0.002,
-      "RISK_FINANCE": 0.041,
-      "BROADBAND": 0.008
+      "RISK_FINANCE": 0.049,
+      "R_D": 0.809,
+      "SECTORAL": 0.53,
+      "SIEG": 0.341,
+      "SME": 3.218,
+      "SPORT_LEISURE": 0.059,
+      "TRAINING": 0.325
     },
     "2021": {
-      "REGIONAL": 1.93,
+      "BROADBAND": 0.274,
       "CRISIS_RESPONSE": 101.111,
-      "SME": 2.338,
-      "R_D": 0.831,
-      "TRAINING": 0.598,
-      "OTHER": 8.125,
       "CULTURE": 0.111,
-      "EMPLOYMENT": 0.698,
-      "SPORT_LEISURE": 0.284,
       "DISASTER": 0.778,
-      "SECTORAL": 0.424,
+      "EMPLOYMENT": 0.071,
       "ENVIRONMENT": 5.595,
+      "OTHER": 8.271,
+      "REGIONAL": 1.93,
       "RESCUE": 0.006,
-      "RISK_FINANCE": 0.056,
+      "RISK_FINANCE": 0.06,
+      "R_D": 0.831,
+      "SECTORAL": 0.489,
       "SIEG": 0.212,
-      "BROADBAND": 0.274
+      "SME": 2.96,
+      "SPORT_LEISURE": 0.13,
+      "TRAINING": 0.542
     },
     "2022": {
-      "SME": 2.1,
-      "REGIONAL": 2.615,
-      "R_D": 1.753,
-      "DISASTER": 0.927,
-      "TRAINING": 1.158,
-      "CRISIS_RESPONSE": 53.385,
-      "SPORT_LEISURE": 0.248,
       "BROADBAND": 4.741,
-      "OTHER": 5.096,
-      "SIEG": 0.9,
-      "EMPLOYMENT": 0.904,
+      "CRISIS_RESPONSE": 53.385,
       "CULTURE": 1.854,
-      "RESCUE": 0.022,
+      "DISASTER": 0.927,
+      "EMPLOYMENT": 0.111,
       "ENVIRONMENT": 3.715,
-      "SECTORAL": 0.58,
-      "RISK_FINANCE": 0.038
+      "OTHER": 5.142,
+      "REGIONAL": 2.615,
+      "RESCUE": 0.022,
+      "RISK_FINANCE": 0.049,
+      "R_D": 1.753,
+      "SECTORAL": 0.887,
+      "SIEG": 0.9,
+      "SME": 2.882,
+      "SPORT_LEISURE": 0.139,
+      "TRAINING": 0.913
     },
     "2023": {
-      "CULTURE": 1.802,
-      "SME": 2.519,
-      "R_D": 1.97,
-      "REGIONAL": 3.194,
       "CRISIS_RESPONSE": 64.353,
-      "OTHER": 1.212,
+      "CULTURE": 1.802,
       "DISASTER": 0.228,
-      "SECTORAL": 0.904,
-      "EMPLOYMENT": 0.657,
+      "EMPLOYMENT": 0.084,
       "ENVIRONMENT": 3.812,
-      "SPORT_LEISURE": 0.307,
-      "RISK_FINANCE": 0.063,
-      "TRAINING": 1.837,
+      "OTHER": 1.428,
+      "REGIONAL": 3.194,
       "RESCUE": 0.004,
-      "SIEG": 0.302
+      "RISK_FINANCE": 0.072,
+      "R_D": 1.97,
+      "SECTORAL": 1.264,
+      "SIEG": 0.302,
+      "SME": 3.084,
+      "SPORT_LEISURE": 0.06,
+      "TRAINING": 1.508
     },
     "2024": {
-      "DISASTER": 0.271,
-      "SME": 3.338,
       "CRISIS_RESPONSE": 24.354,
-      "TRAINING": 2.412,
-      "ENVIRONMENT": 3.961,
-      "EMPLOYMENT": 0.673,
-      "R_D": 2.079,
-      "OTHER": 0.888,
-      "SPORT_LEISURE": 0.524,
-      "REGIONAL": 4.623,
       "CULTURE": 0.95,
-      "SECTORAL": 0.772,
+      "DISASTER": 0.271,
+      "EMPLOYMENT": 0.132,
+      "ENVIRONMENT": 3.961,
+      "OTHER": 1.174,
+      "REGIONAL": 4.623,
       "RESCUE": 0.004,
       "RISK_FINANCE": 0.051,
-      "SIEG": 0.203
+      "R_D": 2.079,
+      "SECTORAL": 1.17,
+      "SIEG": 0.203,
+      "SME": 3.878,
+      "SPORT_LEISURE": 0.226,
+      "TRAINING": 2.027
     },
     "2025": {
-      "SME": 3.488,
-      "ENVIRONMENT": 10.399,
-      "SECTORAL": 3.647,
-      "REGIONAL": 5.181,
-      "TRAINING": 1.374,
-      "R_D": 2.067,
-      "CRISIS_RESPONSE": 12.263,
-      "SPORT_LEISURE": 0.511,
-      "OTHER": 0.786,
-      "EMPLOYMENT": 1.337,
-      "SIEG": 0.163,
-      "DISASTER": 0.366,
-      "CULTURE": 0.71,
       "BROADBAND": 0.571,
+      "CRISIS_RESPONSE": 12.263,
+      "CULTURE": 0.71,
+      "DISASTER": 0.366,
+      "EMPLOYMENT": 0.656,
+      "ENVIRONMENT": 10.399,
+      "OTHER": 1.066,
+      "REGIONAL": 5.181,
+      "RESCUE": 0.117,
       "RISK_FINANCE": 0.055,
-      "RESCUE": 0.117
+      "R_D": 2.067,
+      "SECTORAL": 4.226,
+      "SIEG": 0.163,
+      "SME": 4.169,
+      "SPORT_LEISURE": 0.142,
+      "TRAINING": 0.884
     },
     "2026": {
-      "SME": 0.757,
-      "REGIONAL": 0.537,
-      "R_D": 0.57,
-      "SPORT_LEISURE": 0.148,
-      "SECTORAL": 0.239,
-      "ENVIRONMENT": 0.252,
-      "TRAINING": 0.279,
-      "EMPLOYMENT": 0.211,
-      "CRISIS_RESPONSE": 1.864,
-      "OTHER": 1.969,
-      "SIEG": 0.361,
-      "CULTURE": 0.315,
-      "RESCUE": 0.0,
-      "DISASTER": 0.066,
-      "RISK_FINANCE": 0.001
+      "BROADBAND": 0.713,
+      "CRISIS_RESPONSE": 3.421,
+      "CULTURE": 1.083,
+      "DISASTER": 0.173,
+      "EMPLOYMENT": 0.77,
+      "ENVIRONMENT": 43.77,
+      "OTHER": 7.521,
+      "REGIONAL": 4.033,
+      "RESCUE": 0.002,
+      "RISK_FINANCE": 0.04,
+      "R_D": 2.237,
+      "SECTORAL": 3.393,
+      "SIEG": 0.488,
+      "SME": 5.18,
+      "SPORT_LEISURE": 0.094,
+      "TRAINING": 0.767
     }
   },
   "top_misure": {
@@ -287,13 +288,13 @@
         "car": "16978",
         "titolo": "Garanzia Italia",
         "esl_mld": 42.069,
-        "n": 8579
+        "n": 8582
       },
       {
         "car": "18730",
         "titolo": "COVID-19: Fondo di garanzia PMI - Modifica SA.56966, SA.57625, SA.59655",
-        "esl_mld": 37.176,
-        "n": 394861
+        "esl_mld": 37.178,
+        "n": 394932
       },
       {
         "car": "24682",
@@ -306,9 +307,45 @@
         "titolo": "COVID-19:  Fondo di garanzia PMI Aiuto di stato SA.59655 - Proroga SA.56966",
         "esl_mld": 28.85,
         "n": 372715
+      },
+      {
+        "car": "15884",
+        "titolo": "GARANZIA DEL FONDO A VALERE SULLA SEZIONE SPECIALE DI CUI ALL’ARTICOLO 56 DEL DECRETO-LEGG",
+        "esl_mld": 21.24,
+        "n": 753251
+      },
+      {
+        "car": "24646",
+        "titolo": "TCF: Garanzie sui prestiti per PMI e piccole imprese a media capitalizzazione",
+        "esl_mld": 19.531,
+        "n": 108385
+      },
+      {
+        "car": "20177",
+        "titolo": "Misure fiscali automatiche e sovvenzioni a fondo perduto a sostegno alle imprese e all'eco",
+        "esl_mld": 14.99,
+        "n": 4785769
+      },
+      {
+        "car": "19754",
+        "titolo": "esenzioni fiscali e crediti d'imposta adottati a seguito della crisi economica causata dal",
+        "esl_mld": 11.292,
+        "n": 3193883
+      },
+      {
+        "car": "15959",
+        "titolo": "Contributo a fondo perduto [e modifiche ai sensi della decisione SA. 62668 e decisione C(2",
+        "esl_mld": 6.421,
+        "n": 2238293
       }
     ],
     "ENVIRONMENT": [
+      {
+        "car": "24991",
+        "titolo": "Sviluppo del biometano, secondo criteri per promuovere l’economia circolare (PNNR M2C2 Inv",
+        "esl_mld": 40.71,
+        "n": 1086
+      },
       {
         "car": "2172",
         "titolo": "Agevolazioni a favore delle imprese a forte consumo di energia elettrica",
@@ -316,36 +353,122 @@
         "n": 24874
       },
       {
-        "car": "5711",
-        "titolo": "Decreto 2 marzo 2018: Promozione dell’uso del biometano e degli altri biocarburanti avanza",
-        "esl_mld": 4.948,
-        "n": 160
-      },
-      {
         "car": "9587",
         "titolo": "Incentivazione dell'energia elettrica prodotta dagli impianti eolici on shore, solari foto",
-        "esl_mld": 4.739,
-        "n": 2393
+        "esl_mld": 5.16,
+        "n": 2605
       },
       {
-        "car": "24991",
-        "titolo": "Sviluppo del biometano, secondo criteri per promuovere l’economia circolare (PNNR M2C2 Inv",
-        "esl_mld": 3.075,
-        "n": 98
+        "car": "5711",
+        "titolo": "Decreto 2 marzo 2018: Promozione dell’uso del biometano e degli altri biocarburanti avanza",
+        "esl_mld": 5.103,
+        "n": 165
+      },
+      {
+        "car": "33108",
+        "titolo": "Agevolazioni a favore delle imprese a forte consumo di energia elettrica",
+        "esl_mld": 4.153,
+        "n": 10808
       },
       {
         "car": "2123",
         "titolo": "DM 23 GIUGNO 2016 - REGIME DI INCENTIVAZIONE DELL'ENERGIA ELETTRICA PRODOTTA DA FONTI RINN",
-        "esl_mld": 3.05,
-        "n": 2800
+        "esl_mld": 3.063,
+        "n": 2829
+      },
+      {
+        "car": "28991",
+        "titolo": "Incentivazione per la condivisione dell'energia elettrica da fonti rinnovabili e misura PN",
+        "esl_mld": 1.407,
+        "n": 23344
+      },
+      {
+        "car": "21965",
+        "titolo": "Aiuti alle imprese di determinati settori per compensare l’incremento dei prezzi dell’ener",
+        "esl_mld": 1.165,
+        "n": 1377
+      },
+      {
+        "car": "7468",
+        "titolo": "Incentivazione dell'energia prodotta da impianti a biogas da reflui e materie derivanti da",
+        "esl_mld": 1.05,
+        "n": 329
+      },
+      {
+        "car": "30500",
+        "titolo": "Incentivazione per la produzione di energia elettrica da sistemi agrivoltaici di natura sp",
+        "esl_mld": 1.015,
+        "n": 777
+      }
+    ],
+    "SME": [
+      {
+        "car": "28040",
+        "titolo": "Fondo di garanzia per le piccole e medie imprese",
+        "esl_mld": 5.636,
+        "n": 655547
+      },
+      {
+        "car": "203",
+        "titolo": "Nuova Sabatini - Finanziamenti per l'acquisto di nuovi macchinari, impianti e attrezzature",
+        "esl_mld": 4.918,
+        "n": 295989
+      },
+      {
+        "car": "526",
+        "titolo": "Fondo di garanzia per le piccole e medie imprese",
+        "esl_mld": 3.624,
+        "n": 398380
+      },
+      {
+        "car": "16617",
+        "titolo": "Fondo di garanzia per le piccole e medie imprese",
+        "esl_mld": 3.195,
+        "n": 394281
+      },
+      {
+        "car": "33428",
+        "titolo": "Agevolazione contributiva per l’occupazione in aree svantaggiate in favore di microimprese",
+        "esl_mld": 1.337,
+        "n": 260460
+      },
+      {
+        "car": "4131",
+        "titolo": "Resto al Sud",
+        "esl_mld": 0.832,
+        "n": 33307
+      },
+      {
+        "car": "22941",
+        "titolo": "SA.57496 (2021/N) – Italy – Broadband vouchers for SMEs",
+        "esl_mld": 0.39,
+        "n": 367094
+      },
+      {
+        "car": "12767",
+        "titolo": "BONUS A FAVORE DELLE MICROIMPRESE ARTIGIANE, COMMERCIALI, INDUSTRIALI E DI SERVIZI A FONDO",
+        "esl_mld": 0.232,
+        "n": 116198
+      },
+      {
+        "car": "27308",
+        "titolo": "Fondo di garanzia per le piccole e medie imprese",
+        "esl_mld": 0.22,
+        "n": 39962
+      },
+      {
+        "car": "25650",
+        "titolo": "4:2:5 FONDO ROTATIVO IMPRESE (FRI) PER IL SOSTEGNO ALLE IMPRESE E GLI INVESTIMENTI DI SVIL",
+        "esl_mld": 0.21,
+        "n": 370
       }
     ],
     "REGIONAL": [
       {
         "car": "29698",
         "titolo": "Credito d'imposta per investimenti nel Mezzogiorno e nelle ZES- art.1,c.98, legge 208/2015",
-        "esl_mld": 5.627,
-        "n": 139596
+        "esl_mld": 5.784,
+        "n": 145715
       },
       {
         "car": "19795",
@@ -356,8 +479,14 @@
       {
         "car": "8152",
         "titolo": "Credito d'imposta per acquisizione beni strumentali nuovi per strutture produttive zone as",
-        "esl_mld": 2.661,
-        "n": 66016
+        "esl_mld": 2.675,
+        "n": 66429
+      },
+      {
+        "car": "32040",
+        "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, conv",
+        "esl_mld": 1.701,
+        "n": 271
       },
       {
         "car": "16100",
@@ -366,50 +495,60 @@
         "n": 158847
       },
       {
-        "car": "32040",
+        "car": "37044",
+        "titolo": "Credito d'imposta per investimenti nella ZES unica",
+        "esl_mld": 1.378,
+        "n": 3618
+      },
+      {
+        "car": "16549",
+        "titolo": "[Titolo II - capo 1, 2, 3, 4, 5, 6] Regolamento regionale della Puglia per gli aiuti in es",
+        "esl_mld": 0.829,
+        "n": 5726
+      },
+      {
+        "car": "13138",
+        "titolo": "credito di imposta per gli investimenti nelle Zone  economiche speciali ",
+        "esl_mld": 0.801,
+        "n": 3048
+      },
+      {
+        "car": "2033",
+        "titolo": "[Titolo II - capo 1, 2, 3, 4, 5, 6] Regolamento regionale della Puglia per gli aiuti in es",
+        "esl_mld": 0.688,
+        "n": 5265
+      },
+      {
+        "car": "21181",
         "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, conv",
-        "esl_mld": 1.006,
-        "n": 138
-      }
-    ],
-    "SME": [
-      {
-        "car": "28040",
-        "titolo": "Fondo di garanzia per le piccole e medie imprese",
-        "esl_mld": 4.056,
-        "n": 496934
-      },
-      {
-        "car": "526",
-        "titolo": "Fondo di garanzia per le piccole e medie imprese",
-        "esl_mld": 3.624,
-        "n": 398378
-      },
-      {
-        "car": "16617",
-        "titolo": "Fondo di garanzia per le piccole e medie imprese",
-        "esl_mld": 3.195,
-        "n": 394288
-      },
-      {
-        "car": "4131",
-        "titolo": "Resto al Sud",
-        "esl_mld": 0.832,
-        "n": 18344
-      },
-      {
-        "car": "22941",
-        "titolo": "SA.57496 (2021/N) – Italy – Broadband vouchers for SMEs",
-        "esl_mld": 0.39,
-        "n": 367088
+        "esl_mld": 0.653,
+        "n": 121
       }
     ],
     "OTHER": [
       {
         "car": "12527",
         "titolo": "Mercato della capacità",
-        "esl_mld": 14.19,
-        "n": 157
+        "esl_mld": 16.839,
+        "n": 206
+      },
+      {
+        "car": "35957",
+        "titolo": "MACSE - Meccanismo di approvvigionamento a  termine di nuova capacità stoccaggio elettrico",
+        "esl_mld": 1.937,
+        "n": 9
+      },
+      {
+        "car": "28250",
+        "titolo": "Finanziamento agevolato per la realizzazione di investimenti per l’innovazione digitale e/",
+        "esl_mld": 0.754,
+        "n": 5183
+      },
+      {
+        "car": "16916",
+        "titolo": "Incentivi fiscali per investimenti in start up e PMI innovative",
+        "esl_mld": 0.254,
+        "n": 27620
       },
       {
         "car": "10373",
@@ -424,16 +563,28 @@
         "n": 11639
       },
       {
-        "car": "16916",
-        "titolo": "Incentivi fiscali per investimenti in start up e PMI innovative",
-        "esl_mld": 0.227,
-        "n": 25703
+        "car": "1836",
+        "titolo": "Finanziamenti agevolati per la patrimonializzazione delle PMI esportatrici",
+        "esl_mld": 0.174,
+        "n": 3646
       },
       {
         "car": "24603",
         "titolo": "Sviluppo della Logistica agroalimentare dei mercati agroalimentari all'ingrosso-Investimen",
         "esl_mld": 0.162,
         "n": 20
+      },
+      {
+        "car": "1609",
+        "titolo": "Avviso pubblico ISI 2016, Incentivi alle imprese per la realizzazione di interventi in mat",
+        "esl_mld": 0.156,
+        "n": 1961
+      },
+      {
+        "car": "24837",
+        "titolo": "contributi per la realizzazione di interventi di sostegno alle attivita' economiche finali",
+        "esl_mld": 0.128,
+        "n": 856
       }
     ],
     "R_D": [
@@ -441,71 +592,193 @@
         "car": "22766",
         "titolo": "Intervento del fondo per la crescita sostenibile a favore di progetti di ricerca e svilupp",
         "esl_mld": 1.258,
-        "n": 1728
+        "n": 2270
       },
       {
         "car": "4452",
         "titolo": "Disposizioni per la concessione delle agevolazioni finanziarie, a norma degli articoli 60,",
         "esl_mld": 0.622,
-        "n": 3317
-      },
-      {
-        "car": "16781",
-        "titolo": "FCS - Accordi SNSI e Calcolo ad alte prestazioni",
-        "esl_mld": 0.46,
-        "n": 742
+        "n": 3344
       },
       {
         "car": "16554",
         "titolo": "[Titolo V] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n",
-        "esl_mld": 0.458,
-        "n": 1184
+        "esl_mld": 0.468,
+        "n": 1231
+      },
+      {
+        "car": "24953",
+        "titolo": "Credito d’imposta per le attività di ricerca e sviluppo nelle aree del Mezzogiorno",
+        "esl_mld": 0.464,
+        "n": 8644
+      },
+      {
+        "car": "16781",
+        "titolo": "FCS - Accordi SNSI e Calcolo ad alte prestazioni",
+        "esl_mld": 0.462,
+        "n": 932
       },
       {
         "car": "529",
         "titolo": "FCS HORIZON 2020 - Intervento del Fondo per la crescita sostenibile a favore dei progetti ",
         "esl_mld": 0.452,
-        "n": 1699
+        "n": 3101
+      },
+      {
+        "car": "23029",
+        "titolo": "Avviso per la concessione di finanziamenti destinati alla realizzazione o ammodernamento d",
+        "esl_mld": 0.402,
+        "n": 415
+      },
+      {
+        "car": "21181",
+        "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, conv",
+        "esl_mld": 0.339,
+        "n": 228
+      },
+      {
+        "car": "32040",
+        "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, conv",
+        "esl_mld": 0.323,
+        "n": 223
+      },
+      {
+        "car": "28155",
+        "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, conv",
+        "esl_mld": 0.317,
+        "n": 127
+      }
+    ],
+    "SECTORAL": [
+      {
+        "car": "3168",
+        "titolo": "Aiuto alle imprese di trasporti marittimi - registro internazionale italiano",
+        "esl_mld": 2.301,
+        "n": 3070
+      },
+      {
+        "car": "32379",
+        "titolo": "STMicroelectronics – New Silicon Carbide (SiC) Campus with Vertically Integrated Power Mod",
+        "esl_mld": 2.063,
+        "n": 1
+      },
+      {
+        "car": "27402",
+        "titolo": "Contratti di sviluppo agroindustriali - 2023",
+        "esl_mld": 1.47,
+        "n": 279
+      },
+      {
+        "car": "36018",
+        "titolo": "Silicon Box - Progetto Vulcan",
+        "esl_mld": 1.322,
+        "n": 1
+      },
+      {
+        "car": "16293",
+        "titolo": "modifiche al regime d'imposta sul tonnellaggio",
+        "esl_mld": 0.742,
+        "n": 165
+      },
+      {
+        "car": "1584",
+        "titolo": "Contratti di Sviluppo Agroindustriali",
+        "esl_mld": 0.606,
+        "n": 154
+      },
+      {
+        "car": "35629",
+        "titolo": "Aiuto alle imprese di trasporti marittimi - registro internazionale italiano",
+        "esl_mld": 0.538,
+        "n": 624
+      },
+      {
+        "car": "31957",
+        "titolo": "Regime italiano d'imposta sul tonnellaggio",
+        "esl_mld": 0.498,
+        "n": 31
+      },
+      {
+        "car": "35626",
+        "titolo": "RRF - CISAF: Regime di aiuti a sostegno degli investimenti volti a garantire una sufficien",
+        "esl_mld": 0.365,
+        "n": 9
+      },
+      {
+        "car": "25699",
+        "titolo": "STMicroelectronics – New Silicon Carbide Substrates Plant in Catania",
+        "esl_mld": 0.292,
+        "n": 1
       }
     ],
     "TRAINING": [
       {
         "car": "884",
         "titolo": "Regolamento per i fondi interprofessionali per la formazione continua per la concessioni d",
-        "esl_mld": 3.516,
-        "n": 706442
+        "esl_mld": 3.914,
+        "n": 776871
       },
       {
         "car": "16348",
         "titolo": "Credito d'imposta formazione 4.0",
-        "esl_mld": 3.195,
-        "n": 112063
+        "esl_mld": 3.303,
+        "n": 116033
       },
       {
-        "car": "27402",
-        "titolo": "Contratti di sviluppo agroindustriali - 2023",
-        "esl_mld": 1.102,
-        "n": 200
+        "car": "13092",
+        "titolo": "avviso pubblico per l'attuazione di misure di formazione continua - fase VI",
+        "esl_mld": 0.032,
+        "n": 8117
       },
       {
-        "car": "1584",
-        "titolo": "Contratti di Sviluppo Agroindustriali",
-        "esl_mld": 0.606,
-        "n": 132
+        "car": "26877",
+        "titolo": "AVVISO PUBBLICO PER L’ASSEGNAZIONE DI VOUCHER AZIENDALI A CATALOGO PER INTERVENTI DI FORMA",
+        "esl_mld": 0.028,
+        "n": 9211
       },
       {
-        "car": "30832",
-        "titolo": "Criteri e modalita' di attuazione del Fondo per l'innovazione in agricoltura.",
-        "esl_mld": 0.1,
-        "n": 693
+        "car": "35556",
+        "titolo": "Sostegno dello sviluppo di competenze specialistiche delle PMI",
+        "esl_mld": 0.027,
+        "n": 992
+      },
+      {
+        "car": "24576",
+        "titolo": "AVVISO PUBBLICO PER L’ASSEGNAZIONE DI VOUCHER AZIENDALI A CATALOGO PER INTERVENTI DI FORMA",
+        "esl_mld": 0.026,
+        "n": 5208
+      },
+      {
+        "car": "1666",
+        "titolo": "FORMAZIONE - AIUTI DE MINIMIS destinati alle imprese operanti nel territorio della Regione",
+        "esl_mld": 0.024,
+        "n": 6600
+      },
+      {
+        "car": "28237",
+        "titolo": "DE MINIMIS FSE+ (a 1.a.6 - c 1.c.1 – d 1.d.1 – d 1.d.2) Fondi statali/regionali",
+        "esl_mld": 0.022,
+        "n": 3672
+      },
+      {
+        "car": "32500",
+        "titolo": "PR VENETO FSE+ 2021-2027 - DGR 221-25 - FORMAZIONE CONTINUA",
+        "esl_mld": 0.022,
+        "n": 2496
+      },
+      {
+        "car": "10426",
+        "titolo": "POR FSE 2014-2020 - Asse 1 Occupabilità - Per un'Impresa organizzata e consapevole. Strume",
+        "esl_mld": 0.017,
+        "n": 2308
       }
     ],
     "BROADBAND": [
       {
         "car": "22938",
         "titolo": "Piano “Italia a 1 Giga”",
-        "esl_mld": 3.455,
-        "n": 22
+        "esl_mld": 4.168,
+        "n": 29
       },
       {
         "car": "2324",
@@ -530,70 +803,36 @@
         "titolo": "Banda Larga - Piano Isole Minori",
         "esl_mld": 0.048,
         "n": 2
-      }
-    ],
-    "EMPLOYMENT": [
-      {
-        "car": "203",
-        "titolo": "Nuova Sabatini - Finanziamenti per l'acquisto di nuovi macchinari, impianti e attrezzature",
-        "esl_mld": 4.472,
-        "n": 266791
       },
       {
-        "car": "6047",
-        "titolo": "Incentivo Occupazione Mezzogiorno",
-        "esl_mld": 0.477,
-        "n": 118663
+        "car": "12968",
+        "titolo": "“Contributo all’attuazione del Progetto Strategico Agenda Digitale per la Banda Ultra Larg",
+        "esl_mld": 0.01,
+        "n": 14
       },
       {
-        "car": "10106",
-        "titolo": "Incentivo Occupazione Sviluppo Sud",
-        "esl_mld": 0.262,
-        "n": 58391
+        "car": "1346",
+        "titolo": "Secondo invito per l'asse 2 \"contesto digitale\" del PO \"investimenti a favore della cresci",
+        "esl_mld": 0.007,
+        "n": 18
       },
       {
-        "car": "807",
-        "titolo": "Incentivo per l'assunzione di lavoratori con almeno cinquant'anni d'età disoccupati da olt",
-        "esl_mld": 0.245,
-        "n": 320477
+        "car": "7148",
+        "titolo": "Sesto invito per l'asse 2 \"Contesto digitale\" del programma operativo \"ICO\" FESR 2014-2020",
+        "esl_mld": 0.006,
+        "n": 11
       },
       {
-        "car": "1563",
-        "titolo": "Incentivo Occupazione SUD",
-        "esl_mld": 0.194,
-        "n": 43703
-      }
-    ],
-    "SECTORAL": [
-      {
-        "car": "3168",
-        "titolo": "Aiuto alle imprese di trasporti marittimi - registro internazionale italiano",
-        "esl_mld": 2.301,
-        "n": 3070
+        "car": "2151",
+        "titolo": "Quinto invito per l'asse 2 \"Contesto digitale\" del programma operativo \"Investimenti a fav",
+        "esl_mld": 0.005,
+        "n": 17
       },
       {
-        "car": "32379",
-        "titolo": "STMicroelectronics – New Silicon Carbide (SiC) Campus with Vertically Integrated Power Mod",
-        "esl_mld": 2.063,
-        "n": 1
-      },
-      {
-        "car": "16293",
-        "titolo": "modifiche al regime d'imposta sul tonnellaggio",
-        "esl_mld": 0.742,
-        "n": 165
-      },
-      {
-        "car": "31957",
-        "titolo": "Regime italiano d'imposta sul tonnellaggio",
-        "esl_mld": 0.498,
-        "n": 31
-      },
-      {
-        "car": "25699",
-        "titolo": "STMicroelectronics – New Silicon Carbide Substrates Plant in Catania",
-        "esl_mld": 0.292,
-        "n": 1
+        "car": "16318",
+        "titolo": "Sottomisura 7.3 Installazione, miglioramento e espansione di infrasturuttre a banda larga ",
+        "esl_mld": 0.003,
+        "n": 4
       }
     ],
     "CULTURE": [
@@ -605,35 +844,65 @@
       },
       {
         "car": "21799",
-        "titolo": "Tax credit per la produzione di opere cinematografiche",
-        "esl_mld": 0.755,
-        "n": 1757
+        "titolo": "Tax credit per la produzione di opere cinematografiche ",
+        "esl_mld": 0.756,
+        "n": 1764
       },
       {
         "car": "21984",
-        "titolo": "Tax Credit per l'attrazione in Italia di investimenti cinematografici e audiovisivi",
+        "titolo": "Tax Credit per l'attrazione in Italia di investimenti cinematografici e audiovisivi ",
         "esl_mld": 0.55,
         "n": 163
       },
       {
         "car": "30671",
         "titolo": "TAX CREDIT PER LA PRODUZIONE DI OPERE AUDIOVISIVE",
-        "esl_mld": 0.322,
-        "n": 174
+        "esl_mld": 0.446,
+        "n": 323
+      },
+      {
+        "car": "30669",
+        "titolo": "TAX CREDIT PER LA PRODUZIONE DI OPERE CINEMATOGRAFICHE",
+        "esl_mld": 0.279,
+        "n": 484
       },
       {
         "car": "21310",
         "titolo": "Credito di imposta a favore della produzione cinematografica_DIM_04.08.2017",
         "esl_mld": 0.273,
         "n": 742
+      },
+      {
+        "car": "24093",
+        "titolo": "Credito di imposta a favore della Produzione Audiovisiva D.M. 15.03.2018 ",
+        "esl_mld": 0.268,
+        "n": 231
+      },
+      {
+        "car": "31046",
+        "titolo": "Tax credit per l'attrazione di investimenti esteri per opere cinematografiche e audiovisiv",
+        "esl_mld": 0.266,
+        "n": 86
+      },
+      {
+        "car": "25348",
+        "titolo": "Tax Credit per il potenziamento dell'offerta cinematografica ",
+        "esl_mld": 0.223,
+        "n": 1921
+      },
+      {
+        "car": "21812",
+        "titolo": "Contributo selettivo alla produzione di opere cinematografiche  e audiovisive ",
+        "esl_mld": 0.19,
+        "n": 951
       }
     ],
     "DISASTER": [
       {
         "car": "6371",
         "titolo": "Commissario ricostruzione sisma 2016 - Interventi a favore delle zone colpite dal sisma 20",
-        "esl_mld": 0.845,
-        "n": 4658
+        "esl_mld": 0.897,
+        "n": 4874
       },
       {
         "car": "22328",
@@ -657,7 +926,99 @@
         "car": "20655",
         "titolo": "Ristoro settore fiere, congressi, logistica - trasporto - allestimento",
         "esl_mld": 0.174,
-        "n": 143
+        "n": 144
+      },
+      {
+        "car": "29773",
+        "titolo": "Contributo a fondo perduto per l’indennizzo dei danni materiali diretti e della perdita di",
+        "esl_mld": 0.112,
+        "n": 264
+      },
+      {
+        "car": "1750",
+        "titolo": "SISMA 2012  -  Proroga della durata del regime di aiuto SA 35413 (2012/NN)",
+        "esl_mld": 0.103,
+        "n": 380
+      },
+      {
+        "car": "28679",
+        "titolo": "Risarcimento danni alluvione 2023",
+        "esl_mld": 0.077,
+        "n": 550
+      },
+      {
+        "car": "22315",
+        "titolo": "Istituzione di un fondo per la compensazione dei danni subiti dal settore aereo (vettori)",
+        "esl_mld": 0.076,
+        "n": 3
+      },
+      {
+        "car": "16526",
+        "titolo": "Compensazione dei danni patiti come conseguenza diretta dell'evento eccezionale conseguent",
+        "esl_mld": 0.073,
+        "n": 1
+      }
+    ],
+    "EMPLOYMENT": [
+      {
+        "car": "6047",
+        "titolo": "Incentivo Occupazione Mezzogiorno",
+        "esl_mld": 0.477,
+        "n": 118663
+      },
+      {
+        "car": "807",
+        "titolo": "Incentivo per l'assunzione di lavoratori con almeno cinquant'anni d'età disoccupati da olt",
+        "esl_mld": 0.386,
+        "n": 383840
+      },
+      {
+        "car": "33074",
+        "titolo": "AUTOIMPIEGO CENTRO NORD E RESTO AL SUD 2.0",
+        "esl_mld": 0.268,
+        "n": 8001
+      },
+      {
+        "car": "10106",
+        "titolo": "Incentivo Occupazione Sviluppo Sud",
+        "esl_mld": 0.262,
+        "n": 58391
+      },
+      {
+        "car": "1563",
+        "titolo": "Incentivo Occupazione SUD",
+        "esl_mld": 0.194,
+        "n": 43703
+      },
+      {
+        "car": "12728",
+        "titolo": "IncentivO Lavoro (IO Lavoro)",
+        "esl_mld": 0.157,
+        "n": 39825
+      },
+      {
+        "car": "6048",
+        "titolo": "Incentivo NEET",
+        "esl_mld": 0.15,
+        "n": 70409
+      },
+      {
+        "car": "32078",
+        "titolo": "Regime di aiuti a sostegno dell'occupazione di determinati lavoratori in Italia e nel Mezz",
+        "esl_mld": 0.134,
+        "n": 14121
+      },
+      {
+        "car": "32289",
+        "titolo": "Regime di aiuti a sost. dell'occup. donne oper. in prof. o sett.disp.rità gen. o prive di ",
+        "esl_mld": 0.133,
+        "n": 17022
+      },
+      {
+        "car": "804",
+        "titolo": "Incentivi alle assunzioni dei lavoratori con disabilità",
+        "esl_mld": 0.116,
+        "n": 4047
       }
     ],
     "SIEG": [
@@ -670,14 +1031,20 @@
       {
         "car": "19825",
         "titolo": "Programma \"Sicuro, verde e sociale\"",
-        "esl_mld": 0.257,
-        "n": 99
+        "esl_mld": 0.258,
+        "n": 100
       },
       {
         "car": "2352",
         "titolo": "FVG - D.P.REG. 0208/2016",
-        "esl_mld": 0.157,
-        "n": 184
+        "esl_mld": 0.167,
+        "n": 190
+      },
+      {
+        "car": "20301",
+        "titolo": "PAT - SIEG - Edilizia abitativa pubblica - Convenzione con ITEA",
+        "esl_mld": 0.159,
+        "n": 32
       },
       {
         "car": "15915",
@@ -686,25 +1053,37 @@
         "n": 15
       },
       {
-        "car": "20301",
-        "titolo": "PAT - SIEG - Edilizia abitativa pubblica - Convenzione con ITEA",
-        "esl_mld": 0.14,
-        "n": 31
+        "car": "21111",
+        "titolo": "Programma sicuro verde sociale: riqualificazione dell'edilizia residenziale pubblica",
+        "esl_mld": 0.113,
+        "n": 54
+      },
+      {
+        "car": "12977",
+        "titolo": "Attuazione Interventi per la riduzione del disagio abitativo a cura delle ARCA",
+        "esl_mld": 0.104,
+        "n": 38
+      },
+      {
+        "car": "22490",
+        "titolo": "Sicuro, verde e Sociale: Riqualificazione dell'Edilizia Residenziale Pubblica",
+        "esl_mld": 0.083,
+        "n": 56
+      },
+      {
+        "car": "2675",
+        "titolo": "FVG - D.P.REG. 210/2017",
+        "esl_mld": 0.067,
+        "n": 125
+      },
+      {
+        "car": "2322",
+        "titolo": "Approvazione del programma annuale di attuazione per il 2015 del PRERP 2014-2016 approvato",
+        "esl_mld": 0.064,
+        "n": 142
       }
     ],
     "SPORT_LEISURE": [
-      {
-        "car": "28250",
-        "titolo": "Finanziamento agevolato per la realizzazione di investimenti per l’innovazione digitale e/",
-        "esl_mld": 0.363,
-        "n": 2702
-      },
-      {
-        "car": "1836",
-        "titolo": "Finanziamenti agevolati per la patrimonializzazione delle PMI esportatrici",
-        "esl_mld": 0.174,
-        "n": 3646
-      },
       {
         "car": "10331",
         "titolo": "6 \"Sviluppo delle aziende agricole e delle imprese\"",
@@ -720,40 +1099,112 @@
       {
         "car": "29617",
         "titolo": "Fondo Impianti Risalita a fune e innevamento artificiale",
-        "esl_mld": 0.088,
-        "n": 30
+        "esl_mld": 0.093,
+        "n": 32
+      },
+      {
+        "car": "16176",
+        "titolo": "Criteri per la concessione di contributi per investimenti per la costruzione e l'ammoderna",
+        "esl_mld": 0.081,
+        "n": 104
+      },
+      {
+        "car": "16866",
+        "titolo": "CRITERI E  MODALITA’ DI APPLICAZIONE DELLA DISCIPLINA AIUTI DI STATO PER I CONTRIBUTI NEL ",
+        "esl_mld": 0.066,
+        "n": 182
+      },
+      {
+        "car": "5966",
+        "titolo": "Criteri per la concessione di contributi per investimenti per la costruzione e l'ammoderna",
+        "esl_mld": 0.046,
+        "n": 59
+      },
+      {
+        "car": "2620",
+        "titolo": "Criteri per la concessione di contributi per investimenti per la costruzione e ammodername",
+        "esl_mld": 0.045,
+        "n": 70
+      },
+      {
+        "car": "32231",
+        "titolo": "INTERVENTI REGIONALI A SOSTEGNO DELLE INFRASTRUTTURE SPORTIVE NEI COMPLESSI FUNIVIARI DI I",
+        "esl_mld": 0.043,
+        "n": 17
+      },
+      {
+        "car": "37185",
+        "titolo": "INTERVENTI REGIONALI A SOSTEGNO DELLE INFRASTRUTTURE SPORTIVE NEI COMPLESSI FUNIVIARI DI I",
+        "esl_mld": 0.039,
+        "n": 48
+      },
+      {
+        "car": "30614",
+        "titolo": "criteri per la concessione di contributi per investimenti per la costruzione e l'ammoderna",
+        "esl_mld": 0.024,
+        "n": 16
       }
     ],
     "RISK_FINANCE": [
       {
         "car": "16372",
         "titolo": "Incentivi fiscali all'investimento in start up innovative",
-        "esl_mld": 0.218,
-        "n": 21727
+        "esl_mld": 0.244,
+        "n": 24410
       },
       {
         "car": "1834",
         "titolo": "misure concernenti la partecipazione di imprese italiane a società miste all'estero - cont",
-        "esl_mld": 0.067,
-        "n": 122
+        "esl_mld": 0.076,
+        "n": 135
+      },
+      {
+        "car": "2621",
+        "titolo": "Fondo fare Venture",
+        "esl_mld": 0.035,
+        "n": 83
       },
       {
         "car": "19015",
         "titolo": "Fondo di rotazione \"Anticrisi attività produttive\" per la concessione di finanziamenti age",
         "esl_mld": 0.017,
-        "n": 997
+        "n": 1925
       },
       {
-        "car": "922",
-        "titolo": "Fondo Nazionale Innovazione",
-        "esl_mld": 0.008,
-        "n": 38
+        "car": "36492",
+        "titolo": "LAZIO VENTURE 2 - DGR 880/2023 - PR FESR Lazio 2021-2027 - Approvazione Schede Prodotto  “",
+        "esl_mld": 0.004,
+        "n": 5
       },
       {
         "car": "16539",
         "titolo": "Liguria L.R. n. 34/2016 - Fondo Strategico Regionale. Misura interventi volti al rafforzam",
         "esl_mld": 0.003,
         "n": 106
+      },
+      {
+        "car": "29631",
+        "titolo": "Legge provinciale 19 gennaio 2012, n. 4 - Criteri di attuazione",
+        "esl_mld": 0.003,
+        "n": 1279
+      },
+      {
+        "car": "25504",
+        "titolo": "POR Calabria 2014/2020 –Az. 3.6.1 Fondo regionale di venture capital - FoVeC",
+        "esl_mld": 0.002,
+        "n": 7
+      },
+      {
+        "car": "2775",
+        "titolo": "Bando per il rafforzamento fondi rishi dei Confidi della provincia di Bari.",
+        "esl_mld": 0.001,
+        "n": 123
+      },
+      {
+        "car": "11194",
+        "titolo": "AVVISO PUBBLICO PER LA PRESENTAZIONE DELLE DOMANDE DI CONTRIBUTO DI CUI L.R. 20/2003 ART.2",
+        "esl_mld": 0.001,
+        "n": 985
       }
     ],
     "RESCUE": [
@@ -773,7 +1224,7 @@
         "car": "17205",
         "titolo": "Fondo per la salvaguardia dei livelli occupazionali e la prosecuzione dell'attività d'impr",
         "esl_mld": 0.013,
-        "n": 3
+        "n": 5
       },
       {
         "car": "21137",
@@ -786,6 +1237,36 @@
         "titolo": "Aiuto al salvataggio Aerdorica spa",
         "esl_mld": 0.007,
         "n": 1
+      },
+      {
+        "car": "12607",
+        "titolo": "Contributi alle imprese della provincia di Cosenza per contrastare le difficoltà finanziar",
+        "esl_mld": 0.002,
+        "n": 1328
+      },
+      {
+        "car": "36482",
+        "titolo": "INCENTIVI ALL’ESODO VOLONTARIO DEGLI AUTOTRASPORTATORI MONOVEICOLARI",
+        "esl_mld": 0.001,
+        "n": 91
+      },
+      {
+        "car": "7191",
+        "titolo": "Azzeramento d'aliquota IRAP per le nuove iniziative produttive che attuano progetti di ril",
+        "esl_mld": 0.001,
+        "n": 263
+      },
+      {
+        "car": "19540",
+        "titolo": "AGEVOLAZIONI TARI 2021 UTENZE NON DOMESTICHE",
+        "esl_mld": 0.001,
+        "n": 973
+      },
+      {
+        "car": "31418",
+        "titolo": "“Interventi in favore di parchi tematici, ...” – ai sensi dell’art. 26 del D.L. 22.3.2021,",
+        "esl_mld": 0.001,
+        "n": 9
       }
     ]
   }

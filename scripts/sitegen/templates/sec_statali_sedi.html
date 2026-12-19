@@ -1,0 +1,14 @@
+<section class="sec chap c-controllate" id="statali-sedi">
+  <div class="txt">
+    <h2><it>Dove hanno sede le partecipate pubbliche</it><en>Where State holdings are based</en></h2>
+    <p>
+      <it>{{ statali["reg"][0]["name"] }} ({{ mld(statali["reg"][0]["esl"]) }}) e {{ statali["reg"][1]["name"] }} ({{ mld(statali["reg"][1]["esl"]) }}) raccolgono {{ statali["the"]("il", statali["reg_share"]) }} di questi aiuti. È l’effetto della sede: le grandi partecipate sono a Roma, come Enel, Eni, Leonardo, Poste e FS, o in Lombardia, come Open Fiber, STMicroelectronics e Snam.</it>
+      <en>{{ statali["reg"][0]["name"] }} ({{ mld(statali["reg"][0]["esl"]) }}) and {{ statali["reg"][1]["name"] }} ({{ mld(statali["reg"][1]["esl"]) }}) collect {{ pct(statali["reg_share"]) }} of this aid. This reflects where the companies are based: the large State holdings are in Rome, such as Enel, Eni, Leonardo, Poste and FS, or in Lombardy, such as Open Fiber, STMicroelectronics and Snam.</en>
+    </p>
+    <p>
+      <it>Ogni società è contata in una sola regione, di solito quella della sede. La regione non dice dove l’aiuto viene speso o investito: gran parte di quello a STMicroelectronics è registrata in Sicilia.</it>
+      <en>Each company is counted in one region only, usually that of its registered office. The region does not show where the aid is spent or invested: most of STMicroelectronics’ aid is recorded in Sicily.</en>
+    </p>
+  </div>
+  <div class="figs">{{ statali_regions() }}</div>
+</section>

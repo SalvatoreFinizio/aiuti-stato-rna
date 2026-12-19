@@ -1,0 +1,18 @@
+<section class="sec chap c-innovazione" id="iv-settori">
+  <div class="txt">
+    <h2><it>Lo scarto tra i settori</it><en>The gap between sectors</en></h2>
+    <p>
+      <it>In alto i settori che brevettano più di quanto ricevono: <strong>{{ inn["low"](inn["best"][0]) }}</strong>, con {{ inn["il"](inn["best"][0]["ps"]) }} dei brevetti e {{ inn["il"](inn["best"][0]["as"]) }} degli aiuti abbinati, poi <strong>{{ inn["low"](inn["best"][1]) }}</strong>, con {{ inn["il"](inn["best"][1]["ps"]) }} e {{ inn["il"](inn["best"][1]["as"]) }}.</it>
+      <en>At the top, the sectors that patent more than they receive: <strong>{{ inn["low"](inn["best"][0]) }}</strong>, with {{ pct(inn["best"][0]["ps"], 1) }} of patents and {{ pct(inn["best"][0]["as"], 1) }} of matched aid, then <strong>{{ inn["low"](inn["best"][1]) }}</strong>, with {{ pct(inn["best"][1]["ps"], 1) }} and {{ pct(inn["best"][1]["as"], 1) }}.</en>
+    </p>
+    <p>
+      <it>In basso quelli che ricevono più di quanto brevettano. Il caso più netto è {{ inn["low"](inn["worst"]) }}, con {{ inn["il"](inn["worst"]["as"]) }} degli aiuti e {{ inn["il"](inn["worst"]["ps"]) }} dei brevetti. Seguono {{ inn["next_worst"] }}. Commercio, ristorazione e costruzioni sono settori di microimprese, che brevettano di rado.</it>
+      <en>At the bottom, those that receive more than they patent. The clearest case is {{ inn["low"](inn["worst"]) }}, with {{ pct(inn["worst"]["as"], 1) }} of aid and {{ pct(inn["worst"]["ps"], 1) }} of patents. Next come {{ inn["next_worst"] }}. Trade, restaurants and construction are sectors of micro-firms, which seldom patent.</en>
+    </p>
+    <p class="note">
+      <it>Sugli aiuti all’energia pesa il biometano del PNRR, {{ mld(D.bio) }} in tutto il registro, che a giudicare dagli importi includono l’intera tariffa di 15 anni.</it>
+      <en>Recovery Plan biomethane weighs on aid to energy: {{ mld(D.bio) }} in the whole register, which the amounts indicate was booked with its full <span style="white-space:nowrap">15-year</span> tariff.</en>
+    </p>
+  </div>
+  <div class="figs">{{ inn_gap() }}</div>
+</section>

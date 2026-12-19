@@ -8,14 +8,20 @@
   {
     "car": "16978",
     "titolo": "Garanzia Italia",
-    "esl_mld": 42.0689,
-    "n": 6433
+    "esl_mld": 42.069,
+    "n": 6435
+  },
+  {
+    "car": "24991",
+    "titolo": "Sviluppo del biometano, secondo criteri per promuovere l’economia circolare (PNNR M2C2 Investimento 1.4)",
+    "esl_mld": 40.7095,
+    "n": 543
   },
   {
     "car": "18730",
     "titolo": "COVID-19: Fondo di garanzia PMI - Modifica SA.56966, SA.57625, SA.59655",
-    "esl_mld": 37.1758,
-    "n": 219000
+    "esl_mld": 37.1781,
+    "n": 219039
   },
   {
     "car": "24682",
@@ -39,25 +45,25 @@
     "car": "24646",
     "titolo": "TCF: Garanzie sui prestiti per PMI e piccole imprese a media capitalizzazione",
     "esl_mld": 19.5314,
-    "n": 54190
-  },
-  {
-    "car": "20177",
-    "titolo": "Misure fiscali automatiche e sovvenzioni a fondo perduto a sostegno alle imprese e all'economia (come modificato da C(2022) 171 final su SA 101076)",
-    "esl_mld": 14.9867,
-    "n": 4784696
+    "n": 54193
   },
   {
     "car": "12527",
     "titolo": "Mercato della capacità",
-    "esl_mld": 14.1897,
-    "n": 157
+    "esl_mld": 16.8392,
+    "n": 206
+  },
+  {
+    "car": "20177",
+    "titolo": "Misure fiscali automatiche e sovvenzioni a fondo perduto a sostegno alle imprese e all'economia (come modificato da C(2022) 171 final su SA 101076)",
+    "esl_mld": 14.9898,
+    "n": 4785751
   },
   {
     "car": "19754",
-    "titolo": "esenzioni fiscali e crediti d'imposta adottati a seguito della crisi economica causata dall'epidemia di COVID-19 [con modifiche derivanti dalla decisione SA. 62668 e dalla decisione C(2022) 171 final ",
-    "esl_mld": 11.2583,
-    "n": 3186072
+    "titolo": "esenzioni fiscali e crediti d'imposta adottati a seguito della crisi economica causata dall'epidemia di COVID-19 [con modifiche derivanti dalla decisione SA. 62668 e dalla decisione C(2022) 171 final su SA 101076)",
+    "esl_mld": 11.2917,
+    "n": 3193881
   },
   {
     "car": "2172",
@@ -74,8 +80,26 @@
   {
     "car": "29698",
     "titolo": "Credito d'imposta per investimenti nel Mezzogiorno e nelle ZES- art.1,c.98, legge 208/2015 modificato da art. 1, c. 265 legge 197/2022, e art. 5, c. 2, DL 91/2017  modificato da art. 1 c.267, 197/2022",
-    "esl_mld": 5.6273,
-    "n": 139596
+    "esl_mld": 5.7844,
+    "n": 145715
+  },
+  {
+    "car": "28040",
+    "titolo": "Fondo di garanzia per le piccole e medie imprese",
+    "esl_mld": 5.6355,
+    "n": 655548
+  },
+  {
+    "car": "9587",
+    "titolo": "Incentivazione dell'energia elettrica prodotta dagli impianti eolici on shore, solari fotovoltaici, idroelettrici e a gas residuati dei processi di depurazione",
+    "esl_mld": 5.1602,
+    "n": 2605
+  },
+  {
+    "car": "5711",
+    "titolo": "Decreto 2 marzo 2018: Promozione dell’uso del biometano e degli altri biocarburanti avanzati nel settore dei trasporti (GU n.65 del 19/3/2018)",
+    "esl_mld": 5.1029,
+    "n": 165
   },
   {
     "car": "23404",
@@ -85,9 +109,9 @@
   },
   {
     "car": "24418",
-    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (1° luglio - 31 dicembre 2022) - Art. 1 commi 161 - 168 L. 178/2020",
+    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (1° luglio - 31 dicembre 2022) - Art. 1 commi 161 - 168 L. 178/2020 ",
     "esl_mld": 5.0562,
-    "n": 674911
+    "n": 674912
   },
   {
     "car": "23546",
@@ -96,34 +120,34 @@
     "n": 13555
   },
   {
-    "car": "5711",
-    "titolo": "Decreto 2 marzo 2018: Promozione dell’uso del biometano e degli altri biocarburanti avanzati nel settore dei trasporti (GU n.65 del 19/3/2018)",
-    "esl_mld": 4.948,
-    "n": 160
-  },
-  {
-    "car": "9587",
-    "titolo": "Incentivazione dell'energia elettrica prodotta dagli impianti eolici on shore, solari fotovoltaici, idroelettrici e a gas residuati dei processi di depurazione",
-    "esl_mld": 4.7389,
-    "n": 2393
-  },
-  {
     "car": "203",
     "titolo": "Nuova Sabatini - Finanziamenti per l'acquisto di nuovi macchinari, impianti e attrezzature da parte delle piccole e medie imprese - Versione modificata da Codice CE SA.47180",
-    "esl_mld": 4.4722,
-    "n": 266791
+    "esl_mld": 4.9183,
+    "n": 295989
   },
   {
-    "car": "28040",
-    "titolo": "Fondo di garanzia per le piccole e medie imprese",
-    "esl_mld": 4.0564,
-    "n": 496934
+    "car": "22938",
+    "titolo": "Piano “Italia a 1 Giga”",
+    "esl_mld": 4.1679,
+    "n": 29
+  },
+  {
+    "car": "33108",
+    "titolo": "Agevolazioni a favore delle imprese a forte consumo di energia elettrica",
+    "esl_mld": 4.1532,
+    "n": 10808
   },
   {
     "car": "21788",
-    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (art. 27 D.L. 104/2020)",
-    "esl_mld": 4.0286,
-    "n": 680697
+    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (art. 27 D.L. 104/2020)\t\t\t\t\t\t\t\t\t",
+    "esl_mld": 4.0291,
+    "n": 680703
+  },
+  {
+    "car": "884",
+    "titolo": "Regolamento per i fondi interprofessionali per la formazione continua per la concessioni di aiuti di stato esentati ai sensi del regolamento CE n.651/2014 e in regime de minimis ai sensi del regolamento CE n.1407/2013",
+    "esl_mld": 3.9141,
+    "n": 776865
   },
   {
     "car": "526",
@@ -132,22 +156,16 @@
     "n": 398378
   },
   {
-    "car": "884",
-    "titolo": "Regolamento per i fondi interprofessionali per la formazione continua per la concessioni di aiuti di stato esentati ai sensi del regolamento CE n.651/2014 e in regime de minimis ai sensi del regolamen",
-    "esl_mld": 3.5158,
-    "n": 706438
-  },
-  {
-    "car": "22938",
-    "titolo": "Piano “Italia a 1 Giga”",
-    "esl_mld": 3.4554,
-    "n": 22
-  },
-  {
     "car": "33167",
-    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (1° luglio - 31 dicembre 2022) - Art. 1 commi 161 - 168 L. 178/2020",
-    "esl_mld": 3.4471,
-    "n": 333803
+    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (1° luglio - 31 dicembre 2022) - Art. 1 commi 161 - 168 L. 178/2020 ",
+    "esl_mld": 3.4692,
+    "n": 345130
+  },
+  {
+    "car": "16348",
+    "titolo": "Credito d'imposta formazione 4.0",
+    "esl_mld": 3.3031,
+    "n": 116033
   },
   {
     "car": "19795",
@@ -156,28 +174,16 @@
     "n": 90010
   },
   {
-    "car": "16348",
-    "titolo": "Credito d'imposta formazione 4.0",
-    "esl_mld": 3.1953,
-    "n": 112063
-  },
-  {
     "car": "16617",
     "titolo": "Fondo di garanzia per le piccole e medie imprese",
     "esl_mld": 3.195,
     "n": 394288
   },
   {
-    "car": "24991",
-    "titolo": "Sviluppo del biometano, secondo criteri per promuovere l’economia circolare (PNNR M2C2 Investimento 1.4)",
-    "esl_mld": 3.0751,
-    "n": 49
-  },
-  {
     "car": "2123",
     "titolo": "DM 23 GIUGNO 2016 - REGIME DI INCENTIVAZIONE DELL'ENERGIA ELETTRICA PRODOTTA DA FONTI RINNOVABILI DIVERSE DAL SOLARE FOTOVOLTAICO",
-    "esl_mld": 3.0502,
-    "n": 2800
+    "esl_mld": 3.063,
+    "n": 2829
   },
   {
     "car": "20624",
@@ -187,15 +193,27 @@
   },
   {
     "car": "8152",
-    "titolo": "Credito d'imposta per acquisizione beni strumentali nuovi per strutture produttive zone assist. Regioni art.107 par 3 lett a) e zone assist. Molise e Abruzzo lett. c) TFUE. Carta aiuti 2014-2020 - 626",
-    "esl_mld": 2.6612,
-    "n": 66016
+    "titolo": "Credito d'imposta per acquisizione beni strumentali nuovi per strutture produttive zone assist. Regioni art.107 par 3 lett a) e zone assist. Molise e Abruzzo lett. c) TFUE. Carta aiuti 2014-2020 - 6264 final 16/9/2014 modif.C(2016) 5938 final 23/9/2016",
+    "esl_mld": 2.6749,
+    "n": 66429
   },
   {
     "car": "22076",
     "titolo": "Esonero dal versamento dei contributi previdenziali per nuove assunzioni/trasformazioni a tempo indeterminato nel biennio 2021 - 2022 (art. 1 commi 10 - 15 L. 178/2020)",
-    "esl_mld": 2.4946,
-    "n": 418515
+    "esl_mld": 2.6361,
+    "n": 462011
+  },
+  {
+    "car": "32040",
+    "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, convertito dalla legge 6 agosto 2008, n. 133 (adeguamento STEP)",
+    "esl_mld": 2.6258,
+    "n": 409
+  },
+  {
+    "car": "27647",
+    "titolo": "Esonero dal versamento dei contributi previdenziali per l'assunzione di giovani lavoratori  ( art. 1 comma 10-15 L. 178/2020 - art. 1 comma 297 L. 197/2022)",
+    "esl_mld": 2.4253,
+    "n": 323254
   },
   {
     "car": "3168",
@@ -216,22 +234,16 @@
     "n": 1
   },
   {
-    "car": "33108",
-    "titolo": "Agevolazioni a favore delle imprese a forte consumo di energia elettrica",
-    "esl_mld": 2.041,
-    "n": 5251
+    "car": "35957",
+    "titolo": "MACSE - Meccanismo di approvvigionamento a  termine di nuova capacità stoccaggio elettrico",
+    "esl_mld": 1.9371,
+    "n": 9
   },
   {
     "car": "16100",
-    "titolo": "Deduzione forfettaria per lavoro dipendente nelle regioini Abruzzo, Basilicata, Calabria, Campania, Molise, Puglia Sardegna e Sicilia",
+    "titolo": "Deduzione forfettaria per lavoro dipendente nelle regioini Abruzzo, Basilicata, Calabria, Campania, Molise, Puglia Sardegna e Sicilia    ",
     "esl_mld": 1.6858,
     "n": 158847
-  },
-  {
-    "car": "27647",
-    "titolo": "Esonero dal versamento dei contributi previdenziali per l'assunzione di giovani lavoratori  ( art. 1 comma 10-15 L. 178/2020 - art. 1 comma 297 L. 197/2022)",
-    "esl_mld": 1.6168,
-    "n": 230199
   },
   {
     "car": "17496",
@@ -241,25 +253,49 @@
   },
   {
     "car": "28867",
-    "titolo": "TCTF- Garanzie sui prestiti per PMI e piccole imprese a media capitalizzazione",
+    "titolo": " TCTF- Garanzie sui prestiti per PMI e piccole imprese a media capitalizzazione",
     "esl_mld": 1.5323,
     "n": 5797
   },
   {
+    "car": "27402",
+    "titolo": "Contratti di sviluppo agroindustriali - 2023",
+    "esl_mld": 1.4695,
+    "n": 258
+  },
+  {
+    "car": "28991",
+    "titolo": "Incentivazione per la condivisione dell'energia elettrica da fonti rinnovabili e misura PNRR - M2C2 - Investimento 1.2 per Comunità Energetiche Rinnovabili e gruppi di autoconsumatori ",
+    "esl_mld": 1.4066,
+    "n": 23344
+  },
+  {
+    "car": "37044",
+    "titolo": "Credito d'imposta per investimenti nella ZES unica",
+    "esl_mld": 1.3779,
+    "n": 3618
+  },
+  {
+    "car": "33428",
+    "titolo": "Agevolazione contributiva per l’occupazione in aree svantaggiate in favore di microimprese e di piccole e medie imprese. Decontribuzione Sud PMI. Aiuto de minimis. Articolo 1, commi 406 - 412, della legge 30 dicembre 2024, n. 207.",
+    "esl_mld": 1.3373,
+    "n": 260460
+  },
+  {
+    "car": "36018",
+    "titolo": "Silicon Box - Progetto Vulcan",
+    "esl_mld": 1.3225,
+    "n": 1
+  },
+  {
     "car": "22766",
-    "titolo": "Intervento del fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell'ambito di accordi sottoscritti dal Ministero dello sviluppo economico con le regioni e le al",
+    "titolo": "Intervento del fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell'ambito di accordi sottoscritti dal Ministero dello sviluppo economico con le regioni e le altre amministrazioni pubbliche ",
     "esl_mld": 1.2579,
     "n": 966
   },
   {
-    "car": "32040",
-    "titolo": "Contratti di sviluppo di cui all'articolo 43 del decreto-legge 25 giugno 2008, n.112, convertito dalla legge 6 agosto 2008, n. 133 (adeguamento STEP)",
-    "esl_mld": 1.2444,
-    "n": 222
-  },
-  {
     "car": "21965",
-    "titolo": "Aiuti alle imprese di determinati settori per compensare l’incremento dei prezzi dell’energia elettrica derivante dall’integrazione dei costi delle emissioni di gas serra in applicazione dell’EU ETS (",
+    "titolo": "Aiuti alle imprese di determinati settori per compensare l’incremento dei prezzi dell’energia elettrica derivante dall’integrazione dei costi delle emissioni di gas serra in applicazione dell’EU ETS (c.d. «aiuti per i costi indiretti delle emissioni»)",
     "esl_mld": 1.1647,
     "n": 1377
   },
@@ -276,12 +312,6 @@
     "n": 259992
   },
   {
-    "car": "27402",
-    "titolo": "Contratti di sviluppo agroindustriali - 2023",
-    "esl_mld": 1.1024,
-    "n": 198
-  },
-  {
     "car": "23224",
     "titolo": "Piano “Italia 5G”",
     "esl_mld": 1.0708,
@@ -290,8 +320,14 @@
   {
     "car": "7468",
     "titolo": "Incentivazione dell'energia prodotta da impianti a biogas da reflui e materie derivanti dalle aziende agricole realizzatrici",
-    "esl_mld": 1.0131,
-    "n": 319
+    "esl_mld": 1.0501,
+    "n": 329
+  },
+  {
+    "car": "30500",
+    "titolo": "Incentivazione per la produzione di energia elettrica da sistemi agrivoltaici di natura sperimentale e misura PNRR - M2C2 I.1.1 Sviluppo Agro-voltaico",
+    "esl_mld": 1.0152,
+    "n": 777
   },
   {
     "car": "21778",
@@ -308,14 +344,20 @@
   {
     "car": "21337",
     "titolo": "Regime quadro nazionale sugli aiuti di Stato – COVID 19 (Artt. 54 - 61 del DL Rilancio come modificato dall'art. 62 del DL 104/2020)",
-    "esl_mld": 0.9268,
-    "n": 165649
+    "esl_mld": 0.9276,
+    "n": 165891
   },
   {
     "car": "6371",
     "titolo": "Commissario ricostruzione sisma 2016 - Interventi a favore delle zone colpite dal sisma 2016",
-    "esl_mld": 0.8455,
-    "n": 4659
+    "esl_mld": 0.8967,
+    "n": 4875
+  },
+  {
+    "car": "16549",
+    "titolo": "[Titolo II - capo 1, 2, 3, 4, 5, 6] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a finalità regionale ",
+    "esl_mld": 0.8539,
+    "n": 5560
   },
   {
     "car": "4131",
@@ -331,21 +373,21 @@
   },
   {
     "car": "13138",
-    "titolo": "credito di imposta per gli investimenti nelle Zone  economiche speciali",
-    "esl_mld": 0.7739,
-    "n": 2904
+    "titolo": "credito di imposta per gli investimenti nelle Zone  economiche speciali ",
+    "esl_mld": 0.8009,
+    "n": 3048
   },
   {
     "car": "21799",
-    "titolo": "Tax credit per la produzione di opere cinematografiche",
-    "esl_mld": 0.7547,
-    "n": 1757
+    "titolo": "Tax credit per la produzione di opere cinematografiche ",
+    "esl_mld": 0.7562,
+    "n": 1764
   },
   {
-    "car": "16549",
-    "titolo": "[Titolo II - capo 1, 2, 3, 4, 5, 6] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a finalità regionale",
-    "esl_mld": 0.7534,
-    "n": 4964
+    "car": "28250",
+    "titolo": "Finanziamento agevolato per la realizzazione di investimenti per l’innovazione digitale e/o per la  transizione ecologica",
+    "esl_mld": 0.7544,
+    "n": 5183
   },
   {
     "car": "525",
@@ -361,31 +403,31 @@
   },
   {
     "car": "18857",
-    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (art. 27 D.L. 104/2020)",
+    "titolo": "Agevolazione contributiva per l'occupazione in  aree  svantaggiate  - Decontribuzione Sud (art. 27 D.L. 104/2020)\t\t\t\t\t\t\t\t\t",
     "esl_mld": 0.7218,
     "n": 273176
   },
   {
+    "car": "2033",
+    "titolo": "[Titolo II - capo 1, 2, 3, 4, 5, 6] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a finalità regionale ",
+    "esl_mld": 0.6881,
+    "n": 5134
+  },
+  {
     "car": "18945",
-    "titolo": "Esonero parziale dal versamento dei contributi previdenziali in favore dei lavoratori autonomi e dei liberi professionisti iscritti alle gestioni INPS e alle casse previdenziali professionali autonome",
+    "titolo": "Esonero parziale dal versamento dei contributi previdenziali in favore dei lavoratori autonomi e dei liberi professionisti iscritti alle gestioni INPS e alle casse previdenziali professionali autonome.  (art. 1 commi 20 - 22 bis L. 178/2020)",
     "esl_mld": 0.6862,
     "n": 252442
   },
   {
-    "car": "2033",
-    "titolo": "[Titolo II - capo 1, 2, 3, 4, 5, 6] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a finalità regionale",
-    "esl_mld": 0.6697,
-    "n": 5133
-  },
-  {
     "car": "22328",
-    "titolo": "Decreto di attuazione delle misure di ristoro previste per i gestori aeroportuali e per i prestatori di servizi aeroportuali di assistenza a terra (fondo di cui alla legge 30 dicembre 2020, n. 178, ar",
+    "titolo": "Decreto di attuazione delle misure di ristoro previste per i gestori aeroportuali e per i prestatori di servizi aeroportuali di assistenza a terra (fondo di cui alla legge 30 dicembre 2020, n. 178, art. 1, commi 714 – 719)",
     "esl_mld": 0.6251,
     "n": 99
   },
   {
     "car": "4452",
-    "titolo": "Disposizioni per la concessione delle agevolazioni finanziarie, a norma degli articoli 60,61, 62 e 63 di cui al Titolo III, Capo IX \"Misure per la ricerca scientifica e tecnologica\" del DL 22/06/12, n",
+    "titolo": "Disposizioni per la concessione delle agevolazioni finanziarie, a norma degli articoli 60,61, 62 e 63 di cui al Titolo III, Capo IX \"Misure per la ricerca scientifica e tecnologica\" del DL 22/06/12, n.83, convertito, con modificazioni, da L.7/08/12 n.134",
     "esl_mld": 0.6222,
     "n": 2195
   },
@@ -409,15 +451,21 @@
   },
   {
     "car": "18852",
-    "titolo": "Esonero dal versamento dei contributi previdenziali per  aziende  che  non richiedono trattamenti di cassa integrazione (art. 3 D.L. 104/2020)",
+    "titolo": "Esonero dal versamento dei contributi previdenziali per  aziende  che  non richiedono trattamenti di cassa integrazione (art. 3 D.L. 104/2020)\t\t\t\t\t\t\t\t\t",
     "esl_mld": 0.6044,
     "n": 143378
   },
   {
     "car": "21984",
-    "titolo": "Tax Credit per l'attrazione in Italia di investimenti cinematografici e audiovisivi",
+    "titolo": "Tax Credit per l'attrazione in Italia di investimenti cinematografici e audiovisivi ",
     "esl_mld": 0.5499,
     "n": 163
+  },
+  {
+    "car": "35629",
+    "titolo": "Aiuto alle imprese di trasporti marittimi - registro internazionale italiano",
+    "esl_mld": 0.5384,
+    "n": 624
   },
   {
     "car": "24499",
@@ -450,16 +498,28 @@
     "n": 28644
   },
   {
-    "car": "16781",
-    "titolo": "FCS - Accordi SNSI e Calcolo ad alte prestazioni",
-    "esl_mld": 0.4604,
-    "n": 407
+    "car": "16554",
+    "titolo": "[Titolo V] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a favore di investimenti in Ricerca, Sviluppo e Innovazione ",
+    "esl_mld": 0.4676,
+    "n": 637
   },
   {
-    "car": "16554",
-    "titolo": "[Titolo V] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a favore di investimenti in Ricerca, Sviluppo e Innovazione",
-    "esl_mld": 0.4578,
-    "n": 629
+    "car": "36848",
+    "titolo": "Credito d'imposta imprese autotrasporto per ristoro acquisto gasolio",
+    "esl_mld": 0.4659,
+    "n": 31061
+  },
+  {
+    "car": "24953",
+    "titolo": "Credito d’imposta per le attività di ricerca e sviluppo nelle aree del Mezzogiorno",
+    "esl_mld": 0.4639,
+    "n": 8644
+  },
+  {
+    "car": "16781",
+    "titolo": "FCS - Accordi SNSI e Calcolo ad alte prestazioni",
+    "esl_mld": 0.4619,
+    "n": 410
   },
   {
     "car": "16287",
@@ -486,28 +546,40 @@
     "n": 4169
   },
   {
+    "car": "30671",
+    "titolo": "TAX CREDIT PER LA PRODUZIONE DI OPERE AUDIOVISIVE",
+    "esl_mld": 0.4463,
+    "n": 323
+  },
+  {
     "car": "17348",
     "titolo": "FORNITURA DI SERVIZI DI CONNETTIVITÀ INTERNET A BANDA ULTRALARGA PRESSO SEDI SCOLASTICHE SUL TERRITORIO ITALIANO",
     "esl_mld": 0.437,
     "n": 15
   },
   {
-    "car": "24953",
-    "titolo": "Credito d’imposta per le attività di ricerca e sviluppo nelle aree del Mezzogiorno",
-    "esl_mld": 0.4248,
-    "n": 8061
+    "car": "31699",
+    "titolo": "Fondo per il sostegno alla transizione industriale (2025)",
+    "esl_mld": 0.4087,
+    "n": 220
   },
   {
     "car": "23029",
     "titolo": "Avviso per la concessione di finanziamenti destinati alla realizzazione o ammodernamento di infrastrutture tecnologiche di innovazione",
-    "esl_mld": 0.4017,
-    "n": 408
+    "esl_mld": 0.402,
+    "n": 414
   },
   {
     "car": "22941",
     "titolo": "SA.57496 (2021/N) – Italy – Broadband vouchers for SMEs",
     "esl_mld": 0.3898,
-    "n": 367088
+    "n": 367094
+  },
+  {
+    "car": "807",
+    "titolo": "Incentivo per l'assunzione di lavoratori con almeno cinquant'anni d'età disoccupati da oltre dodici mesi e di donne di qualsiasi età, prive di impiego regolarmente retribuito da almeno ventiquattro mesi ovvero prive di impiego regolarmente retribuito da a",
+    "esl_mld": 0.386,
+    "n": 383840
   },
   {
     "car": "20522",
@@ -516,10 +588,10 @@
     "n": 305
   },
   {
-    "car": "28250",
-    "titolo": "Finanziamento agevolato per la realizzazione di investimenti per l’innovazione digitale e/o per la  transizione ecologica",
-    "esl_mld": 0.3632,
-    "n": 2702
+    "car": "35626",
+    "titolo": "RRF - CISAF: Regime di aiuti a sostegno degli investimenti volti a garantire una sufficiente capacità di produzione nel settore delle tecnologie pulite",
+    "esl_mld": 0.365,
+    "n": 8
   },
   {
     "car": "25916",
@@ -547,9 +619,15 @@
   },
   {
     "car": "15870",
-    "titolo": "Rafforzamento patrimoniale delle imprese di medie dimensioni",
+    "titolo": "Rafforzamento patrimoniale delle imprese di medie dimensioni ",
     "esl_mld": 0.3452,
     "n": 1286
+  },
+  {
+    "car": "32353",
+    "titolo": "Investimenti sostenibili 4.0 (PN RIC 2021-2027)",
+    "esl_mld": 0.3436,
+    "n": 340
   },
   {
     "car": "16466",
@@ -564,10 +642,10 @@
     "n": 86570
   },
   {
-    "car": "30671",
-    "titolo": "TAX CREDIT PER LA PRODUZIONE DI OPERE AUDIOVISIVE",
-    "esl_mld": 0.3218,
-    "n": 174
+    "car": "25835",
+    "titolo": "Aiuti ai centri di trasferimento tecnologico",
+    "esl_mld": 0.3256,
+    "n": 32728
   },
   {
     "car": "22617",
@@ -582,16 +660,16 @@
     "n": 43781
   },
   {
-    "car": "30500",
-    "titolo": "Incentivazione per la produzione di energia elettrica da sistemi agrivoltaici di natura sperimentale e misura PNRR - M2C2 I.1.1 Sviluppo Agro-voltaico",
-    "esl_mld": 0.3015,
-    "n": 320
-  },
-  {
     "car": "25650",
     "titolo": "4:2:5 FONDO ROTATIVO IMPRESE (FRI) PER IL SOSTEGNO ALLE IMPRESE E GLI INVESTIMENTI DI SVILUPPO",
     "esl_mld": 0.2977,
     "n": 376
+  },
+  {
+    "car": "29760",
+    "titolo": "Realizzazione di impianti fotovoltaici da installare su edifici a uso produttivo nei settori agricolo, zootecnico e agroindustriale, da finanziare nell’ambito del PNRR, Missione 2, componente 1, investimento ",
+    "esl_mld": 0.2976,
+    "n": 2134
   },
   {
     "car": "27380",
@@ -600,20 +678,20 @@
     "n": 242
   },
   {
-    "car": "25835",
-    "titolo": "Aiuti ai centri di trasferimento tecnologico",
-    "esl_mld": 0.2956,
-    "n": 30063
-  },
-  {
     "car": "25699",
     "titolo": "STMicroelectronics – New Silicon Carbide Substrates Plant in Catania",
     "esl_mld": 0.2925,
     "n": 1
   },
   {
+    "car": "30669",
+    "titolo": "TAX CREDIT PER LA PRODUZIONE DI OPERE CINEMATOGRAFICHE",
+    "esl_mld": 0.2786,
+    "n": 484
+  },
+  {
     "car": "30710",
-    "titolo": "Intervento del fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell'ambito di accordi sottoscritti dal Ministero dello sviluppo economico con le regioni e le al",
+    "titolo": "Intervento del fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell'ambito di accordi sottoscritti dal Ministero dello sviluppo economico con le regioni e le altre amministrazioni pubbliche",
     "esl_mld": 0.278,
     "n": 308
   },
@@ -633,13 +711,31 @@
     "car": "22078",
     "titolo": "Esonero dal versamento dei contributi previdenziali per assunzioni di donne lavoratrici nel biennio 2021 - 2022  (art. 1 commi 16 - 19 L. 178/2020)",
     "esl_mld": 0.2721,
-    "n": 101251
+    "n": 101292
+  },
+  {
+    "car": "33074",
+    "titolo": "AUTOIMPIEGO CENTRO NORD E RESTO AL SUD 2.0",
+    "esl_mld": 0.2697,
+    "n": 4143
+  },
+  {
+    "car": "20975",
+    "titolo": "Credito di imposta per le attività di ricerca e sviluppo nelle aree del Mezzogiorno e nelle regioni colpite dagli eventi sismici degli anni 2016 e 2017",
+    "esl_mld": 0.268,
+    "n": 4537
   },
   {
     "car": "24093",
-    "titolo": "Credito di imposta a favore della Produzione Audiovisiva D.M. 15.03.2018",
+    "titolo": "Credito di imposta a favore della Produzione Audiovisiva D.M. 15.03.2018 ",
     "esl_mld": 0.268,
     "n": 231
+  },
+  {
+    "car": "31046",
+    "titolo": "Tax credit per l'attrazione di investimenti esteri per opere cinematografiche e audiovisive in Italia",
+    "esl_mld": 0.266,
+    "n": 86
   },
   {
     "car": "10106",
@@ -648,20 +744,26 @@
     "n": 58391
   },
   {
-    "car": "20975",
-    "titolo": "Credito di imposta per le attività di ricerca e sviluppo nelle aree del Mezzogiorno e nelle regioni colpite dagli eventi sismici degli anni 2016 e 2017",
-    "esl_mld": 0.2609,
-    "n": 4449
-  },
-  {
     "car": "19825",
     "titolo": "Programma \"Sicuro, verde e sociale\"",
-    "esl_mld": 0.2575,
-    "n": 99
+    "esl_mld": 0.2576,
+    "n": 100
+  },
+  {
+    "car": "28131",
+    "titolo": "Avviso Pubblico ISI 2023",
+    "esl_mld": 0.2571,
+    "n": 3686
+  },
+  {
+    "car": "16916",
+    "titolo": "Incentivi fiscali per investimenti in start up e PMI innovative",
+    "esl_mld": 0.2543,
+    "n": 27620
   },
   {
     "car": "532",
-    "titolo": "FCS Grandi Progetti \"industria sostenibile\" - Intervento del Fondo per la crescita sostenibile in favore di grandi progetti di ricerca e sviluppo nell’ambito di specifiche tematiche rilevanti per l’«i",
+    "titolo": "FCS Grandi Progetti \"industria sostenibile\" - Intervento del Fondo per la crescita sostenibile in favore di grandi progetti di ricerca e sviluppo nell’ambito di specifiche tematiche rilevanti per l’«industria sostenibile»",
     "esl_mld": 0.2518,
     "n": 239
   },
@@ -672,40 +774,22 @@
     "n": 57126
   },
   {
-    "car": "28131",
-    "titolo": "Avviso Pubblico ISI 2023",
-    "esl_mld": 0.2516,
-    "n": 3599
-  },
-  {
     "car": "16079",
     "titolo": "regime speciale per i lavoratori impatriati",
     "esl_mld": 0.2462,
     "n": 11639
   },
   {
-    "car": "807",
-    "titolo": "Incentivo per l'assunzione di lavoratori con almeno cinquant'anni d'età disoccupati da oltre dodici mesi e di donne di qualsiasi età, prive di impiego regolarmente retribuito da almeno ventiquattro me",
-    "esl_mld": 0.2448,
-    "n": 320477
-  },
-  {
-    "car": "32353",
-    "titolo": "Investimenti sostenibili 4.0 (PN RIC 2021-2027)",
-    "esl_mld": 0.2387,
-    "n": 226
+    "car": "16372",
+    "titolo": "Incentivi fiscali all'investimento in start up innovative",
+    "esl_mld": 0.2436,
+    "n": 24410
   },
   {
     "car": "23788",
     "titolo": "Benefici previsti nell’ambito dell’Investimento 3.1 “Sviluppo di sistemi di teleriscaldamento”, Missione 2, Componente 3, del PNRR",
-    "esl_mld": 0.2385,
-    "n": 52
-  },
-  {
-    "car": "28991",
-    "titolo": "Incentivazione per la condivisione dell'energia elettrica da fonti rinnovabili e misura PNRR - M2C2 - Investimento 1.2 per Comunità Energetiche Rinnovabili e gruppi di autoconsumatori",
-    "esl_mld": 0.2371,
-    "n": 2729
+    "esl_mld": 0.2389,
+    "n": 53
   },
   {
     "car": "19508",
@@ -720,20 +804,14 @@
     "n": 116198
   },
   {
-    "car": "16916",
-    "titolo": "Incentivi fiscali per investimenti in start up e PMI innovative",
-    "esl_mld": 0.2268,
-    "n": 25703
-  },
-  {
     "car": "16172",
     "titolo": "FCS - Accordi 24/05/2017 - Modifica SA.42139",
-    "esl_mld": 0.2257,
-    "n": 139
+    "esl_mld": 0.2258,
+    "n": 141
   },
   {
     "car": "25348",
-    "titolo": "Tax Credit per il potenziamento dell'offerta cinematografica",
+    "titolo": "Tax Credit per il potenziamento dell'offerta cinematografica ",
     "esl_mld": 0.2228,
     "n": 1921
   },
@@ -756,12 +834,6 @@
     "n": 39962
   },
   {
-    "car": "16372",
-    "titolo": "Incentivi fiscali all'investimento in start up innovative",
-    "esl_mld": 0.2182,
-    "n": 21727
-  },
-  {
     "car": "26416",
     "titolo": "Sostegno alle imprese esportatrici con approvvigionamenti da Ucraina e/o Federazione Russa e/o Bielorussia",
     "esl_mld": 0.2169,
@@ -782,12 +854,18 @@
   {
     "car": "24246",
     "titolo": "Programma unitario di intervento - interventi per le aree del terremoto del 2009 e 2016.",
-    "esl_mld": 0.2138,
-    "n": 1122
+    "esl_mld": 0.214,
+    "n": 1123
+  },
+  {
+    "car": "37115",
+    "titolo": "CamGraPhIC - Progetto fotonica al grafene",
+    "esl_mld": 0.211,
+    "n": 1
   },
   {
     "car": "530",
-    "titolo": "FCS R&S nell'ambito di Accordi di Programma - Intervento del Fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell''ambito di accordi sottoscritti dal Ministero ",
+    "titolo": "FCS R&S nell'ambito di Accordi di Programma - Intervento del Fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell''ambito di accordi sottoscritti dal Ministero dello sviluppo",
     "esl_mld": 0.2101,
     "n": 67
   },
@@ -799,7 +877,7 @@
   },
   {
     "car": "23341",
-    "titolo": "PNRR M2C1 - Investimento 1.2 - Linea di intervento C - Realizzazione di nuovi impianti per il riciclo dei rifiuti plastici",
+    "titolo": "PNRR M2C1 - Investimento 1.2 - Linea di intervento C - Realizzazione di nuovi impianti per il riciclo dei rifiuti plastici ",
     "esl_mld": 0.2067,
     "n": 57
   },
@@ -817,7 +895,7 @@
   },
   {
     "car": "27236",
-    "titolo": "Sostegno di iniziative imprenditoriali realizzate nei Comuni assegnatari di risorse per l’attuazione di Progetti Misura 2, Investimento 2.1: “Attrattività dei borghi storici”, Linea B - NextGeneration",
+    "titolo": "Sostegno di iniziative imprenditoriali realizzate nei Comuni assegnatari di risorse per l’attuazione di Progetti Misura 2, Investimento 2.1: “Attrattività dei borghi storici”, Linea B - NextGenerationEU",
     "esl_mld": 0.1966,
     "n": 2894
   },
@@ -834,8 +912,14 @@
     "n": 43703
   },
   {
+    "car": "27654",
+    "titolo": "Esonero dal versamento dei contributi previdenziali per assunzioni di donne lavoratrici  dal 1 luglio 2022 ( art. 1 , commi 16-19 L.178/2020 -art. 1 comma 298 L.197/2022)",
+    "esl_mld": 0.1934,
+    "n": 71842
+  },
+  {
     "car": "21812",
-    "titolo": "Contributo selettivo alla produzione di opere cinematografiche  e audiovisive",
+    "titolo": "Contributo selettivo alla produzione di opere cinematografiche  e audiovisive ",
     "esl_mld": 0.1903,
     "n": 951
   },
@@ -852,10 +936,10 @@
     "n": 161
   },
   {
-    "car": "27654",
-    "titolo": "Esonero dal versamento dei contributi previdenziali per assunzioni di donne lavoratrici  dal 1 luglio 2022 ( art. 1 , commi 16-19 L.178/2020 -art. 1 comma 298 L.197/2022)",
-    "esl_mld": 0.1816,
-    "n": 63220
+    "car": "32032",
+    "titolo": "Incentivi per il sostegno per l’autoproduzione di energia da fonti rinnovabili nelle PMI - FER",
+    "esl_mld": 0.182,
+    "n": 3884
   },
   {
     "car": "2774",
@@ -864,16 +948,22 @@
     "n": 19
   },
   {
-    "car": "1945",
-    "titolo": "misure di incentivazione del trasporto ferroviario intermodale e/o trasbordato (c.d. Ferrobonus)",
-    "esl_mld": 0.1776,
-    "n": 632
+    "car": "30273",
+    "titolo": "PR PUGLIA FESR 2021 2027 - Avviso \"Programmi Integrati di Agevolazione\" (PIA)",
+    "esl_mld": 0.1793,
+    "n": 44
   },
   {
     "car": "28178",
-    "titolo": "Avviso pubblico per la presentazione di Proposte di intervento per la creazione e il rafforzamento di \"ecosistemi dell'innovazione\", costruzione di \"leader territoriali di RS\" – PNRR M4C2 - Investimen",
-    "esl_mld": 0.1769,
-    "n": 1583
+    "titolo": "Avviso pubblico per la presentazione di Proposte di intervento per la creazione e il rafforzamento di \"ecosistemi dell'innovazione\", costruzione di \"leader territoriali di R&S\" – PNRR M4C2 - Investimento 1.5 - NextGenerationEU",
+    "esl_mld": 0.1783,
+    "n": 1603
+  },
+  {
+    "car": "1945",
+    "titolo": "misure di incentivazione del trasporto ferroviario intermodale e/o trasbordato (c.d. Ferrobonus) ",
+    "esl_mld": 0.1776,
+    "n": 632
   },
   {
     "car": "29282",
@@ -884,8 +974,8 @@
   {
     "car": "20655",
     "titolo": "Ristoro settore fiere, congressi, logistica - trasporto - allestimento",
-    "esl_mld": 0.1742,
-    "n": 143
+    "esl_mld": 0.1744,
+    "n": 144
   },
   {
     "car": "1836",
@@ -894,10 +984,28 @@
     "n": 3646
   },
   {
+    "car": "2352",
+    "titolo": "FVG - D.P.REG. 0208/2016",
+    "esl_mld": 0.1669,
+    "n": 190
+  },
+  {
+    "car": "23915",
+    "titolo": "FVG - Concessione di aiuti nell'ambito del regime ombrello regionale a favore dei settori agricolo, forestale e ittico",
+    "esl_mld": 0.1636,
+    "n": 397
+  },
+  {
     "car": "10966",
     "titolo": "Voucher per consulenza in innovazione",
     "esl_mld": 0.1631,
     "n": 6112
+  },
+  {
+    "car": "31389",
+    "titolo": "Avviso pubblico ISI 2024",
+    "esl_mld": 0.1626,
+    "n": 2878
   },
   {
     "car": "24603",
@@ -912,28 +1020,16 @@
     "n": 44139
   },
   {
-    "car": "30669",
-    "titolo": "TAX CREDIT PER LA PRODUZIONE DI OPERE CINEMATOGRAFICHE",
-    "esl_mld": 0.1603,
-    "n": 235
+    "car": "20301",
+    "titolo": "PAT - SIEG - Edilizia abitativa pubblica - Convenzione con ITEA",
+    "esl_mld": 0.1594,
+    "n": 32
   },
   {
     "car": "25342",
     "titolo": "Avviso pubblico ISI 2022",
-    "esl_mld": 0.158,
-    "n": 2386
-  },
-  {
-    "car": "23915",
-    "titolo": "FVG - Concessione di aiuti nell'ambito del regime ombrello regionale a favore dei settori agricolo, forestale e ittico",
-    "esl_mld": 0.1573,
-    "n": 385
-  },
-  {
-    "car": "2352",
-    "titolo": "FVG - D.P.REG. 0208/2016",
-    "esl_mld": 0.1569,
-    "n": 184
+    "esl_mld": 0.1586,
+    "n": 2394
   },
   {
     "car": "12728",
@@ -942,22 +1038,34 @@
     "n": 39825
   },
   {
-    "car": "1609",
-    "titolo": "Avviso pubblico ISI 2016, Incentivi alle imprese per la realizzazione di interventi in materia di salute e sicurezza sul lavoro, in attuazione dell’articolo 11, comma 5, del decreto legislativo 9 apri",
-    "esl_mld": 0.1563,
-    "n": 1962
-  },
-  {
     "car": "29815",
     "titolo": "MISURA COLLABORA&INNOVA",
-    "esl_mld": 0.156,
-    "n": 395
+    "esl_mld": 0.1566,
+    "n": 397
+  },
+  {
+    "car": "1609",
+    "titolo": "Avviso pubblico ISI 2016, Incentivi alle imprese per la realizzazione di interventi in materia di salute e sicurezza sul lavoro, in attuazione dell’articolo 11, comma 5, del decreto legislativo 9 aprile 2008, n.81",
+    "esl_mld": 0.1563,
+    "n": 1962
   },
   {
     "car": "22636",
     "titolo": "COVID-19: Direct grants to SMEs engaging in international activities and operations for the digital and green transitions",
     "esl_mld": 0.1521,
     "n": 1755
+  },
+  {
+    "car": "32226",
+    "titolo": "FCS STEP - PN RIC 2021-27",
+    "esl_mld": 0.1515,
+    "n": 302
+  },
+  {
+    "car": "33574",
+    "titolo": "Sostegno a iniziative per il rafforzamento delle filiere strategiche, per la messa in rete di forme di aggregazione tra i soggetti della ricerca e per lo sviluppo competenze per la specializzazione intelligente, la transizione industriale e l’imprend",
+    "esl_mld": 0.1509,
+    "n": 811
   },
   {
     "car": "6048",
@@ -973,7 +1081,7 @@
   },
   {
     "car": "2173",
-    "titolo": "PO FESR 2014/2020 Az. 1.1.5 Sostegno all'avanzamento tecnologico delle imprese attraverso il finanziamento di linee pilota e azioni di validazione precoce dei prodotti e di dimostrazione su larga scal",
+    "titolo": "PO FESR 2014/2020 Az. 1.1.5 Sostegno all'avanzamento tecnologico delle imprese attraverso il finanziamento di linee pilota e azioni di validazione precoce dei prodotti e di dimostrazione su larga scala ",
     "esl_mld": 0.1491,
     "n": 395
   },
@@ -990,16 +1098,16 @@
     "n": 29704
   },
   {
-    "car": "29760",
-    "titolo": "Realizzazione di impianti fotovoltaici da installare su edifici a uso produttivo nei settori agricolo, zootecnico e agroindustriale, da finanziare nell’ambito del PNRR, Missione 2, componente 1, inves",
-    "esl_mld": 0.1451,
-    "n": 1049
+    "car": "30156",
+    "titolo": "Resto al Sud",
+    "esl_mld": 0.1456,
+    "n": 2278
   },
   {
-    "car": "31699",
-    "titolo": "Fondo per il sostegno alla transizione industriale (2025)",
-    "esl_mld": 0.1448,
-    "n": 77
+    "car": "35075",
+    "titolo": "AIUTI PER LO SVILUPPO E LA FABBRICAZIONE DI TECNOLOGIE CRITICHE - STEP II EDIZIONE",
+    "esl_mld": 0.1434,
+    "n": 75
   },
   {
     "car": "19840",
@@ -1010,32 +1118,44 @@
   {
     "car": "16420",
     "titolo": "Credito d’imposta Investimenti beni strumentali/Sisma Centro-Italia",
-    "esl_mld": 0.1404,
-    "n": 2924
+    "esl_mld": 0.143,
+    "n": 3024
   },
   {
-    "car": "20301",
-    "titolo": "PAT - SIEG - Edilizia abitativa pubblica - Convenzione con ITEA",
-    "esl_mld": 0.1402,
-    "n": 31
+    "car": "28897",
+    "titolo": "NIT0 - Nuove imprese a tasso zero",
+    "esl_mld": 0.1411,
+    "n": 918
+  },
+  {
+    "car": "29617",
+    "titolo": "Fondo Impianti Risalita a fune e innevamento artificiale",
+    "esl_mld": 0.1384,
+    "n": 40
   },
   {
     "car": "18982",
-    "titolo": "Misure a sostegno delle imprese attive nei settori agricolo e forestale, nei settori della pesca e acquacoltura e nelle attività connesse ai settori agricolo e forestale, ai settori della pesca e acqu",
-    "esl_mld": 0.1343,
-    "n": 16774
+    "titolo": "Misure a sostegno delle imprese di agricoltura, foreste, pesca e acquacoltura in relazione all'emergenza da Covid 19",
+    "esl_mld": 0.1353,
+    "n": 16779
   },
   {
     "car": "32078",
-    "titolo": "Regime di aiuti a sostegno dell'occupazione di determinati lavoratori in Italia e nel Mezzogiorno (Bonus Giovani e Bonus Donne Mezzogiorno) art.22 -23 del Decreto Legge n.60 del 07/05/2024, conv con s",
+    "titolo": "Regime di aiuti a sostegno dell'occupazione di determinati lavoratori in Italia e nel Mezzogiorno (Bonus Giovani e Bonus Donne Mezzogiorno) art.22 -23 del Decreto Legge n.60 del 07/05/2024, conv con s.m.i. dalla Legge 04 luglio 2024 n.95",
     "esl_mld": 0.1336,
-    "n": 14120
+    "n": 14121
   },
   {
-    "car": "31046",
-    "titolo": "Tax credit per l'attrazione di investimenti esteri per opere cinematografiche e audiovisive in Italia",
-    "esl_mld": 0.1321,
-    "n": 51
+    "car": "32289",
+    "titolo": "Regime di aiuti a sost. dell'occup. donne oper. in prof. o sett.disp.rità gen. o prive di impi retrib da min. 24 mesi, ovun. res. Art.23 , comma 2, del DL n.60 del 07/05/2024 (Dcr att. art.2 commi 1 e 3) conv. con mod con L.n.95 del 04/07/2024",
+    "esl_mld": 0.1326,
+    "n": 17022
+  },
+  {
+    "car": "27964",
+    "titolo": "Scoperta imprenditoriale",
+    "esl_mld": 0.1326,
+    "n": 318
   },
   {
     "car": "21357",
@@ -1057,31 +1177,31 @@
   },
   {
     "car": "24111",
-    "titolo": "Tax credit produttori esecutivi di opere audiovisive culturali non aventi la nazionalità italiana, DM 15 marzo 2018",
+    "titolo": "Tax credit produttori esecutivi di opere audiovisive culturali non aventi la nazionalità italiana, DM 15 marzo 2018 ",
     "esl_mld": 0.1299,
     "n": 86
   },
   {
-    "car": "27964",
-    "titolo": "Scoperta imprenditoriale",
-    "esl_mld": 0.1291,
-    "n": 312
-  },
-  {
     "car": "28141",
-    "titolo": "Avviso pubblico per il potenziamento di strutture di ricerca e creazione di “campioni nazionali” di R&S su alcune Key Enabling Technologies da finanziare nell’ambito del PNRR, M4C2 - Investimento 1.4 ",
+    "titolo": "Avviso pubblico per il potenziamento di strutture di ricerca e creazione di “campioni nazionali” di R&S su alcune Key Enabling Technologies da finanziare nell’ambito del PNRR, M4C2 - Investimento 1.4 finanziato dall’Unione europea – NextGenerationEU",
     "esl_mld": 0.1288,
     "n": 626
   },
   {
     "car": "22321",
     "titolo": "Avviso pubblico ISI 2021",
-    "esl_mld": 0.1287,
-    "n": 1880
+    "esl_mld": 0.1288,
+    "n": 1882
+  },
+  {
+    "car": "28428",
+    "titolo": "PAT - Aiuti alle imprese L.P. n. 6/99 – ID Misura CE SA.40795",
+    "esl_mld": 0.1285,
+    "n": 3643
   },
   {
     "car": "2190",
-    "titolo": "PO FESR 2014/2020 - Azione 3.5.1_01 - Aiuti alle imprese in fase di avviamento - Bando a sportello in esenzione",
+    "titolo": "PO FESR 2014/2020 - Azione 3.5.1_01 - Aiuti alle imprese in fase di avviamento - Bando a sportello in esenzione ",
     "esl_mld": 0.1284,
     "n": 252
   },
@@ -1092,14 +1212,8 @@
     "n": 856
   },
   {
-    "car": "32289",
-    "titolo": "Regime di aiuti a sost. dell'occup. donne oper. in prof. o sett.disp.rità gen. o prive di impi retrib da min. 24 mesi, ovun. res. Art.23 , comma 2, del DL n.60 del 07/05/2024 (Dcr att. art.2 commi 1 e",
-    "esl_mld": 0.1273,
-    "n": 16212
-  },
-  {
     "car": "25481",
-    "titolo": "Investimento 3.3: Capacity building per gli operatori della cultura per gestire la transizione digitale e verdeSub-Investimento 3.3.2: – Sostegno ai settori culturali e creativi per l’innovazione e la",
+    "titolo": "Investimento 3.3: Capacity building per gli operatori della cultura per gestire la transizione digitale e verdeSub-Investimento 3.3.2: – Sostegno ai settori culturali e creativi per l’innovazione e la transizione digitale (Azione A II)",
     "esl_mld": 0.1269,
     "n": 2219
   },
@@ -1111,27 +1225,39 @@
   },
   {
     "car": "531",
-    "titolo": "FCS Grandi Progetti \"Agenda Digitale\" - Intervento del Fondo per la crescita sostenibile in favore di grandi progetti di ricerca e sviluppo nel settore delle tecnologie dell'informazione e comunicazio",
+    "titolo": "FCS Grandi Progetti \"Agenda Digitale\" - Intervento del Fondo per la crescita sostenibile in favore di grandi progetti di ricerca e sviluppo nel settore delle tecnologie dell'informazione e comunicazione elettroniche e per l'attuazione dell'Agenda digitale",
     "esl_mld": 0.1216,
     "n": 109
   },
   {
-    "car": "28428",
-    "titolo": "PAT - Aiuti alle imprese L.P. n. 6/99 – ID Misura CE SA.40795",
-    "esl_mld": 0.1209,
-    "n": 3617
+    "car": "20540",
+    "titolo": "Misure in materia di sviluppo di vaccini e farmaci",
+    "esl_mld": 0.1204,
+    "n": 204
   },
   {
-    "car": "30156",
-    "titolo": "Resto al Sud",
-    "esl_mld": 0.1201,
-    "n": 1888
+    "car": "30267",
+    "titolo": "PR PUGLIA FESR 2021 2027 - Avviso \"Contratti di Programma (CdP)\"",
+    "esl_mld": 0.1194,
+    "n": 39
   },
   {
-    "car": "32032",
-    "titolo": "Incentivi per il sostegno per l’autoproduzione di energia da fonti rinnovabili nelle PMI - FER",
-    "esl_mld": 0.1184,
-    "n": 2502
+    "car": "28896",
+    "titolo": "Fondo impresa femminile",
+    "esl_mld": 0.1194,
+    "n": 1510
+  },
+  {
+    "car": "16373",
+    "titolo": "Credito d'imposta in favore degli esercenti impianti di distribuzione di carburante su commissioni addebitate per pagamenti elettronici ricevuti ",
+    "esl_mld": 0.1186,
+    "n": 25514
+  },
+  {
+    "car": "528",
+    "titolo": "Legge 181/1989 - Interventi di riqualificazione destinati alle aree di crisi industriale ai sensi della Legge 181/89 - Versione modificata dal Codice CE SA.55754",
+    "esl_mld": 0.1174,
+    "n": 116
   },
   {
     "car": "2084",
@@ -1141,7 +1267,7 @@
   },
   {
     "car": "4828",
-    "titolo": "Avviso pubblico ISI 2017, Incentivi alle imprese per la realizzazione di interventi in materia di salute e sicurezza sul lavoro, in attuazione dell’articolo 11, comma 5, del decreto legislativo 9 apri",
+    "titolo": "Avviso pubblico ISI 2017, Incentivi alle imprese per la realizzazione di interventi in materia di salute e sicurezza sul lavoro, in attuazione dell’articolo 11, comma 5, del decreto legislativo 9 aprile 2008, n.81 “Testo Unico sulla salute e sicurezza sul",
     "esl_mld": 0.1161,
     "n": 1655
   },
@@ -1153,9 +1279,9 @@
   },
   {
     "car": "28143",
-    "titolo": "Avviso pubblico per la presentazione di Proposte di intervento per la creazione di “Partenariati estesi alle università, ai centri di ricerca, alle aziende per il finanziamento di progetti di ricerca ",
-    "esl_mld": 0.1135,
-    "n": 687
+    "titolo": "Avviso pubblico per la presentazione di Proposte di intervento per la creazione di “Partenariati estesi alle università, ai centri di ricerca, alle aziende per il finanziamento di progetti di ricerca di base” – PNRR, M4C2 - Investimento 1.3",
+    "esl_mld": 0.1136,
+    "n": 691
   },
   {
     "car": "21111",
@@ -1182,10 +1308,10 @@
     "n": 16
   },
   {
-    "car": "28896",
-    "titolo": "Fondo impresa femminile",
-    "esl_mld": 0.1112,
-    "n": 1391
+    "car": "29773",
+    "titolo": "Contributo a fondo perduto per l’indennizzo dei danni materiali diretti e della perdita di reddito subiti dalle imprese esportatrici dei territori colpiti dagli eventi alluvionali verificatisi in Toscana a partire dal 2 novembre 2023",
+    "esl_mld": 0.1116,
+    "n": 264
   },
   {
     "car": "32985",
@@ -1194,9 +1320,1083 @@
     "n": 1
   },
   {
+    "car": "31047",
+    "titolo": "Contributo selettivo alla produzione di opere cinematografiche  e audiovisive ",
+    "esl_mld": 0.1096,
+    "n": 437
+  },
+  {
     "car": "22614",
     "titolo": "Fondo impresa femminile",
     "esl_mld": 0.1094,
     "n": 1077
+  },
+  {
+    "car": "23340",
+    "titolo": "PNRR M2C1 - Investimento 1.2 - Linea di intervento B - Ammodernamento (anche con ampliamento di impianti esistenti) ",
+    "esl_mld": 0.1089,
+    "n": 58
+  },
+  {
+    "car": "35652",
+    "titolo": "Decreto interministeriale recante Disposizioni applicative in materia di credito d’imposta per le imprese dell’esercizio cinematografico n. 411 del 4 novembre 2025 - Spese di funzionamento ex articolo 18 della Legge Cinema 220/2016",
+    "esl_mld": 0.1085,
+    "n": 1018
+  },
+  {
+    "car": "17046",
+    "titolo": "credito d'imposta su commissioni pagamenti elettronici",
+    "esl_mld": 0.1076,
+    "n": 348722
+  },
+  {
+    "car": "6107",
+    "titolo": "CALL HUB RICERCA E INNOVAZIONE - Call per progetti strategici di ricerca, sviluppo e innovazione volti al potenziamento degli ecosistemi lombardi della ricerca e dell’innovazione quali hub a valenza internazionale",
+    "esl_mld": 0.1075,
+    "n": 203
+  },
+  {
+    "car": "21697",
+    "titolo": "Ecosistemi per l'innovazione al Sud in contesti urbani marginalizzati - Selezione dei progetti da finanziare",
+    "esl_mld": 0.1074,
+    "n": 11
+  },
+  {
+    "car": "23339",
+    "titolo": "PNRR M2C1 - Investimento 1.2 - Linea di intervento A - Ammodernamento (anche con ampliamento di impianti esistenti) e realizzazione di nuovi impianti per il miglioramento della raccolta, della logistica e del riciclo dei rifiuti di apparecchiature elettri",
+    "esl_mld": 0.1064,
+    "n": 51
+  },
+  {
+    "car": "27113",
+    "titolo": "Più Artigianato",
+    "esl_mld": 0.1063,
+    "n": 5149
+  },
+  {
+    "car": "2637",
+    "titolo": "Incentivi alle Imprese del comparto Artigianato e Commercio",
+    "esl_mld": 0.1061,
+    "n": 3911
+  },
+  {
+    "car": "1795",
+    "titolo": "PAT - Aiuti alle imprese L.P. 6/99 in COMPENSAZIONE FISCALE",
+    "esl_mld": 0.1056,
+    "n": 6684
+  },
+  {
+    "car": "21779",
+    "titolo": " Esonero dal versamento dei contributi previdenziali per datori di lavoro che non richiedono trattamenti di cassa integrazione (art. 1 commi 306 - 308 L. 178/2020)",
+    "esl_mld": 0.1055,
+    "n": 32819
+  },
+  {
+    "car": "36262",
+    "titolo": "Bonus Giovani 2026  - Articolo 2 del decreto - legge 30 aprile 2026, n. 62",
+    "esl_mld": 0.1054,
+    "n": 12415
+  },
+  {
+    "car": "10331",
+    "titolo": "6 \"Sviluppo delle aziende agricole e delle imprese\"",
+    "esl_mld": 0.1052,
+    "n": 774
+  },
+  {
+    "car": "18216",
+    "titolo": "INTERVENTI REGIONALI A SOSTEGNO DELLE INFRASTRUTTURE SPORTIVE NEI COMPLESSI FUNIVIARI DI INTERESSE SOVRALOCALE ",
+    "esl_mld": 0.1051,
+    "n": 107
+  },
+  {
+    "car": "9908",
+    "titolo": "Ricerca e innovazione - Approvazione dei criteri di attuazione della LP14/2006",
+    "esl_mld": 0.105,
+    "n": 1685
+  },
+  {
+    "car": "12977",
+    "titolo": "Attuazione Interventi per la riduzione del disagio abitativo a cura delle ARCA",
+    "esl_mld": 0.1037,
+    "n": 38
+  },
+  {
+    "car": "21951",
+    "titolo": "Agevolazioni IRAP per l’incremento e la stabilizzazione dei rapporti di lavoro",
+    "esl_mld": 0.1033,
+    "n": 7158
+  },
+  {
+    "car": "1750",
+    "titolo": "SISMA 2012  -  Proroga della durata del regime di aiuto SA 35413 (2012/NN)",
+    "esl_mld": 0.103,
+    "n": 370
+  },
+  {
+    "car": "24608",
+    "titolo": "Sviluppo della logistica agroalimentare tramite il miglioramento  della capacità logistica dei porti M2C1-I2.1 PNRR",
+    "esl_mld": 0.1009,
+    "n": 12
+  },
+  {
+    "car": "30832",
+    "titolo": "Criteri e modalita' di attuazione del Fondo per l'innovazione in agricoltura.",
+    "esl_mld": 0.1001,
+    "n": 693
+  },
+  {
+    "car": "27625",
+    "titolo": "nuovo regolamento ferrobonus",
+    "esl_mld": 0.0981,
+    "n": 511
+  },
+  {
+    "car": "22613",
+    "titolo": "COVID-19: Fondo per il sostegno delle attività economiche chiuse",
+    "esl_mld": 0.0963,
+    "n": 18619
+  },
+  {
+    "car": "2052",
+    "titolo": "[Titolo V] Regolamento regionale della Puglia per gli aiuti in esenzione (Reg. regionale n. 17 del 30/09/2014-BURP 06/10/2014) - Aiuti a favore di investimenti in Ricerca, Sviluppo e Innovazione ",
+    "esl_mld": 0.0954,
+    "n": 640
+  },
+  {
+    "car": "31942",
+    "titolo": "PR 2021 - 2027 Az. 1.3.1 -Sostegno all’Accoglienza Turistica di Qualità in Calabria",
+    "esl_mld": 0.0953,
+    "n": 152
+  },
+  {
+    "car": "36266",
+    "titolo": "AVVISO PUBBLICO Azione 1.1.1. Sostegno a processi di ricerca, innovazione, sviluppo e trasferimento tecnologico Azione 1.1.2. Sostegno a progetti di ricerca delle imprese che prevedano l’impiego di ricercatori presso le imprese stesse",
+    "esl_mld": 0.0951,
+    "n": 223
+  },
+  {
+    "car": "23720",
+    "titolo": "Incentivi agli investimenti nel settore dell'autotrasporto di merci",
+    "esl_mld": 0.0945,
+    "n": 2677
+  },
+  {
+    "car": "24401",
+    "titolo": "Credito d'imposta per le spese sostenute, negli anni 2021 e 2022, per l'acquisto della carta utilizzata per la stampa delle testate edite, dalle imprese editrici di quotidiani e periodici iscritte al Registro degli Operatori della Comunicazione,",
+    "esl_mld": 0.0942,
+    "n": 396
+  },
+  {
+    "car": "17807",
+    "titolo": "NIT0 - Nuove imprese a tasso zero",
+    "esl_mld": 0.0939,
+    "n": 696
+  },
+  {
+    "car": "6796",
+    "titolo": "Bando Macchinari Innovativi - Intervento Fabbrica intelligente",
+    "esl_mld": 0.0938,
+    "n": 191
+  },
+  {
+    "car": "27116",
+    "titolo": "PIANO DI SVILUPPO DELLE INFRASTRUTTURE PER L'AREOPORTO DI SALERNO - PONTECAGNANO ",
+    "esl_mld": 0.0934,
+    "n": 1
+  },
+  {
+    "car": "29503",
+    "titolo": "FVG–DPReg 25/2023- Regolamento in materia di strumenti di agevolazione dell'accesso al credito delle imprese di cui all’articolo 2, comma 1, lettere a), b), c), d) ed e), della legge regionale 2/2012",
+    "esl_mld": 0.0926,
+    "n": 1807
+  },
+  {
+    "car": "2127",
+    "titolo": "LINEA “ACCORDI PER LA RICERCA E L’INNOVAZIONE”",
+    "esl_mld": 0.0919,
+    "n": 192
+  },
+  {
+    "car": "22190",
+    "titolo": "Avviso pubblico per il sostegno alle MPMI campane nella realizzazione di progetti trasferimento tecnologico e industrializzione",
+    "esl_mld": 0.0915,
+    "n": 307
+  },
+  {
+    "car": "9848",
+    "titolo": "Aiuti a progetti di ricerca e sviluppo nel settore aerospaziale",
+    "esl_mld": 0.0912,
+    "n": 26
+  },
+  {
+    "car": "30901",
+    "titolo": "Credito d'imposta per le spese sostenute, negli anni 2023 e 2024, per l'acquisto della carta utilizzata per la stampa delle testate edite, dalle imprese editrici di quotidiani e periodici iscritte al Registro degli Operatori della Comunicazione",
+    "esl_mld": 0.0903,
+    "n": 436
+  },
+  {
+    "car": "30216",
+    "titolo": "Contratti di filiera",
+    "esl_mld": 0.0899,
+    "n": 95
+  },
+  {
+    "car": "32882",
+    "titolo": "Login Business : digitalizzazione imprese di logistica e di trasporto",
+    "esl_mld": 0.0888,
+    "n": 952
+  },
+  {
+    "car": "16633",
+    "titolo": "Smart&Start - Riordino degli interventi di sostegno alla nascita e allo sviluppo di start-up innovative in tutto il territorio nazionale - Versione modificata dal Codice CE SA.55753",
+    "esl_mld": 0.0886,
+    "n": 411
+  },
+  {
+    "car": "2191",
+    "titolo": "PO FESR 2014/2020 - 3.1.1_02 a - Aiuti in esenzione in favore di piccole e medie imprese con procedura valutativa a sportello",
+    "esl_mld": 0.0879,
+    "n": 145
+  },
+  {
+    "car": "1805",
+    "titolo": "regime di aiuto per sostenere la filiera culturale e creativa e rafforzare la competitività delle micro, piccole e medie imprese, finalizzato allo sviluppo ed al consolidamento del settore produttivo collegato al patrimonio culturale italiano – Asse Prior",
+    "esl_mld": 0.0874,
+    "n": 2104
+  },
+  {
+    "car": "22764",
+    "titolo": "Avviso pubblico per la presentazione di Proposte di intervento per la creazione e il rafforzamento di \"ecosistemi dell'innovazione\", costruzione di \"leader territoriali di R&S\" – PNRR M4C2 - Investimento 1.5 - NextGenerationEU",
+    "esl_mld": 0.0854,
+    "n": 115
+  },
+  {
+    "car": "24984",
+    "titolo": "Regime quadro FVG",
+    "esl_mld": 0.0854,
+    "n": 800
+  },
+  {
+    "car": "27373",
+    "titolo": "Realizzazione di impianti fotovoltaici da installare su edifici a uso produttivo nei settori agricolo, zootecnico e agroindustriale, da finanziare nell’ambito del PNRR, Missione 2, componente 1, investimento ",
+    "esl_mld": 0.0841,
+    "n": 506
+  },
+  {
+    "car": "1583",
+    "titolo": "PSR Sicilia 2014-2020 Misura 6 - Sviluppo delle aziende agricole e delle imprese - Operazione 6.4.a - Supporto alla diversificazione dell'attività agricola verso la creazione e sviluppo di attività extra-agricole",
+    "esl_mld": 0.0837,
+    "n": 461
+  },
+  {
+    "car": "24674",
+    "titolo": "Misura di sostegno alle imprese operanti in Sicilia per la riduzione dell'aumento dei prezzi dell'energia a seguito del conflitto bellico Russia-Ucraina. Bonus energia",
+    "esl_mld": 0.0837,
+    "n": 3231
+  },
+  {
+    "car": "21160",
+    "titolo": "Bando Macchinari Innovativi - Intervento Fabbrica intelligente",
+    "esl_mld": 0.0835,
+    "n": 193
+  },
+  {
+    "car": "30213",
+    "titolo": "Sviluppo della Logistica agroalimentare dei mercati agroalimentari all'ingrosso-Investimento PNRR M2C1 I2.1",
+    "esl_mld": 0.0832,
+    "n": 10
+  },
+  {
+    "car": "36259",
+    "titolo": "Bonus Donne 2026  - Articolo 1 del decreto - legge 30 aprile 2026, n. 62.",
+    "esl_mld": 0.0831,
+    "n": 10303
+  },
+  {
+    "car": "22490",
+    "titolo": "Sicuro, verde e Sociale: Riqualificazione dell'Edilizia Residenziale Pubblica",
+    "esl_mld": 0.0828,
+    "n": 56
+  },
+  {
+    "car": "22845",
+    "titolo": "Avviso pubblico per la presentazione di Proposte di intervento per la creazione di “Partenariati estesi alle università, ai centri di ricerca, alle aziende per il finanziamento di progetti di ricerca di base” – PNRR, M4C2 - Investimento 1.3",
+    "esl_mld": 0.0817,
+    "n": 96
+  },
+  {
+    "car": "16176",
+    "titolo": "Criteri per la concessione di contributi per investimenti per la costruzione e l'ammodernamento degli impianti a fune",
+    "esl_mld": 0.0812,
+    "n": 104
+  },
+  {
+    "car": "30173",
+    "titolo": "Missione 2, Componente 2, Investimento 4.3 (Infrastrutture di ricarica elettrica) del Piano Nazionale di Ripresa e Resilienza TIPO B – Centri Urbani Decreto Ministeriale n. 10 del 12 gennaio 2023",
+    "esl_mld": 0.0803,
+    "n": 90
+  },
+  {
+    "car": "2219",
+    "titolo": "Intervento agevolativo per la brevettazione e la valorizzazione economica dei brevetti a favore di micro piccole e medie imprese ",
+    "esl_mld": 0.08,
+    "n": 1063
+  },
+  {
+    "car": "22525",
+    "titolo": "credito di imposta per le sponsorizzazioni sportive",
+    "esl_mld": 0.0794,
+    "n": 4534
+  },
+  {
+    "car": "36387",
+    "titolo": "PR FESR TOSCANA 2021-2027 - Azione 1.1.4 Ricerca e Sviluppo per le imprese anche in raggruppamento con organismi di ricerca - Bando n. 2 - BANDI 2025",
+    "esl_mld": 0.0789,
+    "n": 768
+  },
+  {
+    "car": "25350",
+    "titolo": "Tax credit per la distribuzione in Italia e all'estero di opere cinematografiche e audiovisive ",
+    "esl_mld": 0.0781,
+    "n": 430
+  },
+  {
+    "car": "28679",
+    "titolo": "Risarcimento danni alluvione 2023",
+    "esl_mld": 0.0771,
+    "n": 550
+  },
+  {
+    "car": "2308",
+    "titolo": "Interventi di sostegno pubblico alle imprese previsti dalla Legge 949/1952 art. 37",
+    "esl_mld": 0.0767,
+    "n": 4586
+  },
+  {
+    "car": "30743",
+    "titolo": "PR PUGLIA FESR 2021 2027 - Avviso \"Pacchetti  Integrati di Agevolazione\" (MiniPIA)",
+    "esl_mld": 0.0765,
+    "n": 279
+  },
+  {
+    "car": "23885",
+    "titolo": "Credito di imposta per il potenziamento dell'offerta cinematografica - DM 15 MARZO 2018 - ",
+    "esl_mld": 0.0764,
+    "n": 7838
+  },
+  {
+    "car": "25619",
+    "titolo": "Sostegno alle imprese campane nella promozione di efficientamento e risparmio energetico",
+    "esl_mld": 0.0763,
+    "n": 172
+  },
+  {
+    "car": "22846",
+    "titolo": "Avviso pubblico per il potenziamento di strutture di ricerca e creazione di “campioni nazionali” di R&S su alcune Key Enabling Technologies da finanziare nell’ambito del PNRR, M4C2 - Investimento 1.4 finanziato dall’Unione europea – NextGenerationEU",
+    "esl_mld": 0.0762,
+    "n": 67
+  },
+  {
+    "car": "13187",
+    "titolo": "Fondo Sicilia",
+    "esl_mld": 0.0761,
+    "n": 15009
+  },
+  {
+    "car": "31939",
+    "titolo": "PR 2021/2027 az. 1.1.1 -Sostegno a progetti di attività di ricerca, sviluppo e innovazione.",
+    "esl_mld": 0.076,
+    "n": 415
+  },
+  {
+    "car": "22315",
+    "titolo": "Istituzione di un fondo per la compensazione dei danni subiti dal settore aereo (vettori)",
+    "esl_mld": 0.0757,
+    "n": 3
+  },
+  {
+    "car": "1834",
+    "titolo": "misure concernenti la partecipazione di imprese italiane a società miste all'estero - contributo in conto interessi",
+    "esl_mld": 0.0755,
+    "n": 135
+  },
+  {
+    "car": "21826",
+    "titolo": "Contributo automatico allo sviluppo, alla produzione e alla distribuzione in Italia e all'estero di opere cinematografiche e audiovisive",
+    "esl_mld": 0.0752,
+    "n": 427
+  },
+  {
+    "car": "31729",
+    "titolo": "PAT_Terzo Bando Qualità in Trentino - Olimpiadi e Paraolimpiadi invernali 2026",
+    "esl_mld": 0.0749,
+    "n": 998
+  },
+  {
+    "car": "28247",
+    "titolo": "Finanziamenti agevolati per la partecipazione delle imprese a fiere ed eventi internazionali",
+    "esl_mld": 0.0736,
+    "n": 2534
+  },
+  {
+    "car": "16526",
+    "titolo": "Compensazione dei danni patiti come conseguenza diretta dell'evento eccezionale conseguente all'epidemia da COVID-19",
+    "esl_mld": 0.073,
+    "n": 1
+  },
+  {
+    "car": "16267",
+    "titolo": "interventi per il completamento della rete nazionale degli interporti con particolare riferimento al Mezzogionro",
+    "esl_mld": 0.0729,
+    "n": 30
+  },
+  {
+    "car": "28406",
+    "titolo": "Interventi di riqualificazione destinati alle grandi aree di crisi industriale ai sensi della Legge 181/89 (nuovo regime)",
+    "esl_mld": 0.0727,
+    "n": 51
+  },
+  {
+    "car": "16624",
+    "titolo": "FCS Grandi Progetti \"industria sostenibile\" - Intervento del Fondo per la crescita sostenibile in favore di grandi progetti di ricerca e sviluppo nell’ambito di specifiche tematiche rilevanti per l’«industria sostenibile»",
+    "esl_mld": 0.0723,
+    "n": 58
+  },
+  {
+    "car": "24677",
+    "titolo": "Riassicurazione Crediti Commerciali ex art. 35 DL 34 2020",
+    "esl_mld": 0.0712,
+    "n": 50
+  },
+  {
+    "car": "7886",
+    "titolo": "Centri di competenza ad alta specializzazione",
+    "esl_mld": 0.0712,
+    "n": 528
+  },
+  {
+    "car": "4878",
+    "titolo": "SOSTEGNO ALLE IMPRESE CAMPANE NELLA REALIZZAZIONE DI STUDI DI FATTIBILITA'  (FASE 1) E PROGETTI DI TRASFERIMENTO TECNOLOGICO (FASE 2) COERENTI CON LA RIS3 ASSE  1 OS 1.1 AZIONE 1.1.2  AZIONE 1.1.4. ",
+    "esl_mld": 0.0702,
+    "n": 324
+  },
+  {
+    "car": "30417",
+    "titolo": "Contributo straordinario a sostegno delle imprese editoriali di quotidiani e periodici, riconosciuto per ogni copia cartacea di quotidiani e periodici venduta nell’anno 2022 (Fondo straordinario per gli interventi di sostegno all’editoria-anno 2023)",
+    "esl_mld": 0.0701,
+    "n": 162
+  },
+  {
+    "car": "4393",
+    "titolo": "credito di imposta per gli esercenti di attività commerciali che operano nel settore della vendita al dettaglio di libri, di cui all’articolo 1, comma 319 e seguenti, della legge 27 dicembre 2017, n. 205",
+    "esl_mld": 0.0696,
+    "n": 8743
+  },
+  {
+    "car": "1747",
+    "titolo": "FVG - DPGR N. 82/2017 REGOLAMENTO PER LA CONCESSIONE E L'EROGAZIONE DI CONTRIBUTI IN CONTO CAPITALE A PARZIALE COPERTURA DEGLI INTERVENTI DI CUI ALL'ART. 6, COMMA 2 L.R.3/2015 E PER LA STIPULA DI CONTRATTI REGIONALI DI INSEDIAMENTO",
+    "esl_mld": 0.0696,
+    "n": 133
+  },
+  {
+    "car": "28317",
+    "titolo": "Misura NIDI (Art. 22 del GBER: Aiuti alle imprese in fase di avviamento)",
+    "esl_mld": 0.0695,
+    "n": 832
+  },
+  {
+    "car": "24239",
+    "titolo": "Sviluppo logistica per i settori agroalimentare, pesca e  acquacoltura, silvicoltura, floricoltura e vivaismo” nell’ambito della  Misura M2C1, Investimento 2.1 PNRR ",
+    "esl_mld": 0.0692,
+    "n": 26
+  },
+  {
+    "car": "31607",
+    "titolo": "Ripresa Sicilia",
+    "esl_mld": 0.0691,
+    "n": 64
+  },
+  {
+    "car": "26413",
+    "titolo": "Sostegno alle imprese italiane esportatrici in Ucraina, Federazione Russa e/o Bielorussia",
+    "esl_mld": 0.069,
+    "n": 182
+  },
+  {
+    "car": "23538",
+    "titolo": "PNRR M1C3, Misura 2 \"Rigenerazione di piccoli siti culturali, patrimonio culturale, religioso e rurale\", Investimento 2.2: \"Protezione e valorizzazione dell'architettura e del paesaggio rurale\"",
+    "esl_mld": 0.0686,
+    "n": 568
+  },
+  {
+    "car": "1721",
+    "titolo": "PSR Campania 2014/2020 - Misura 6- Tipologia 6.4.1: Creazione e sviluppo della diversificazione delle imprese agricole  ",
+    "esl_mld": 0.0685,
+    "n": 412
+  },
+  {
+    "car": "22363",
+    "titolo": "Fondo per il rilancio delle attività economiche di commercio al dettaglio di cui all'articolo 2, del decreto-legge 27 gennaio 2022, n. 4",
+    "esl_mld": 0.0679,
+    "n": 20042
+  },
+  {
+    "car": "2675",
+    "titolo": "FVG - D.P.REG. 210/2017",
+    "esl_mld": 0.0674,
+    "n": 127
+  },
+  {
+    "car": "16807",
+    "titolo": "FCS HORIZON 2020 - Intervento del Fondo per la crescita sostenibile a favore dei progetti di ricerca e sviluppo negli ambiti tecnologici del Programma Horizon 2020 - Modifica di SA.46458",
+    "esl_mld": 0.0673,
+    "n": 219
+  },
+  {
+    "car": "4189",
+    "titolo": "Zone franche urbane non comprese nell'ex obiettivo Convergenza",
+    "esl_mld": 0.0672,
+    "n": 4675
+  },
+  {
+    "car": "19247",
+    "titolo": "Incentivi alle assunzioni dei lavoratori con disabilità",
+    "esl_mld": 0.0672,
+    "n": 7439
+  },
+  {
+    "car": "35322",
+    "titolo": "Intervento del fondo per la crescita sostenibile a favore di progetti di ricerca e sviluppo realizzati nell'ambito di accordi sottoscritti dal Ministero dello sviluppo economico con le regioni e le altre amministrazioni pubbliche",
+    "esl_mld": 0.0669,
+    "n": 71
+  },
+  {
+    "car": "16034",
+    "titolo": "AVVISO PUBBLICO PER L’ASSEGNAZIONE ED EROGAZIONE DI CONTRIBUTI PER IL RISTORO DI GUIDE TURISTICHE E ACCOMPAGNATORI TURISTICI A SEGUITO DELLE MISURE DI CONTENIMENTO DA COVID-19 ",
+    "esl_mld": 0.0664,
+    "n": 18713
+  },
+  {
+    "car": "33585",
+    "titolo": "Contributo straordinario a sostegno delle imprese editoriali di quotidiani e periodici, riconosciuto per ogni copia cartacea di quotidiani e periodici venduta nel corso dell’anno 2023",
+    "esl_mld": 0.0663,
+    "n": 160
+  },
+  {
+    "car": "16866",
+    "titolo": "CRITERI E  MODALITA’ DI APPLICAZIONE DELLA DISCIPLINA AIUTI DI STATO PER I CONTRIBUTI NEL SETTORE  DELLO SPORT",
+    "esl_mld": 0.0662,
+    "n": 182
+  },
+  {
+    "car": "30858",
+    "titolo": "Fondo Regionale per la Crescita Campania - FRC II Edizione",
+    "esl_mld": 0.0653,
+    "n": 1055
+  },
+  {
+    "car": "33320",
+    "titolo": "Regime di aiuti agli investimenti per la produzione di idrogeno rinnovabile in aree industriali dismesse – PNRR M2C2 Investimento 3.1",
+    "esl_mld": 0.0653,
+    "n": 8
+  },
+  {
+    "car": "30748",
+    "titolo": "PR PUGLIA FESR 2021 2027 - Avviso \"Pacchetti  Integrati di Agevolazione Turismo \" (MiniPIA Turismo)",
+    "esl_mld": 0.065,
+    "n": 87
+  },
+  {
+    "car": "2726",
+    "titolo": "POR FESR 2014-2020. Azione 1.1.5. a1  Bando n.2 \"Progetti di ricerca e sviluppo per le MPMI\"",
+    "esl_mld": 0.0648,
+    "n": 496
+  },
+  {
+    "car": "1562",
+    "titolo": "Incentivo Occupazione Giovani",
+    "esl_mld": 0.0644,
+    "n": 31156
+  },
+  {
+    "car": "32057",
+    "titolo": "PR PUGLIA FESR 2021 2027 - Avviso \"Programmi Integrati di Agevolazione Turismo \" (PIA Turismo)",
+    "esl_mld": 0.0641,
+    "n": 6
+  },
+  {
+    "car": "2322",
+    "titolo": "Approvazione del programma annuale di attuazione per il 2015 del PRERP 2014-2016 approvato con DCR 30 luglio 2014, n. 456 - Primo provevdimento",
+    "esl_mld": 0.0637,
+    "n": 142
+  },
+  {
+    "car": "21301",
+    "titolo": "Avviso pubblico per la concessione di risorse destinate al consolidamento delle farmacie rurali da finanziare nell’ambito del PNRR",
+    "esl_mld": 0.0635,
+    "n": 3068
+  },
+  {
+    "car": "22454",
+    "titolo": "SICURO VERDE E SOCIALE",
+    "esl_mld": 0.0634,
+    "n": 53
+  },
+  {
+    "car": "31719",
+    "titolo": "Credito d'imposta sugli investimenti pubblicitari incrementali su quotidiani, periodici e sulle emittenti televisive e radiofoniche locali",
+    "esl_mld": 0.0629,
+    "n": 12167
+  },
+  {
+    "car": "23695",
+    "titolo": "COVID - 19 Compensation for large shipping companies",
+    "esl_mld": 0.0627,
+    "n": 16
+  },
+  {
+    "car": "29884",
+    "titolo": "PNRR, M1C3 INVESTIMENTI 4.2.1; 4.2.2 Avviso Pubblico ex artt. 1 e 4 DL 152/2021",
+    "esl_mld": 0.0626,
+    "n": 545
+  },
+  {
+    "car": "1746",
+    "titolo": "POR Calabria FESR 2014/2020 - azione 122 Supporto alla realizzazione di progetti complessi di attività di ricerca e sviluppo su aree tematiche di rilevo e all'applicazione di soluzioni tecnologiche funzionali alla realizzazione delle strategie S3 - OT 1",
+    "esl_mld": 0.0624,
+    "n": 455
+  },
+  {
+    "car": "24797",
+    "titolo": "FONDO (R)ESISTO - Avviso pubblico a sportello per la concessione di sovvenzioni a favore delle imprese e dei lavoratori autonomi, ex art. 14 della Legge Regionale n. 22/2020. P.O.R. FSE 2014-2020",
+    "esl_mld": 0.0623,
+    "n": 3474
+  },
+  {
+    "car": "22418",
+    "titolo": "Misure urgenti Fondo complementare PNRR",
+    "esl_mld": 0.0619,
+    "n": 27
+  },
+  {
+    "car": "28577",
+    "titolo": "PR FESR TOSCANA 2021 – 2027, AZIONE 1.1.4 Ricerca e sviluppo per le imprese anche in raggruppamento con organismi di ricerca - Bando n. 2 ",
+    "esl_mld": 0.0616,
+    "n": 528
+  },
+  {
+    "car": "2553",
+    "titolo": "Erogazione di risorse ordinarie per la gestione dei servizi relativi a musei di ente locale e aree archeologiche e monumentali ",
+    "esl_mld": 0.0615,
+    "n": 294
+  },
+  {
+    "car": "2212",
+    "titolo": "Intervento agevolativo in favore delle micro, piccole e medie imprese per la valorizzazione dei disegni e dei modelli (DISEGNI+)",
+    "esl_mld": 0.0608,
+    "n": 1704
+  },
+  {
+    "car": "18370",
+    "titolo": "Programma dell'abitare sostenibile e solidale Regione Puglia Linea di Intervento 1",
+    "esl_mld": 0.0606,
+    "n": 51
+  },
+  {
+    "car": "30896",
+    "titolo": "Smart&Start - Riordino degli interventi di sostegno alla nascita e allo sviluppo di start-up innovative in tutto il territorio nazionale - Versione modificata dal Codice CE SA.55753",
+    "esl_mld": 0.0603,
+    "n": 256
+  },
+  {
+    "car": "16663",
+    "titolo": "Loan guarantees and grants under the ISMEA Guarantee Fund according to the Temporary Framework for State aid measures to support the economy in the current COVID-19 outbreak – Amendment to SA.57068 (2020/N)",
+    "esl_mld": 0.0599,
+    "n": 3298
+  },
+  {
+    "car": "32114",
+    "titolo": "Interconnessione transfrontaliera Austria-Italia tra Somplago (IT) e Würmlach (AT) – Aiuto ad hoc ai sensi dell’articolo 48 del GBER",
+    "esl_mld": 0.0599,
+    "n": 1
+  },
+  {
+    "car": "30285",
+    "titolo": "Bando SWIch - Supporto alle attività di ricerca, sviluppo, innovazione e alle fasi di industrializzazione dei relativi risultati  funzionali alla accelerazione della messa in produzione e/o commercializzazione - edizione 2024",
+    "esl_mld": 0.0597,
+    "n": 279
+  },
+  {
+    "car": "25617",
+    "titolo": "Tax credit for productive investments in the regions of Lazio, Umbria, Marche and Abruzzo affected by the 2016-2017 earthquakes",
+    "esl_mld": 0.0595,
+    "n": 998
+  },
+  {
+    "car": "28174",
+    "titolo": "CREDITO FUTURO MARCHE",
+    "esl_mld": 0.0594,
+    "n": 3988
+  },
+  {
+    "car": "24865",
+    "titolo": "PROROGA E AGGIORNAMENTO DEL REGIME QUADRO REGIONALE A SOSTEGNO DELL'ECONOMIA A SEGUITO DELL'AGGRESSIONE DELLA RUSSIA CONTRO L'UCRAINA- DECISIONE C(2023) 380 FINAL DEL 13 GENNAIO 2023 SULL’AIUTO SA. 105254",
+    "esl_mld": 0.0594,
+    "n": 2634
+  },
+  {
+    "car": "31932",
+    "titolo": "Istituzione di un fondo per la compensazione dei danni subiti dal settore aereo (vettori)",
+    "esl_mld": 0.0591,
+    "n": 3
+  },
+  {
+    "car": "26564",
+    "titolo": "Regime di aiuti Green Ports - PNRR M3C2 Investimento 1.1 “Interventi di energia rinnovabile ed efficienza energetica nei porti\"",
+    "esl_mld": 0.0589,
+    "n": 13
+  },
+  {
+    "car": "23847",
+    "titolo": "AVVISO PUBBLICO PER LA CONCESSIONE DI AIUTI, SOTTO FORMA DI CONTRIBUTO IN CONTO CAPITALE, PER LE ATTIVITÀ DI RIQUALIFICAZIONE E FORMAZIONE DEL PERSONALE DELL'IMPRESA E DI AIUTI SUI COSTI SALARIALI LORDI DEL PERSONALE.",
+    "esl_mld": 0.058,
+    "n": 857
+  },
+  {
+    "car": "17492",
+    "titolo": "AZIONE 1.1.5 - \"SOSTEGNO ALL'AVANZAMENTO TECNOLOGICO DELLE IMPRESE ATTRAVERSO IL FINANZIAMENTO DI LINEE PILOTA E AZIONI DI VALIDAZIONE PRECOCE DI PRODOTTI E DI DIMOSTRAZIONE SU LARGA SCALA”",
+    "esl_mld": 0.0576,
+    "n": 24
+  },
+  {
+    "car": "30792",
+    "titolo": "Sezione 2.6 del TCTF: Regime di aiuti a sostegno della decarbonizzazione e dell’efficienza energetica nei processi produttivi industriali - Contratti di sviluppo",
+    "esl_mld": 0.0575,
+    "n": 1
+  },
+  {
+    "car": "26488",
+    "titolo": "2021IT16RFPR010 - MISURA INVESTIMENTI - LINEA SVILUPPO AZIENDALE",
+    "esl_mld": 0.0571,
+    "n": 557
+  },
+  {
+    "car": "25881",
+    "titolo": "PR MARCHE FESR 2021-2027 – Asse 1 – Obiettivo Specifico 1.1 Azione 1.1.1. – Approvazione bando “Ricerca e sviluppo per innovare le Marche”",
+    "esl_mld": 0.0569,
+    "n": 267
+  },
+  {
+    "car": "25622",
+    "titolo": "PNRR – Partenariati per la ricerca e l’innovazione “Horizon Europe”",
+    "esl_mld": 0.0569,
+    "n": 189
+  },
+  {
+    "car": "12567",
+    "titolo": "Bonus a professionisti/lavoratori autonomi",
+    "esl_mld": 0.0569,
+    "n": 56862
+  },
+  {
+    "car": "12568",
+    "titolo": "Sussidi a piccole imprese COVID-19",
+    "esl_mld": 0.0568,
+    "n": 11026
+  },
+  {
+    "car": "22249",
+    "titolo": "Misura per l'erogazione di ristori per il rinnovo del parco rotabile a favore delle imprese di trasporto di persone su strada - legge 27 dicembre 2019, n. 160 e decreto-legge 14 agosto 2020, n. 104",
+    "esl_mld": 0.0565,
+    "n": 719
+  },
+  {
+    "car": "31707",
+    "titolo": "Supporto alla realizzazione di investimenti negli ambiti del Regolamento STEP (c.d. Mini CDS)",
+    "esl_mld": 0.0558,
+    "n": 11
+  },
+  {
+    "car": "31892",
+    "titolo": "RER-DGR 307/2025 AZIONE 1.2.3 DEL PROGRAMMA REGIONALE FESR 2021/2027: APPROVAZIONE DI UN BANDO PER LA TRANSIZIONE DIGITALE DELLE IMPRESE DELL'EMILIA-ROMAGNA (ANNO 2025)",
+    "esl_mld": 0.0558,
+    "n": 1024
+  },
+  {
+    "car": "27929",
+    "titolo": "Fondo per il sostegno alla transizione industriale",
+    "esl_mld": 0.0551,
+    "n": 33
+  },
+  {
+    "car": "15469",
+    "titolo": " Avviso strumento finanziario per il sostegno agli investimenti produttivi in Campania attuato con la modalità della procedura negoziale con la partecipazione del FRI regionale di Cassa Depositi e Prestiti - SFIN ",
+    "esl_mld": 0.0549,
+    "n": 94
+  },
+  {
+    "car": "31019",
+    "titolo": "Contributo selettivo ai film di particolare qualità artistica e alle opere cinematografiche realizzate in regime di coproduzione o di compartecipazione internazionale minoritaria",
+    "esl_mld": 0.0549,
+    "n": 150
+  },
+  {
+    "car": "23876",
+    "titolo": "Credito d’imposta per la distribuzione delle testate edite dalle imprese editrici di quotidiani e periodici ",
+    "esl_mld": 0.0549,
+    "n": 172
+  },
+  {
+    "car": "22918",
+    "titolo": "Incentivi per l'acquisto di mezzi intermodali per il trasporto ferroviario merci",
+    "esl_mld": 0.0545,
+    "n": 31
+  },
+  {
+    "car": "2742",
+    "titolo": "Concessione di contributi a favore di soggetti privati e attività economiche e produttive ai sensi dell’articolo 1, commi da 422 a 428 della legge 28 dicembre 2015, n. 208 in attuazione della delibera del Consiglio dei Ministri del 28 luglio 2016",
+    "esl_mld": 0.0539,
+    "n": 1231
+  },
+  {
+    "car": "2653",
+    "titolo": "Avviso pubblico “Interventi regionali per lo sviluppo del cinema e dell’audiovisivo - Legge regionale 13 Aprile 2012 n. 2 e s.m.i. - modalità e criteri per la concessione di sovvenzioni per la produzione cinematografica e audiovisiva”",
+    "esl_mld": 0.0536,
+    "n": 1677
+  },
+  {
+    "car": "1522",
+    "titolo": "Incentivo  per ricollocazione lavorativa soggetti privi di occupazione e beneficiari dell'assicurazione sociale per l'impiego (ASpI, poi NASpI)",
+    "esl_mld": 0.0535,
+    "n": 64638
+  },
+  {
+    "car": "27319",
+    "titolo": "Azione 1.3.8 - Bando per la rigenerazione e innovazione delle imprese. Interventi finalizzati a sostenere la valorizzazione turistica del territorio",
+    "esl_mld": 0.0531,
+    "n": 382
+  },
+  {
+    "car": "29172",
+    "titolo": "Fondo di parte capitale per il sostegno delle eccellenze della gastronomia e dell'agroalimentare italiano",
+    "esl_mld": 0.0526,
+    "n": 2430
+  },
+  {
+    "car": "27059",
+    "titolo": "Aiuti alle PMI per l’acquisizione dei servizi qualificati",
+    "esl_mld": 0.0526,
+    "n": 1249
+  },
+  {
+    "car": "24463",
+    "titolo": "Leonardo S.p.A. – Progetto di ricerca e sviluppo NEMESI",
+    "esl_mld": 0.0523,
+    "n": 1
+  },
+  {
+    "car": "32872",
+    "titolo": "STEP Lazio - Sostegno allo sviluppo e alla fabbricazione delle tecnologie critiche",
+    "esl_mld": 0.0516,
+    "n": 142
+  },
+  {
+    "car": "28396",
+    "titolo": "Bando per la realizzazione di progetti pilota a valere sulle risorse residue dello strumento agevolativo dei Patti territoriali.",
+    "esl_mld": 0.0514,
+    "n": 264
+  },
+  {
+    "car": "28774",
+    "titolo": "Credito di imposta in favore di imprese turistiche per canoni di locazione di immobili",
+    "esl_mld": 0.0513,
+    "n": 3076
+  },
+  {
+    "car": "16628",
+    "titolo": "Bando Macchinari Innovativi - Intervento Fabbrica intelligente",
+    "esl_mld": 0.0511,
+    "n": 150
+  },
+  {
+    "car": "32998",
+    "titolo": "POR PUGLIA FESR 2021-2027- Avviso STEP",
+    "esl_mld": 0.0511,
+    "n": 8
+  },
+  {
+    "car": "27546",
+    "titolo": "POR Calabria 2014/2020 ASSE 15 SAFE FESR: Sostegno alle imprese per fronteggiare la crisi internazionale e la crisi energetica",
+    "esl_mld": 0.051,
+    "n": 3130
+  },
+  {
+    "car": "3656",
+    "titolo": "INIZIATIVA PMI (SME Initiative) ITALIA",
+    "esl_mld": 0.0509,
+    "n": 7637
+  },
+  {
+    "car": "15910",
+    "titolo": "POR FESR 2014-2020. Azione 1.1.5. a1) - Approvazione Bando n.2 \"Progetti di ricerca e sviluppo per le MPMI\" – 2020",
+    "esl_mld": 0.0509,
+    "n": 439
+  },
+  {
+    "car": "7526",
+    "titolo": "Zona franca urbana di Genova",
+    "esl_mld": 0.0508,
+    "n": 380
+  },
+  {
+    "car": "25325",
+    "titolo": " Contributi per i settori del wedding, dell’intrattenimento, dell’HORECA e altri settori in difficoltà",
+    "esl_mld": 0.0507,
+    "n": 29612
+  },
+  {
+    "car": "21041",
+    "titolo": "Erogazione di risorse ordinarie per la gestione dei servizi relativi a musei di ente locale e aree archeologiche e monumentali della Sardegna",
+    "esl_mld": 0.0507,
+    "n": 58
+  },
+  {
+    "car": "29858",
+    "titolo": "Aiuti agli investimenti nell’aeroporto di LAMEZIA TERME – CONTRATTO ISTITUZIONALE DI SVILUPPO \"CIS VOLARE\" Intervento L1 - Sviluppo aerostazione passeggeri; Intervento L3 - Riqualifica della viabilità di accesso e delle aree di sosta; Intervento L4 - Real",
+    "esl_mld": 0.0505,
+    "n": 6
+  },
+  {
+    "car": "22452",
+    "titolo": "SIEG SISMA -DM 6 LUGLIO 2020",
+    "esl_mld": 0.0498,
+    "n": 26
+  },
+  {
+    "car": "981",
+    "titolo": "FVG-INCENTIVI PER INTERVENTI DI POLITICA ATTIVA DEL LAVORO",
+    "esl_mld": 0.0495,
+    "n": 10924
+  },
+  {
+    "car": "12469",
+    "titolo": "Detassazione di contributi, indennizzi e risarcimenti",
+    "esl_mld": 0.0494,
+    "n": 815
+  },
+  {
+    "car": "27684",
+    "titolo": "Sea Modal Shift - interventi per il trasporto intemodale marittimo",
+    "esl_mld": 0.0494,
+    "n": 606
+  },
+  {
+    "car": "28559",
+    "titolo": "PR Calabria FESR FSE+ 2021-2027  Azione 1.3.1 - Sostegno agli investimenti in impianti e macchinari delle PMI",
+    "esl_mld": 0.0488,
+    "n": 290
+  },
+  {
+    "car": "19115",
+    "titolo": "CRITERI E MODALITÀ DI TRASFERIMENTO DELLE RISORSE AI SOGGETTI ATTUATORI PER L’ATTUAZIONE DEI PROGRAMMI INTEGRATI DI EDILIZIA RESIDENZIALE SOCIALE, AI SENSI DELLA DELIBERA CIPE 127/2017",
+    "esl_mld": 0.0477,
+    "n": 4
+  },
+  {
+    "car": "22736",
+    "titolo": "Banda Larga - Piano Isole Minori",
+    "esl_mld": 0.0475,
+    "n": 2
+  },
+  {
+    "car": "33427",
+    "titolo": "Contributi per interventi di manutenzione straordinaria, restauro e risanamento conservativo e ristrutturazione edilizia",
+    "esl_mld": 0.0471,
+    "n": 607
+  },
+  {
+    "car": "27610",
+    "titolo": "AVVISO PUBBLICO CONTRATTI DI SVILUPPO A VALENZA REGIONALE",
+    "esl_mld": 0.047,
+    "n": 20
+  },
+  {
+    "car": "2642",
+    "titolo": "POR FESR Lazio 2014-2020. Approvazione MAPO Azione 3.1.3 -sub-azione \"Attrazione produzioni cinematografiche e azioni di sistema attraverso il sostegno delle PMI che operano direttamente o indirettamente nel settore\" dell'Asse prioritario 3 -Competitività",
+    "esl_mld": 0.047,
+    "n": 170
+  },
+  {
+    "car": "7265",
+    "titolo": "SISMA - Ordinanza n. 2 del 19 febbraio 2019 - Bando per il ripopolamento e la rivitalizzazione dei centri storici nei Comuni più colpiti dal sisma del 20-29 maggio 2012",
+    "esl_mld": 0.0464,
+    "n": 908
+  },
+  {
+    "car": "1201",
+    "titolo": "Integrazioni IR2 (Industrializzazione dei risultati della ricerca)",
+    "esl_mld": 0.0464,
+    "n": 35
+  },
+  {
+    "car": "5966",
+    "titolo": "Criteri per la concessione di contributi per investimenti per la costruzione e l'ammodernamento degli impianti a fune",
+    "esl_mld": 0.046,
+    "n": 59
+  },
+  {
+    "car": "2706",
+    "titolo": "POR FESR 2014-2020. Azione 1.1.5 a1)  Bando n.1 Progetti Strategici di ricerca e sviluppo 2017",
+    "esl_mld": 0.0457,
+    "n": 217
+  },
+  {
+    "car": "22857",
+    "titolo": " Esonero dal versamento dei contributi previdenziali per assunzioni a tempo determinato o stagionale nel settore del turismo e degli stabilimenti termali   (art. 4 comma 2 D.L. 4/2022)",
+    "esl_mld": 0.0454,
+    "n": 10051
+  },
+  {
+    "car": "2120",
+    "titolo": "POR FESR Lazio 2014-2020 Obiettivo investimenti a favore della crescita e dll'occupazione Asse 1 Ricerca e Innovazione Azione 1 1 3",
+    "esl_mld": 0.0453,
+    "n": 370
+  },
+  {
+    "car": "2620",
+    "titolo": "Criteri per la concessione di contributi per investimenti per la costruzione e ammodernamento degli impianti a fune",
+    "esl_mld": 0.0451,
+    "n": 70
+  },
+  {
+    "car": "14547",
+    "titolo": "FVG - Programma Anticrisi Covid-19 (DGR 610/2020 e s.m.i.)",
+    "esl_mld": 0.0448,
+    "n": 399
+  },
+  {
+    "car": "2187",
+    "titolo": "PO FESR 2014/2020 Az. 3.5.1_02 Aiuti alle imprese in fase di avviamento - Procedura valutativa a sportello - Reg. U.E. n. 1407/2013",
+    "esl_mld": 0.0446,
+    "n": 363
+  },
+  {
+    "car": "31686",
+    "titolo": "Incentivo alle assunzioni a tempo indeterminato di \"NEET\" effettuate dal 01/06/2023 al 31/12/2023  - Articolo 27 del decreto - legge 4 maggio 2023, n. 48, convertito, con modificazioni, dalla legge 3 luglio 2023, n. 85",
+    "esl_mld": 0.0445,
+    "n": 10317
+  },
+  {
+    "car": "5454",
+    "titolo": "recupero e razionalizzazione immobili ed alloggi erp",
+    "esl_mld": 0.044,
+    "n": 29
+  },
+  {
+    "car": "31344",
+    "titolo": " Contributi per i settori del wedding, dell’intrattenimento, dell’HORECA e altri settori in difficoltà",
+    "esl_mld": 0.0434,
+    "n": 34866
   }
 ]

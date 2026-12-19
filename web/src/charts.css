@@ -1,0 +1,68 @@
+/* Styles for the compiled charts: only the Tailwind utilities that the Bklit
+   components use, plus the mapping from Bklit's tokens to the site's tokens
+   (defined in ../../site/assets/site.css). Utilities are deliberately not in a
+   layer, so the site's reset cannot override them. */
+@layer theme;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+@source "./components";
+@source "./kit";
+
+:root {
+  --radius: 0.25rem;
+  --background: var(--sheet);
+  --foreground: var(--ink);
+  --popover: var(--sheet);
+  --popover-foreground: var(--ink);
+  --muted: var(--sheet-2);
+  --muted-foreground: var(--ink-3);
+  --border: var(--line);
+  --chart-line-primary: var(--chart-1);
+  --chart-line-secondary: var(--chart-2);
+  --chart-background: var(--sheet);
+  --chart-foreground: var(--ink);
+  --chart-foreground-muted: var(--ink-3);
+  --chart-label: var(--ink-3);
+  --chart-grid: var(--rest);
+  --chart-crosshair: var(--ink);
+  --chart-indicator-color: var(--ink);
+  --chart-tooltip-background: var(--sheet);
+  --chart-tooltip-foreground: var(--ink);
+  --chart-tooltip-muted: var(--ink-3);
+}
+@theme inline {
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-chart-label: var(--chart-label);
+  --color-chart-tooltip-background: var(--chart-tooltip-background);
+  --color-chart-tooltip-foreground: var(--chart-tooltip-foreground);
+  --color-chart-tooltip-muted: var(--chart-tooltip-muted);
+}
+
+.ax { font: 400 13px/16px var(--font); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.ax-on { fill: var(--ink); font-weight: 600; }
+.nt { font: 600 15px/20px var(--font); fill: var(--ink); }
+.nl { font: 400 14px/20px var(--font); fill: var(--ink-2); }
+.lb { font: 500 13px/16px var(--font); fill: var(--ink); font-variant-numeric: tabular-nums; }
+.lb-2 { font: 400 13px/16px var(--font); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.halo { paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; }
+
+.tip { padding: 12px 14px; font-size: 14px; line-height: 20px; color: var(--ink-2); max-width: 300px; }
+.tip-h { color: var(--ink-2); }
+.tip-v { font-size: 20px; line-height: 28px; font-weight: 600; color: var(--ink); }
+.tip-r { display: flex; gap: 8px; align-items: baseline; font-variant-numeric: tabular-nums; }
+.tip-r i { flex: none; width: 10px; height: 10px; }
+.tip-r b { color: var(--ink); min-width: 44px; text-align: right; }
+@media (max-width: 640px) {
+  .tip { max-width: 162px; padding: 10px 12px; font-size: 13px; line-height: 18px; }
+  .tip-v { font-size: 17px; line-height: 24px; }
+  .tip-r { gap: 6px; }
+  .tip-r b { min-width: 34px; }
+}
+/* Bklit draws map areas at 85% opacity; at full strength they match the legend. */
+.map-stage g[opacity="0.85"] { opacity: 1; }

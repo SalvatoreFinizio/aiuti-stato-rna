@@ -1,0 +1,16 @@
+<section class="sec chap c-panorama" id="chi">
+  <div class="txt">
+    <h2><it>Chi riceve di più</it><en>Who receives the most</en></h2>
+    <p>
+      <it>In testa ci sono imprese dell’energia, delle reti e dell’auto. <strong>{{ word(public_top20, True) }} delle prime venti</strong> sono partecipate pubbliche: tra gli azionisti hanno il MEF, Cassa Depositi e Prestiti o un gruppo come Eni e Poste. In STMicroelectronics la quota è indiretta, circa il 14%.</it>
+      <en>Energy, network and car companies lead the list. <strong>{{ word(public_top20, True) }} of the top twenty</strong> are State holdings: their shareholders include the MEF (the Italian Treasury), Cassa Depositi e Prestiti or a group such as Eni and Poste. In STMicroelectronics the stake is indirect, about 14%.</en>
+    </p>
+    <p>
+      <it>Molti importi comprendono garanzie SACE contate per intero: {{ num(first_two[0][0], 1) }} dei {{ mld(first_two[0][1]) }} di Enel, {{ num(first_two[1][0], 1) }} dei {{ mld(first_two[1][1]) }} di Stellantis.</it>
+      <en>Many amounts include SACE guarantees counted in full: {{ mld(first_two[0][0]) }} of Enel’s {{ mld(first_two[0][1]) }}, {{ mld(first_two[1][0]) }} of Stellantis’s {{ mld(first_two[1][1]) }}.</en>
+    </p>
+    {{ top_facts() }}
+    <a class="more" href="controllate.html"><it>Le partecipate pubbliche nel dettaglio</it><en>State holdings in detail</en></a>
+  </div>
+  <div class="figs">{{ top20() }}</div>
+</section>

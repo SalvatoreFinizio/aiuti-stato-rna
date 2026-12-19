@@ -1,0 +1,56 @@
+<section class="sec row" id="metodo">
+  <div class="txt">
+    <h2><it>Metodo e fonti</it><en>Method and sources</en></h2>
+    <div class="prose">
+      <h3><it>La fonte</it><en>Source</en></h3>
+      <p>
+        <it>L’<abbr title="Registro Nazionale Aiuti di Stato">RNA</abbr>, Registro Nazionale Aiuti di Stato, è la banca dati pubblica degli aiuti concessi in Italia, gestita dal Ministero delle Imprese e del Made in Italy. I file sono quelli degli <a href="https://www.rna.gov.it/open-data/aiuti">open data del portale</a>, in formato XML: uno per mese, <code>OpenData_Aiuti_AAAA_MM.xml</code>, e più d’uno quando i record sono molti.</it>
+        <en>The <abbr title="Registro Nazionale Aiuti di Stato">RNA</abbr>, the National State Aid Register, is the public database of aid granted in Italy, run by the Ministry of Enterprises and Made in Italy. The files are the portal’s <a href="https://www.rna.gov.it/open-data/aiuti">open data</a>, in XML: one per month, <code>OpenData_Aiuti_YYYY_MM.xml</code>, and more than one when there are many records.</en>
+      </p>
+      <h3><it>Che cosa copre</it><en>Coverage</en></h3>
+      <p>
+        <it>{{ num(D.meta["n_mesi"]) }} mesi, da maggio 2016 {{ last_day }}: {{ num(D.n) }} concessioni per {{ bn(tot) }}. Non sono contate {{ num(D.zero_awards) }} concessioni registrate con importo zero. Il registro è operativo dal 12 agosto 2017 (DM 115/2017): per i mesi precedenti contiene poche concessioni. Gli aiuti specifici per agricoltura e pesca stanno in registri a parte, SIAN e SIPA. I dati del 2016 partono da maggio{{ f", quelli del {D.PARTIAL} si fermano {D.last[0]} e sono provvisori" if D.PARTIAL else "" }}.</it>
+        <en>{{ num(D.meta["n_mesi"]) }} months, from May 2016 to {{ last_day }}: {{ num(D.n) }} awards worth {{ bn(tot) }}. The count leaves out {{ num(D.zero_awards) }} awards recorded with a zero amount. The register has been in operation since 12 August 2017 (Ministerial Decree 115/2017): for earlier months it holds few awards. Aid specific to farming and fisheries is kept in separate registers, SIAN and SIPA. Data for 2016 start in May{{ f"; those for {D.PARTIAL} stop at {D.last[1]} and are provisional" if D.PARTIAL else "" }}.</en>
+      </p>
+      <h3><it>Che cosa misura un importo</it><en>What an amount measures</en></h3>
+      <p>
+        <it>Tutti gli importi sono in <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr>, equivalente sovvenzione lorda: l’aiuto espresso come se fosse una sovvenzione, prima delle imposte. Non è la spesa dello Stato. Per le garanzie ordinarie è una frazione dell’importo garantito, in media il {{ pct(D.other_guarantees) }}. Per quelle dei quadri COVID e Ucraina il registro riporta invece l’intero importo nominale: {{ mld(D.crisis_guarantees) }}, {{ il_pct(D.crisis_guarantees / tot * 100) }} del totale. Le somme tra strumenti diversi vanno lette con cautela.</it>
+        <en>All amounts are in <abbr title="Gross Grant Equivalent">GGE</abbr>, gross grant equivalent: the aid expressed as if it were a grant, before tax. It is not what the State spends. For ordinary guarantees it is a fraction of the guaranteed amount, {{ pct(D.other_guarantees) }} on average. For those under the COVID and Ukraine frameworks the register records the full nominal amount instead: {{ mld(D.crisis_guarantees) }}, {{ pct(D.crisis_guarantees / tot * 100) }} of the total. Sums across different instruments need care.</en>
+      </p>
+      <h3><it>Come sono letti i dati</it><en>How the data are read</en></h3>
+      <p>
+        <it>Di ogni concessione si leggono beneficiario (<code>DENOMINAZIONE_BENEFICIARIO</code>, <code>CODICE_FISCALE_BENEFICIARIO</code>), regione (<code>REGIONE_BENEFICIARIO</code>), settore (<code>SETTORE_ATTIVITA</code>, la prima divisione <abbr title="Classificazione delle attività economiche">ATECO</abbr> indicata), data (<code>DATA_CONCESSIONE</code>), misura (<code>CAR</code>, <code>TITOLO_MISURA</code>), concedente (<code>SOGGETTO_CONCEDENTE</code>), strumento (<code>DES_STRUMENTO</code>), obiettivo (<code>DES_OBIETTIVO</code>), base giuridica (<code>DES_REGOLAMENTO</code>) ed ESL (<code>ELEMENTO_DI_AIUTO</code>). Il programma è in Python e il codice è <a href="https://github.com/SalvatoreFinizio/aiuti-stato-rna">su GitHub</a>.</it>
+        <en>For each award we read the beneficiary (<code>DENOMINAZIONE_BENEFICIARIO</code>, <code>CODICE_FISCALE_BENEFICIARIO</code>), region (<code>REGIONE_BENEFICIARIO</code>), sector (<code>SETTORE_ATTIVITA</code>, the first <abbr title="Italian classification of economic activities">ATECO</abbr> division listed), date (<code>DATA_CONCESSIONE</code>), scheme (<code>CAR</code>, <code>TITOLO_MISURA</code>), granting body (<code>SOGGETTO_CONCEDENTE</code>), instrument (<code>DES_STRUMENTO</code>), objective (<code>DES_OBIETTIVO</code>), legal basis (<code>DES_REGOLAMENTO</code>) and GGE (<code>ELEMENTO_DI_AIUTO</code>). The program is in Python and the code is <a href="https://github.com/SalvatoreFinizio/aiuti-stato-rna">on GitHub</a>.</en>
+      </p>
+      <h3><it>Perimetro green</it><en>Green scope</en></h3>
+      <p>
+        <it>Il perimetro green, nella definizione larga usata nel sito, unisce le divisioni ATECO D.35, B.06, C.19, C.27, E.36, E.38 e F.43 agli obiettivi che citano rinnovabili, efficienza, emissioni, economia circolare, decarbonizzazione o idrogeno. Vale {{ mld(D.meta["esl_green_mld"]) }}, {{ il_pct(D.meta["pct_green"], 1) }} del totale, e comprende incentivi alle rinnovabili, mercato della capacità e altri aiuti alle imprese dell’energia. La definizione stretta conta solo gli obiettivi che citano rinnovabili, efficienza, emissioni o economia circolare, e dà {{ mld(D.meta["esl_green_strict_mld"]) }}. Resta fuori la voce generica «Protezione ambientale», {{ mld(D.env_protection) }}, per tre quarti sconti in bolletta alle imprese energivore.</it>
+        <en>The green scope, in the broad definition used across the site, combines ATECO divisions D.35, B.06, C.19, C.27, E.36, E.38 and F.43 with objectives that mention renewables, efficiency, emissions, circular economy, decarbonisation or hydrogen. It is worth {{ mld(D.meta["esl_green_mld"]) }}, {{ pct(D.meta["pct_green"], 1) }} of the total, and covers renewable incentives, the capacity market and other aid to energy companies. The strict definition counts only objectives that mention renewables, efficiency, emissions or circular economy, and gives {{ mld(D.meta["esl_green_strict_mld"]) }}. It leaves out the generic item “Environmental protection”, {{ mld(D.env_protection) }}, three quarters of it energy-bill discounts for energy-intensive firms.</en>
+      </p>
+      <h3><it>Perimetro digitale</it><en>Digital scope</en></h3>
+      <p>
+        <it>Comprende le divisioni ATECO da J.58 a J.63 e M.72, più gli obiettivi che citano digitale, industria 4.0, transizione 5.0, intelligenza artificiale, banda larga, cloud o ICT: {{ mld(D.meta["esl_digital_mld"]) }}, {{ il_pct(D.meta["pct_digital"], 1) }} del totale.</it>
+        <en>It covers ATECO divisions J.58 to J.63 and M.72, plus objectives that mention digital, industry 4.0, transition 5.0, artificial intelligence, broadband, cloud or ICT: {{ mld(D.meta["esl_digital_mld"]) }}, {{ pct(D.meta["pct_digital"], 1) }} of the total.</en>
+      </p>
+      <p>
+        <it>Una concessione può indicare più divisioni ATECO: per entrare in un perimetro basta che una di esse vi appartenga. Nei grafici per settore conta invece solo la prima.</it>
+        <en>An award can list several ATECO divisions: it enters a scope if any of them belongs to it. Charts by sector use only the first.</en>
+      </p>
+      <h3><it>Anomalie</it><en>Anomalies</en></h3>
+      <p>
+        <it>Due importi sono con ogni probabilità errori di inserimento del concedente: {{ num(D.barma, 2) }} mld a BAR.MA snc (codice fiscale 02408030274) nel 2025, una cifra impossibile per una società in nome collettivo, e {{ num(D.vercelli, 2) }} mld del GSE a Vercelli srl (02134220025) nel 2021. Restano nei totali e nelle mappe e sono esclusi dalle classifiche delle imprese. Le concessioni attribuite a più regioni sono escluse dalla mappa delle regioni, per non contarle due volte; in quella delle province contano nella provincia dell’impresa.</it>
+        <en>Two amounts are in all likelihood data-entry errors by the granting body: €{{ num(D.barma, 2) }}bn to BAR.MA snc (tax code 02408030274) in 2025, an impossible figure for a general partnership, and €{{ num(D.vercelli, 2) }}bn from the GSE to Vercelli srl (02134220025) in 2021. They stay in the totals and on the maps and are left out of the rankings of firms. Awards assigned to several regions are left out of the regional map, to avoid counting them twice; on the province map they count in the firm’s province.</en>
+      </p>
+      <h3><it>Altre fonti</it><en>Other sources</en></h3>
+      <p>
+        <it>PIL nominale: Eurostat, {{ D.gdp_source[0] }}. Popolazione: ISTAT, 1° gennaio 2025. Confini regionali: openpolis/geojson-italy, CC BY 4.0. Confini provinciali: Eurostat, NUTS 2021, © EuroGeographics. Le province vengono dalla banca dati Orbis, i brevetti da PATSTAT, le partecipazioni pubbliche dall’elenco del MEF.</it>
+        <en>Nominal GDP: Eurostat, {{ D.gdp_source[1] }}. Population: ISTAT, 1 January 2025. Regional boundaries: openpolis/geojson-italy, CC BY 4.0. Provincial boundaries: Eurostat, NUTS 2021, © EuroGeographics. Provinces come from the Orbis database, patents from PATSTAT, State holdings from the MEF table.</en>
+      </p>
+      <h3><it>Licenza</it><en>Licence</en></h3>
+      <p>
+        <it>Elaborazione propria su dati aperti RNA. Dati e contenuti del sito sono riutilizzabili con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>.</it>
+        <en>Author’s analysis of RNA open data. The site’s data and content can be reused under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</en>
+      </p>
+    </div>
+  </div>
+</section>

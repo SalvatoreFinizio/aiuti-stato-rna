@@ -1,0 +1,18 @@
+{{ claim((D.legal["COVID_TF"] + D.legal["UKRAINE_TF"]) / D.crisis > 0.95, "La risposta alle crisi è quasi tutta COVID e Ucraina") }}
+{{ claim(0.75 < D.crisis_guarantees / D.crisis < 0.85, "La risposta alle crisi: per quattro quinti sono garanzie") }}
+{{ claim(D.small_rules > 65, "Fuori dall’energia, gli aiuti ordinari passano soprattutto da GBER e de minimis") }}
+<section class="sec chap c-panorama" id="obiettivi-sez">
+  <div class="txt">
+    <h2><it>Per quali obiettivi</it><en>For what purpose</en></h2>
+    <p>
+      <it>Una voce domina tutte le altre: la <strong>risposta alle crisi</strong>, quasi tutta COVID e Ucraina, vale {{ bn(D.crisis, 0) }}, {{ il_pct(D.crisis / tot * 100) }} del totale. Per quattro quinti sono garanzie, registrate per l’intero importo nominale. L’altro {{ pct(100 - D.crisis / tot * 100) }} del totale è fatto di aiuti ordinari: energia, imprese, territorio, lavoro, cultura.</it>
+      <en>One item dominates the rest: <strong>crisis response</strong>, almost all of it COVID and Ukraine, is worth {{ bn(D.crisis, 0) }}, {{ pct(D.crisis / tot * 100) }} of the total. Four fifths of it is guarantees, recorded at full nominal value. The other {{ pct(100 - D.crisis / tot * 100) }} of the total is ordinary aid: energy, business, regions, jobs, culture.</en>
+    </p>
+    <p>
+      <it>Il quadro temporaneo COVID-19 vale {{ bn(D.legal["COVID_TF"], 0) }}, quello per l’Ucraina {{ num(D.legal["UKRAINE_TF"]) }}. Fuori dall’energia, gli aiuti ordinari passano soprattutto da <abbr title="General Block Exemption Regulation, Reg. UE 651/2014: esonera certe categorie di aiuto dalla notifica preventiva">GBER</abbr> e de minimis, distribuiti tra imprese, coesione e lavoro.</it>
+      <en>The COVID-19 temporary framework accounts for {{ mld(D.legal["COVID_TF"], 0) }} and the one for Ukraine for {{ mld(D.legal["UKRAINE_TF"], 0) }}. Outside energy, ordinary aid runs mostly through the <abbr title="General Block Exemption Regulation, EU Reg. 651/2014: exempts certain categories of aid from prior notification">GBER</abbr> and de minimis rules, spread across business, cohesion and jobs.</en>
+    </p>
+  </div>
+  <div class="figs">{{ objectives() }}{{ objectives_year() }}</div>
+  {{ flow_objectives() }}
+</section>

@@ -1,0 +1,48 @@
+<link rel="stylesheet" href="{{ root }}assets/explorer.css">
+<div class="xp" id="xp">
+  <div class="xp-head">
+    <h1><it>Lo Stato azionista, società per società</it><en>The State as shareholder, company by company</en></h1>
+    <p>
+      <it>Le società partecipate dallo Stato, dall’elenco del MEF con sette aggiunte, e gli aiuti ricevuti da ognuna dal 2016. Le quote sono di norma quelle dell’elenco: alcune sono cambiate.</it>
+      <en>The companies the State holds a stake in, from the MEF table with seven additions, and the aid each has received since 2016. Stakes are mostly those of the table: some have changed.</en>
+    </p>
+    <dl class="xp-sums">
+      <div><dd>{{ num(xp["n"]) }}</dd><dt><it>entità</it><en>entities</en></dt></div>
+      <div><dd>{{ num(xp["aided"]) }}</dd><dt><it>beneficiarie</it><en>aid recipients</en></dt></div>
+      <div><dd>{{ mld(xp["esl"]) }}</dd><dt><it>il {{ pct(xp["esl"] / tot * 100, 1) }} degli aiuti</it><en>{{ pct(xp["esl"] / tot * 100, 1) }} of all aid</en></dt></div>
+    </dl>
+    <label class="vh" for="xp-q"><it>Cerca una società nel grafo</it><en>Search for a company in the graph</en></label>
+    <input class="xp-q" id="xp-q" type="search" autocomplete="off" placeholder="{{ t('Cerca una società', 'Search for a company') }}">
+  </div>
+  <div class="xp-list">
+    <p class="xp-count" id="xp-count" role="status"></p>
+    <p class="vh" id="xp-live" role="status"></p>
+    <ul id="xp-hits" hidden></ul>
+    <div class="xp-th" aria-hidden="true"><span><it>Gruppo</it><en>Group</en></span><span><it>entità</it><en>entities</en></span><span>{{ t("mld €", "€bn") }}</span></div>
+    <ul id="xp-groups" aria-label="{{ t('Gruppi', 'Groups') }}">{{ graph_groups() }}</ul>
+  </div>
+  <div class="xp-stage" id="xp-stage">
+    <noscript><p style="padding:24px 32px"><it>Il grafo richiede JavaScript. L’elenco delle società che ricevono aiuti è nella pagina <a href="controllate.html#statali-tutte">Partecipate pubbliche</a>.</it><en>The graph needs JavaScript. The companies that receive aid are listed on the <a href="controllate.html#statali-tutte">State holdings</a> page.</en></p></noscript>
+    {{ graph_data() }}
+  </div>
+  <section class="xp-foot" aria-label="{{ t('Comandi e legenda', 'Controls and legend') }}">
+    <div class="xp-ctl">
+      <button type="button" id="xp-aid" aria-pressed="false"><it>Solo chi riceve aiuti</it><en>Aid recipients only</en></button>
+      <button type="button" id="xp-reset"><it>Ripristina</it><en>Reset</en></button>
+    </div>
+    <div class="xp-key">
+      <ul>
+        <li><svg aria-hidden="true"><line class="d" x1="0" x2="28" y1="10" y2="10"/></svg><it>Quota diretta</it><en>Direct stake</en></li>
+        <li><svg aria-hidden="true"><line class="i" x1="0" x2="28" y1="10" y2="10"/></svg><it>Quota indiretta</it><en>Indirect stake</en></li>
+        <li><svg aria-hidden="true"><line class="i m" x1="0" x2="28" y1="10" y2="10"/></svg><it>Minoranza, sotto il 50%</it><en>Minority, under 50%</en></li>
+        <li><svg aria-hidden="true"><circle cx="12" cy="10" r="4"/></svg><it>Nessun aiuto ricevuto</it><en>No aid received</en></li>
+      </ul>
+      <div><it>Aiuti ricevuti</it><en>Aid received</en><div id="xp-size"></div></div>
+    </div>
+    <div class="xp-end">
+      {{ glossary }}
+      <button class="csv" type="button"><it>Scarica CSV</it><en>Download CSV</en></button>
+    </div>
+    <div hidden>{{ graph_table() }}</div>
+  </section>
+</div>

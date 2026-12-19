@@ -1,0 +1,16 @@
+<section class="sec chap c-innovazione" id="iv-collab">
+  <div class="txt">
+    <h2><it>La collaborazione con la ricerca pubblica</it><en>Collaboration with public research</en></h2>
+    <p>
+      <it>Una famiglia è <strong>co-depositata</strong> quando ha più di un richiedente. È <strong>con la ricerca pubblica</strong> quando almeno uno è classificato da PATSTAT come università, ospedale o ente pubblico di ricerca. Sono {{ inn["il"](inn["P"]["pubcollab_pct"]) }} di tutte le famiglie; contando solo i beneficiari che non sono università o enti pubblici, {{ inn["il"](inn["with_research"]) }}.</it>
+      <en>A family is <strong>co-filed</strong> when it has more than one applicant. It is <strong>with public research</strong> when PATSTAT classifies at least one of them as a university, a hospital or a public research body. These are {{ pct(inn["P"]["pubcollab_pct"], 1) }} of all families; counting only beneficiaries that are not universities or public bodies, {{ pct(inn["with_research"], 1) }}.</en>
+    </p>
+    <p>
+      <it>Dalle due classifiche sono esclusi università, politecnici, istituti e ospedali pubblici, perché sono essi stessi ricerca pubblica. Restano gli enti privati, come le fondazioni di ricerca e l’ospedale Humanitas.</it>
+      <en>Universities, polytechnics, institutes and public hospitals are left out of the two rankings, because they are public research themselves. Private bodies remain, such as research foundations and the Humanitas hospital.</en>
+    </p>
+  </div>
+  <div class="figs">{{ inn_collab_split() }}<div style="margin-top:-64px">{{ inn_collab_facts() }}</div></div>
+  <div class="half">{{ inn_collab_n() }}</div>
+  <div class="half">{{ inn_collab_share() }}</div>
+</section>

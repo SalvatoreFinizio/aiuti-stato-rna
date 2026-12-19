@@ -1,0 +1,31 @@
+<section class="hero">
+  <div class="hero-text"><div class="wrap">
+    <h1><it>{{ num(tot) }} miliardi di aiuti di&nbsp;Stato, concessione per concessione</it><en>€{{ num(tot) }} billion of State aid, award by award</en></h1>
+    <p>
+      <it>Un registro pubblico raccoglie gli aiuti concessi alle imprese italiane da maggio 2016. {{ word(round(D.crisis / tot * 10), True) }} euro su dieci rispondono alle crisi del COVID e dell’Ucraina, in gran parte con garanzie contate per l’intero importo.</it>
+      <en>A public register records the aid granted to Italian firms since May 2016. {{ word(round(D.crisis / tot * 10), True) }} euros in ten are a response to the COVID and Ukraine crises, mostly guarantees counted at their full amount.</en>
+    </p>
+    {{ key([("var(--red)", t("Risposta alle crisi", "Crisis response")), ("var(--green)", t("Ambiente ed energia", "Environment and energy")), ("var(--blue)", t("Altri obiettivi", "Other objectives"))]) }}
+  </div></div>
+  <div class="wrap">{{ skyline() }}</div>
+</section>
+
+<div class="wrap">
+  <section class="figures" aria-label="{{ t('Il registro in quattro numeri', 'The register in four numbers') }}">
+    <div><b>{{ mld(tot) }}</b><span><it>di aiuti, da maggio 2016 {{ last_day }}</it><en>of aid, May 2016 to {{ last_day }}</en></span></div>
+    <div><b>{{ mln(D.n / 1e6) }}</b><span><it>di concessioni</it><en>awards</en></span></div>
+    <div><b>{{ mld(D.meta["esl_green_mld"]) }}</b><span><it>nel perimetro green, {{ il_pct(D.meta["pct_green"]) }}</it><en>in the green scope, {{ pct(D.meta["pct_green"]) }}</en></span></div>
+    <div><b>{{ mld(D.meta["esl_digital_mld"]) }}</b><span><it>nel perimetro digitale, {{ il_pct(D.meta["pct_digital"]) }}</it><en>in the digital scope, {{ pct(D.meta["pct_digital"]) }}</en></span></div>
+  </section>
+  <div class="notes">{{ caveat_2026(chart=True) }}{{ dates_note() }}</div>
+  <section class="fig-foot" aria-label="{{ t('Dati del grafico', 'Chart data') }}">{{ months_data() }}</section>
+
+  <section class="menu8">
+    <h2 id="temi"><it>Scegli una sezione</it><en>Choose a section</en></h2>
+    {{ menu() }}
+  </section>
+  <p class="note" style="margin-top:32px">
+    <it>Gli importi sono in <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr>, l’equivalente sovvenzione lorda: l’aiuto espresso come se fosse una sovvenzione, non la spesa dello Stato. Fanno eccezione le garanzie dei quadri COVID e Ucraina, {{ mld(D.crisis_guarantees) }}, che il registro riporta per l’intero importo nominale: nelle altre l’aiuto è in media il {{ pct(D.other_guarantees) }} dell’importo. Il perimetro green comprende tutti gli aiuti alle imprese dell’energia, non solo quelli con uno scopo ambientale.</it>
+    <en>Amounts are in <abbr title="Gross Grant Equivalent">GGE</abbr>, the gross grant equivalent: the aid expressed as if it were a grant, not what the State spends. The exception is guarantees under the COVID and Ukraine frameworks, {{ mld(D.crisis_guarantees) }}, which the register records at their full nominal value: for other guarantees the aid averages {{ pct(D.other_guarantees) }} of the amount guaranteed. The green scope covers all aid to energy firms, not only aid with an environmental purpose.</en>
+  </p>
+</div>

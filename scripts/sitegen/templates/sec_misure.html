@@ -1,0 +1,18 @@
+<section class="sec chap c-green-digitale" id="misure-sez">
+  <div class="txt">
+    <h2><it>Le dieci misure più grandi</it><en>The ten largest schemes</en></h2>
+    <p>
+      <it>Questo elenco copre <strong>l’intero registro</strong>, non solo gli aiuti green. Da sole le dieci misure valgono {{ bn(scheme_nums["total"]) }}, {{ il_pct(scheme_nums["total"] / tot * 100) }} del totale.</it>
+      <en>This list covers <strong>the whole register</strong>, not only green aid. On their own the ten schemes are worth {{ bn(scheme_nums["total"]) }}, {{ pct(scheme_nums["total"] / tot * 100) }} of the total.</en>
+    </p>
+    <p>
+      <it>{{ scheme_nums["crisis"].capitalize() }} sono nate per rispondere alle crisi, {{ scheme_nums["energy"] }} riguardano l’energia: il biometano del PNRR, che a giudicare dagli importi include 15 anni di tariffa, e il mercato della capacità.</it>
+      <en>{{ scheme_nums["crisis"].capitalize() }} were created to respond to the crises, {{ scheme_nums["energy"] }} concern energy: Recovery Plan biomethane, which the amounts indicate was booked with 15 years of tariff, and the capacity market.</en>
+    </p>
+    <p>
+      <it>Il Fondo di garanzia PMI compare più volte perché ogni regime approvato ha un proprio codice {{ sigla("CAR") }}.</it>
+      <en>The SME Guarantee Fund appears more than once because each approved scheme has its own {{ sigla("CAR") }} code.</en>
+    </p>
+  </div>
+  <div class="figs">{{ scheme_list() }}</div>
+</section>

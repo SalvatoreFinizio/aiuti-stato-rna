@@ -1,7 +1,7 @@
 {
   "totals": {
-    "esl_mld": 76.619,
-    "n_grants": 11735,
+    "esl_mld": 76.62,
+    "n_grants": 11742,
     "n_bene": 5525,
     "esl_green_mld": 7.425,
     "pct_green": 9.69
@@ -9,7 +9,7 @@
   "top_bene": [
     {
       "cf": "00811720580",
-      "denom": "ENEL - SPA",
+      "denom": "ENEL - SPA (CON ENEL PRODUZIONE S.P.A.)",
       "esl_mld": 12.0,
       "n": 1,
       "regione": "Lazio",
@@ -74,7 +74,7 @@
     {
       "cf": "00136440922",
       "denom": "SARAS S.P.A. O IN FORMA ESTESA SARAS S.P.A. - RAFFINERIE SARDE",
-      "esl_mld": 0.662,
+      "esl_mld": 0.6625,
       "n": 2,
       "regione": "Sardegna",
       "ateco": "C.19"
@@ -144,20 +144,20 @@
       "ateco": "M.70"
     },
     {
-      "cf": "01614640223",
-      "denom": "DOLOMITI ENERGIA HOLDING S.P.A.",
-      "esl_mld": 0.35,
-      "n": 1,
-      "regione": "Provincia Autonoma di Trento",
-      "ateco": "D.35"
-    },
-    {
       "cf": "00215120239",
       "denom": "AGSM AIM S.P.A.",
       "esl_mld": 0.35,
       "n": 2,
       "regione": "Veneto",
       "ateco": "M.70"
+    },
+    {
+      "cf": "01614640223",
+      "denom": "DOLOMITI ENERGIA HOLDING S.P.A.",
+      "esl_mld": 0.35,
+      "n": 1,
+      "regione": "Provincia Autonoma di Trento",
+      "ateco": "D.35"
     },
     {
       "cf": "01629050897",
@@ -178,7 +178,7 @@
     {
       "cf": "02356770988",
       "denom": "ILLUMIA S.P.A.",
-      "esl_mld": 0.282,
+      "esl_mld": 0.2823,
       "n": 24,
       "regione": "Emilia-Romagna",
       "ateco": "D.35"
@@ -186,7 +186,7 @@
     {
       "cf": "00152970935",
       "denom": "PRIMA SOLE COMPONENTS S.P.A.",
-      "esl_mld": 0.278,
+      "esl_mld": 0.2784,
       "n": 9,
       "regione": "Lazio",
       "ateco": "C.22"
@@ -206,97 +206,119 @@
       "n": 8,
       "regione": "Liguria",
       "ateco": "D.35"
+    },
+    {
+      "cf": "00521230011",
+      "denom": "C.L.N. - *COILS LAMIERE NASTRI S.P.A. SIGLABILE C.L.N.  S.P.A.",
+      "esl_mld": 0.2306,
+      "n": 3,
+      "regione": "Piemonte",
+      "ateco": "C.24"
+    },
+    {
+      "cf": "02149060978",
+      "denom": "\"E.S.TR.A. S.P.A. ENERGIA SERVIZI TERRITORIO AMBIENTE\" IN FORMA ABBREVIATA \"E.S.TR.A. S.P.A.\"",
+      "esl_mld": 0.205,
+      "n": 2,
+      "regione": "Toscana",
+      "ateco": "M.70"
+    },
+    {
+      "cf": "05412951005",
+      "denom": "VALENTINO S.P.A.",
+      "esl_mld": 0.2,
+      "n": 1,
+      "regione": "Lombardia",
+      "ateco": "C.14"
+    },
+    {
+      "cf": "13032990155",
+      "denom": "\"AEROPORTI DI ROMA S.P.A\"  IN FORMA ABBREVIATA \"ADR S.P.A\"",
+      "esl_mld": 0.2,
+      "n": 1,
+      "regione": "Lazio",
+      "ateco": "H.52"
+    },
+    {
+      "cf": "00154410369",
+      "denom": "C.M.B. SOCIETA' COOPERATIVA MURATORI E BRACCIANTI DI CARPI ABBREVIABILE IN C.M.B. SOCIETA' COOPERATIVA",
+      "esl_mld": 0.191,
+      "n": 8,
+      "regione": "Emilia-Romagna",
+      "ateco": "F.41"
     }
   ],
   "by_misura": [
     {
       "car": "16978",
       "titolo": "Garanzia Italia",
+      "concedente": "SACE SpA",
       "esl_mld": 42.069,
-      "n": 6433
+      "n": 6435
     },
     {
       "car": "24682",
       "titolo": "Garanzia SupportItalia",
+      "concedente": "SACE SpA",
       "esl_mld": 29.407,
       "n": 4256
     },
     {
       "car": "23404",
       "titolo": "Garanzia SupportItalia",
-      "esl_mld": 5.064,
+      "concedente": "SACE SpA",
+      "esl_mld": 5.0643,
       "n": 982
     },
     {
       "car": "24677",
       "titolo": "Riassicurazione Crediti Commerciali ex art. 35 DL 34 2020",
-      "esl_mld": 0.071,
-      "n": 45
+      "concedente": "SACE SpA",
+      "esl_mld": 0.0712,
+      "n": 50
     },
     {
       "car": "24680",
       "titolo": "Garanzia SupportItalia",
+      "concedente": "SACE SpA",
       "esl_mld": 0.008,
       "n": 5
     },
     {
       "car": "24678",
       "titolo": "Riassicurazione Caro Energia ex art. 8 DL 21 2022",
-      "esl_mld": 0.0,
+      "concedente": "SACE SpA",
+      "esl_mld": 0.0003,
       "n": 14
     }
   ],
   "by_year": {
-    "2021": {
-      "esl_mld": 31.024,
-      "n": 4215,
-      "green_mld": 2.135
-    },
-    "2022": {
-      "esl_mld": 16.281,
-      "n": 3219,
-      "green_mld": 3.159
-    },
-    "2023": {
-      "esl_mld": 26.88,
-      "n": 4239,
-      "green_mld": 1.756
-    },
-    "2024": {
-      "esl_mld": 2.433,
-      "n": 37,
-      "green_mld": 0.375
-    },
-    "2025": {
-      "esl_mld": 0.002,
-      "n": 21,
-      "green_mld": 0.0
-    },
-    "2026": {
-      "esl_mld": 0.0,
-      "n": 4,
-      "green_mld": 0.0
-    }
+    "2021": 31.0239,
+    "2022": 16.2808,
+    "2023": 26.8797,
+    "2024": 2.4332,
+    "2025": 0.0018,
+    "2026": 0.0004
   },
   "by_regione": [
     {
       "regione": "Lombardia",
-      "esl_mld": 18.231,
-      "n": 2774
+      "esl_mld": 18.2308,
+      "n": 2775
     },
     {
       "regione": "Lazio",
-      "esl_mld": 16.993,
-      "n": 985
+      "esl_mld": 16.9929,
+      "n": 989
     },
     {
       "regione": "Piemonte",
-      "esl_mld": 10.209,
-      "n": 898
+      "esl_mld": 10.2096,
+      "n": 899
     },
     {
       "regione": "Emilia-Romagna",
-      "esl_mld": 7.036,
+      "esl_mld": 7.0362,
       "n": 1597
     },
     {
@@ -306,27 +328,27 @@
     },
     {
       "regione": "Friuli-Venezia Giulia",
-      "esl_mld": 3.116,
+      "esl_mld": 3.1163,
       "n": 338
     },
     {
       "regione": "Toscana",
-      "esl_mld": 2.947,
+      "esl_mld": 2.9473,
       "n": 747
     },
     {
       "regione": "Campania",
-      "esl_mld": 2.651,
-      "n": 708
+      "esl_mld": 2.6508,
+      "n": 709
     },
     {
       "regione": "Liguria",
-      "esl_mld": 1.767,
+      "esl_mld": 1.7669,
       "n": 267
     },
     {
       "regione": "Sicilia",
-      "esl_mld": 1.323,
+      "esl_mld": 1.3232,
       "n": 269
     },
     {
@@ -336,99 +358,124 @@
     },
     {
       "regione": "Marche",
-      "esl_mld": 0.877,
+      "esl_mld": 0.8774,
       "n": 323
     },
     {
       "regione": "Sardegna",
-      "esl_mld": 0.866,
+      "esl_mld": 0.8664,
       "n": 102
     },
     {
       "regione": "Puglia",
-      "esl_mld": 0.852,
+      "esl_mld": 0.8516,
       "n": 342
     },
     {
       "regione": "Provincia Autonoma di Trento",
-      "esl_mld": 0.85,
+      "esl_mld": 0.8505,
       "n": 105
+    },
+    {
+      "regione": "Abruzzo",
+      "esl_mld": 0.7673,
+      "n": 235
+    },
+    {
+      "regione": "Provincia Autonoma di Bolzano/Bozen",
+      "esl_mld": 0.7551,
+      "n": 86
+    },
+    {
+      "regione": "Valle d'Aosta/Vallée d'Aoste",
+      "esl_mld": 0.1966,
+      "n": 21
+    },
+    {
+      "regione": "Basilicata",
+      "esl_mld": 0.1453,
+      "n": 25
+    },
+    {
+      "regione": "Calabria",
+      "esl_mld": 0.0871,
+      "n": 35
     }
   ],
   "by_ateco": [
     {
       "ateco": "M.70",
-      "esl_mld": 18.694,
+      "esl_mld": 18.6939,
       "n": 212
     },
     {
       "ateco": "C.29",
-      "esl_mld": 6.949,
+      "esl_mld": 6.9487,
       "n": 150
     },
     {
       "ateco": "G.46",
-      "esl_mld": 4.3,
+      "esl_mld": 4.3003,
       "n": 1393
     },
     {
       "ateco": "C.10",
-      "esl_mld": 3.231,
+      "esl_mld": 3.2313,
       "n": 949
     },
     {
       "ateco": "D.35",
-      "esl_mld": 3.133,
+      "esl_mld": 3.1328,
       "n": 415
     },
     {
       "ateco": "G.47",
-      "esl_mld": 2.633,
+      "esl_mld": 2.6334,
       "n": 635
     },
     {
       "ateco": "C.30",
-      "esl_mld": 2.536,
+      "esl_mld": 2.5356,
       "n": 105
     },
     {
       "ateco": "C.28",
-      "esl_mld": 2.349,
+      "esl_mld": 2.3492,
       "n": 603
     },
     {
       "ateco": "C.24",
-      "esl_mld": 2.305,
+      "esl_mld": 2.3047,
       "n": 349
     },
     {
       "ateco": "C.19",
-      "esl_mld": 2.141,
+      "esl_mld": 2.1415,
       "n": 41
     },
     {
       "ateco": "J.61",
-      "esl_mld": 2.106,
+      "esl_mld": 2.1059,
       "n": 18
     },
     {
       "ateco": "F.41",
-      "esl_mld": 1.993,
+      "esl_mld": 1.9932,
       "n": 307
     },
     {
       "ateco": "C.25",
-      "esl_mld": 1.962,
+      "esl_mld": 1.9621,
       "n": 658
     },
     {
       "ateco": "C.22",
-      "esl_mld": 1.383,
+      "esl_mld": 1.3827,
       "n": 365
     },
     {
       "ateco": "I.56",
-      "esl_mld": 1.044,
+      "esl_mld": 1.0441,
       "n": 147
     }
   ]

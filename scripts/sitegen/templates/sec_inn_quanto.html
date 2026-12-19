@@ -1,0 +1,15 @@
+<section class="sec chap c-innovazione" id="iv-quanto">
+  <div class="txt">
+    <h2><it>Quanto aiuto va a chi brevetta</it><en>How much aid goes to firms that patent</en></h2>
+    <p>
+      <it>Hanno almeno un brevetto <strong>{{ num(inn["M"]["n_pat_firms"]) }} imprese</strong> su {{ mln(inn["M"]["n_firms"] / 1e6, 2) }}. Sono poche, ma ricevono {{ bn(inn["M"]["pat_esl_mld"]) }}: la loro quota degli aiuti è circa {{ num(inn["ratio"]) }} volte la loro quota tra le imprese.</it>
+      <en><strong>{{ num(inn["M"]["n_pat_firms"]) }} firms</strong> out of {{ mln(inn["M"]["n_firms"] / 1e6, 2) }} hold at least one patent. They are few, but they received {{ bn(inn["M"]["pat_esl_mld"]) }}: their share of aid is about {{ num(inn["ratio"]) }} times their share of firms.</en>
+    </p>
+    <p>
+      <it>Le quote sono calcolate sui {{ bn(inn["M"]["tot_esl_mld"]) }} abbinati a un’impresa, non sul totale del registro. I brevetti sono contati per famiglia: tutti i depositi della stessa invenzione valgono uno.</it>
+      <en>Shares are computed on the {{ bn(inn["M"]["tot_esl_mld"]) }} matched to a firm, not on the register’s total. Patents are counted by family: all filings of the same invention count as one.</en>
+    </p>
+    {{ inn_facts() }}
+  </div>
+  <div class="figs">{{ inn_split() }}</div>
+</section>
