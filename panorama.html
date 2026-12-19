@@ -1,397 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aziende, settori e obiettivi — Aiuti di Stato · RNA</title>
-  <meta name="description" content="Chi riceve gli aiuti di Stato in Italia, in quali settori e per quali obiettivi: i tre sguardi sull'allocazione dei 502,1 miliardi del registro.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/news.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12/dist/d3-sankey.min.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aziende, settori e obiettivi | Aiuti di Stato</title>
+<meta name="description" content="Chi riceve gli aiuti di Stato in Italia, in quali settori e per quali obiettivi.">
+<link rel="alternate" hreflang="it" href="https://salvatorefinizio.github.io/aiuti-stato-rna/panorama.html">
+<link rel="alternate" hreflang="en" href="https://salvatorefinizio.github.io/aiuti-stato-rna/en/panorama.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 15V9h4v6z' fill='%2398b4f8'/%3E%3Cpath d='M6 15V1h4v14z' fill='%23e98c84'/%3E%3Cpath d='M11 15V6h4v9z' fill='%2375cca4'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/charts.css">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>tr.extra { display: table-row } [data-all], .csv { display: none } .plot, .hero-chart, .map-box { height: auto } .hero-text { position: static; padding-top: 56px }</style></noscript>
 </head>
-<body>
-
-<div class="subnav-wrap">
-  <div class="wrap subnav">
-    <a class="page-back" href="./index.html">← Tutti i temi</a>
-    <nav class="subnav-links" aria-label="Navigazione temi">
-      <a href="./panorama.html" class="active" aria-current="page">Panorama</a>
-      <a href="./geografia.html">Geografia</a>
-      <a href="./controllate.html">Controllate di Stato</a>
-      <a href="./quadro-giuridico.html">Quadro giuridico</a>
-      <a href="./green-digitale.html">Green &amp; digitale</a>
-      <a href="./innovazione.html">Innovazione</a>
-      <a href="./esploratore.html" style="color:var(--amber);">Esploratore ↗</a>
-    </nav>
-  </div>
-</div>
-
-<main>
-<div class="wrap">
-
-  <div class="home-hero">
-    <div class="hdr-badge" style="display:inline-block;margin-bottom:14px;">PANORAMA</div>
-    <h1 class="page-lead" style="font-size:34px;font-weight:700;">Aziende, settori e obiettivi</h1>
-    <p class="page-deck">
-      Tre sguardi sulla stessa cifra — € 502,1 miliardi di aiuti dal 2016: <strong>chi</strong> li riceve,
-      in quali <strong>settori</strong> finiscono e per quali <strong>obiettivi</strong> di policy sono concessi.
-    </p>
-    <p class="src"><abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> cumulato 2016–2025 · miliardi di euro</p>
-    <nav class="subnav-links" style="margin-left:0;margin-top:18px;gap:6px;" aria-label="Sezioni della pagina">
-      <a href="#az">① Top aziende</a>
-      <a href="#set">② Settori</a>
-      <a href="#ob">③ Obiettivi</a>
-    </nav>
-  </div>
-<!--GLOSSARY-->
-  <details class="glossary" style="margin:0 0 30px;">
-    <summary class="glossary-title">Acronimi in questa pagina<span class="gl-hint">7 termini · clicca per espandere</span></summary>
-    <div class="glossary-grid">
-      <div class="gl-item"><strong>ESL</strong> — Equivalente Sovvenzione Lorda: valore standardizzato UE del vantaggio economico netto per il beneficiario</div>
-      <div class="gl-item"><strong>ATECO</strong> — Classificazione delle Attività Economiche: versione italiana della NACE (es. C.28 macchinari, D.35 energia)</div>
-      <div class="gl-item"><strong>RNA</strong> — Registro Nazionale Aiuti di Stato: banca dati pubblica di tutte le misure di aiuto concesse in Italia</div>
-      <div class="gl-item"><strong>MEF</strong> — Ministero dell'Economia e delle Finanze</div>
-      <div class="gl-item"><strong>CDP</strong> — Cassa Depositi e Prestiti: istituto di promozione controllato dal MEF</div>
-      <div class="gl-item"><strong>GBER</strong> — General Block Exemption Regulation (Reg. UE 651/2014): esonera certe categorie di aiuto dalla notifica preventiva</div>
-      <div class="gl-item"><strong>SIEG</strong> — Servizi di Interesse Economico Generale</div>
-    </div>
-  </details>
-<!--/GLOSSARY-->
-
-  <!-- ① AZIENDE -->
-  <section id="az">
-    <div class="sec-hd">
-      <h2>① Chi riceve di più</h2>
-      <span class="sec-note">
-        <span style="display:inline-block;width:9px;height:9px;background:#1F5673;border-radius:2px;vertical-align:middle;"></span> controllo pubblico ·
-        <span style="display:inline-block;width:9px;height:9px;background:#B9B2A6;border-radius:2px;vertical-align:middle;"></span> privato
-      </span>
-    </div>
-
-    <div class="kpi-row" style="margin-bottom:22px;">
-      <div class="kpi">
-        <div class="kpi-label">Primo beneficiario</div>
-        <div class="kpi-val">€ 12,0</div>
-        <div class="kpi-sub">miliardi · ENEL SpA</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Primi 30 beneficiari</div>
-        <div class="kpi-val">12,1 %</div>
-        <div class="kpi-sub">del totale · ≈ 14,5 % escl. garanzie</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Quota pubblica · top 20</div>
-        <div class="kpi-val" id="kpi-pub">—</div>
-        <div class="kpi-sub">dell'<abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> totale va alle statali tra i primi 20</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Statali nei primi 20</div>
-        <div class="kpi-val" id="kpi-cnt">—</div>
-        <div class="kpi-sub">imprese a controllo <abbr title="Ministero dell'Economia">MEF</abbr>/<abbr title="Cassa Depositi e Prestiti">CDP</abbr></div>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-title">Top 20 beneficiari per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> · miliardi di euro</div>
-      <div class="card-sub">In blu le società a partecipazione statale diretta o tramite Cassa Depositi e Prestiti</div>
-      <div class="chart-h" style="height:560px;"><canvas id="beneficiariChart"></canvas></div>
-      <p class="note" style="margin-top:14px;">
-        * <abbr title="Probabile errore di inserimento del concedente">VERCELLI SRL</abbr> è un importo anomalo,
-        verosimilmente un errore di inserimento, riportato come da registro; BAR.MA SNC (€ 2,41 mld) è escluso come probabile errore.
-        «Controllo pubblico» = quota diretta MEF o tramite CDP; esclusi enti municipali (A2A) e minoranze (TIM, FiberCop).
-      </p>
-    </div>
-
-    <a class="soe-explore-cta" href="./controllate.html" style="margin-top:12px;">
-      <div>
-        <div class="cta-t">Approfondisci: le controllate di Stato</div>
-        <div class="cta-s">Il perimetro completo delle società a partecipazione MEF e CDP beneficiarie di aiuti — elenco, strumenti e geografia.</div>
-      </div>
-      <span class="cta-arr">→</span>
-    </a>
-  </section>
-
-  <!-- ② SETTORI -->
-  <section id="set">
-    <div class="sec-hd">
-      <h2>② Dove vanno, settore per settore</h2>
-      <span class="sec-note">Settore <abbr title="Classificazione delle Attività Economiche">ATECO</abbr> prevalente del beneficiario</span>
-    </div>
-    <p class="note" style="margin:0 0 18px 0; max-width:880px;">
-      La <strong>manifattura</strong> guida (€ 160 mld) ma quasi tutto è <strong>garanzia anticrisi</strong>:
-      il grosso degli aiuti settoriali è la risposta a COVID e crisi energetica, non politica industriale
-      ordinaria. L'unico grande settore prevalentemente <strong>strutturale</strong> è l'<strong>energia</strong>.
-    </p>
-
-    <div class="g2">
-      <div class="card">
-        <div class="card-title">Macro-settori per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr></div>
-        <div class="card-sub">Scomposto tra <span style="color:#C0622E;">risposta alle crisi</span> e <span style="color:#1F5673;">aiuti strutturali</span> · mld €</div>
-        <div class="chart-h" style="height:380px;"><canvas id="settChart"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Settori <abbr title="Classificazione delle Attività Economiche">ATECO</abbr> di dettaglio (divisioni)</div>
-        <div class="card-sub">Prime 15 divisioni per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> · mld €</div>
-        <ul class="ob-list" id="ateco-list" style="margin-top:4px;"></ul>
-      </div>
-    </div>
-
-    <div class="card" style="margin-top:12px;">
-      <div class="card-title">Flusso degli aiuti · base giuridica → strumento → settore</div>
-      <div class="card-sub">Spessore = <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · <span style="color:var(--amber);">passa il mouse su un nodo o un flusso</span></div>
-      <div style="overflow-x:auto;"><svg id="sankey-sett" width="1180" height="520" style="min-width:900px;"></svg></div>
-    </div>
-  </section>
-
-  <!-- ③ OBIETTIVI -->
-  <section id="ob">
-    <div class="sec-hd">
-      <h2>③ A quali finalità</h2>
-      <span class="sec-note">I 16 obiettivi <abbr title="Registro Nazionale Aiuti">RNA</abbr> in 7 macro-aree</span>
-    </div>
-    <p class="note" style="margin:0 0 18px 0; max-width:880px;">
-      Il quadro è dominato da una sola voce: la <strong>risposta alle crisi</strong> (COVID e Ucraina) vale
-      € 352 miliardi, il <strong>69 %</strong> del totale. La politica industriale «ordinaria» è il resto.
-    </p>
-
-    <div class="g2" style="align-items:start;">
-      <div class="card">
-        <div class="card-title">Le 7 macro-finalità per <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr></div>
-        <div class="card-sub">Miliardi di euro · quota sul totale</div>
-        <div class="chart-h" style="height:340px;"><canvas id="macroChart"></canvas></div>
-      </div>
-      <div class="card">
-        <div class="card-title">Evoluzione nel tempo</div>
-        <div class="card-sub">ESL per macro-finalità e anno · mld € · le crisi si vedono nei picchi 2020–2023</div>
-        <div class="chart-h" style="height:340px;"><canvas id="macroYearChart"></canvas></div>
-      </div>
-    </div>
-
-    <div class="card" style="margin-top:12px;">
-      <div class="card-title">Flusso · base giuridica → obiettivo di policy</div>
-      <div class="card-sub">Spessore = <abbr title="Equivalente Sovvenzione Lorda">ESL</abbr> mld € · <span style="color:var(--amber);">passa il mouse su un nodo o un flusso</span></div>
-      <div style="overflow-x:auto;"><svg id="sankey-obj" width="1080" height="470" style="min-width:860px;"></svg></div>
-    </div>
-    <p class="note" style="max-width:900px;">
-      I due grandi quadri temporanei — <strong>COVID-19</strong> (€ 277 mld) e <strong>Ucraina/TCTF</strong>
-      (€ 73 mld) — alimentano quasi per intero la «risposta alle crisi». La politica strutturale passa da
-      GBER e de minimis, distribuiti tra imprese, coesione e lavoro.
-    </p>
-  </section>
-
-</div>
-</main>
-
-<footer>
+<body class="p-panorama chap c-panorama">
+<a class="vh" href="#main">Vai al contenuto</a>
+<header class="top">
   <div class="wrap">
-    <div class="foot">
-      <span><abbr title="Registro Nazionale Aiuti di Stato">RNA</abbr> Aiuti di Stato · Mag 2016 – Dic 2025 · Elaborazione propria</span>
-      <div class="foot-links">
-        <a href="index.html">Home</a>
-        <a href="dashboard.html">Tutto in una pagina</a>
-        <a href="esploratore.html">Esploratore</a>
-      </div>
-    </div>
+    <a class="mark" href="index.html">Aiuti di Stato</a>
+    <nav class="nav" aria-label="Temi"><a href="panorama.html" aria-current=page>Panorama</a><a href="geografia.html">Geografia</a><a href="controllate.html">Partecipate</a><a href="quadro-giuridico.html">Quadro giuridico</a><a href="green-digitale.html">Green e digitale</a><a href="innovazione.html">Innovazione</a><a href="esploratore.html">Esploratore</a></nav>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Temi"><a href="panorama.html" aria-current=page>Panorama</a><a href="geografia.html">Geografia</a><a href="controllate.html">Partecipate</a><a href="quadro-giuridico.html">Quadro giuridico</a><a href="green-digitale.html">Green e digitale</a><a href="innovazione.html">Innovazione</a><a href="esploratore.html">Esploratore</a></nav></details>
+    <a class="lang" href="en/panorama.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+<main id="main">
+<div class="band"><div class="wrap">
+    <h1>Aziende, settori e obiettivi</h1>
+    <p class="deck">
+      Tre sguardi sulla stessa cifra, 575,8 miliardi di aiuti dal 2016: chi li riceve, in quali settori finiscono e per quali obiettivi sono concessi.
+      
+    </p>
+</div></div>
+<div class="wrap">
+  <div class="page-head">
+    <div class="ruler"><div class="ruler-ticks" aria-hidden="true"><span class="" style="left:0.000%">0</span><span class="odd" style="left:17.366%">100</span><span class="" style="left:34.732%">200</span><span class="odd" style="left:52.098%">300</span><span class="" style="left:69.463%">400</span><span class="odd" style="left:86.829%">500</span><span class="end">575,8 mld</span></div><div class="bar" role="img" aria-label="risposta alle crisi 353,7 mld, altri obiettivi 125,2 mld, ambiente ed energia 96,9 mld su 575,8 mld"><i style="width:61.430%;background:var(--red)"></i><i style="width:21.746%;background:var(--blue)"></i><i style="width:16.824%;background:var(--green)"></i></div><div class="key"><span><i style="background:var(--red)"></i><b>353,7 mld</b> risposta alle crisi</span><span><i style="background:var(--blue)"></i><b>125,2 mld</b> altri obiettivi</span><span><i style="background:var(--green)"></i><b>96,9 mld</b> ambiente ed energia</span></div></div>
+    <details class="gloss"><summary>Sigle usate in questa pagina</summary><dl><div><dt>ATECO</dt><dd>Classificazione delle attività economiche, versione italiana della NACE Rev. 2 (C.28 macchinari, D.35 energia). Accanto al nome di una società è il settore indicato in un suo aiuto recente, non sempre l’attività principale</dd></div><div><dt>MEF</dt><dd>Ministero dell’Economia e delle Finanze</dd></div><div><dt>GBER</dt><dd>General Block Exemption Regulation, Reg. UE 651/2014: esonera certe categorie di aiuto dalla notifica preventiva</dd></div><div><dt>SIEG</dt><dd>Servizi di Interesse Economico Generale</dd></div><div><dt>MACSE</dt><dd>Meccanismo di approvvigionamento a termine di nuova capacità di stoccaggio elettrico</dd></div><div><dt>SACE</dt><dd>Servizi Assicurativi del Commercio Estero, società del MEF: assicura le esportazioni e garantisce i prestiti alle imprese</dd></div><div><dt>PNRR</dt><dd>Piano Nazionale di Ripresa e Resilienza, finanziato da Next Generation EU</dd></div></dl></details>
+  </div>
+</div>
+<nav class="toc" aria-label="In questa pagina"><div class="wrap"><a href="#chi">Chi riceve di più</a><a href="#settori-sez">Settori</a><a href="#obiettivi-sez">Obiettivi</a></div></nav>
+<div class="wrap">
+<section class="sec chap c-panorama" id="chi">
+  <div class="txt">
+    <h2>Chi riceve di più</h2>
+    <p>
+      In testa ci sono imprese dell’energia, delle reti e dell’auto. <strong>Dieci delle prime venti</strong> sono partecipate pubbliche: tra gli azionisti hanno il MEF, Cassa Depositi e Prestiti o un gruppo come Eni e Poste. In STMicroelectronics la quota è indiretta, circa il 14%.
+      
+    </p>
+    <p>
+      Molti importi comprendono garanzie SACE contate per intero: 12,0 dei 18,1 mld di Enel, 6,3 dei 6,4 mld di Stellantis.
+      
+    </p>
+    <dl class="facts"><div><dt>Primo beneficiario, Enel</dt><dd>18,1 mld</dd></div><div><dt>Quota dei primi 30<small>12,3% senza contare le garanzie</small></dt><dd>11,0%</dd></div><div><dt>Partecipate pubbliche nei primi 20<small>ricevono il 6,0% di tutti gli aiuti</small></dt><dd>10</dd></div></dl>
+    <a class="more" href="controllate.html">Le partecipate pubbliche nel dettaglio</a>
+  </div>
+  <div class="figs"><figure class="fig" id="top20"><div class="fig-head"><h3>I venti maggiori beneficiari</h3><p>Miliardi di euro</p><div class="key"><span><i style="background:var(--s0)"></i>Partecipate pubbliche</span><span><i style="background:var(--s1)"></i>Altri</span></div></div><div class="rank" style="--rows:20"><ol><li><span class="l" title="Enel (con Enel Produzione)">Enel (con Enel Produzione)</span><span class="v">18,1</span></li><li><span class="l" title="Stellantis Europe (ex FCA Italy)">Stellantis Europe (ex FCA Italy)</span><span class="v">6,4</span></li><li><span class="l" title="Open Fiber">Open Fiber</span><span class="v">4,0</span></li><li><span class="l" title="Edison">Edison</span><span class="v">3,2</span></li><li><span class="l" title="FiberCop">FiberCop</span><span class="v">3,1</span></li><li><span class="l" title="STMicroelectronics">STMicroelectronics</span><span class="v">2,6</span></li><li><span class="l" title="TIM">TIM</span><span class="v">2,4</span></li><li><span class="l" title="A2A">A2A</span><span class="v">2,3</span></li><li><span class="l" title="Fincantieri">Fincantieri</span><span class="v">2,0</span></li><li><span class="l" title="TTEP Ostiglia (ex EP)">TTEP Ostiglia (ex EP)</span><span class="v">1,9</span></li><li><span class="l" title="Snam">Snam</span><span class="v">1,8</span></li><li><span class="l" title="Silicon Box">Silicon Box</span><span class="v">1,3</span></li><li><span class="l" title="Saipem">Saipem</span><span class="v">1,2</span></li><li><span class="l" title="Costa Crociere">Costa Crociere</span><span class="v">1,2</span></li><li><span class="l" title="Poste Italiane">Poste Italiane</span><span class="v">1,0</span></li><li><span class="l" title="EP Centrale Tavazzano">EP Centrale Tavazzano</span><span class="v">1,0</span></li><li><span class="l" title="Eni">Eni</span><span class="v">0,9</span></li><li><span class="l" title="BYS Impianti (biometano)">BYS Impianti (biometano)</span><span class="v">0,9</span></li><li><span class="l" title="Acciaierie d’Italia">Acciaierie d’Italia</span><span class="v">0,8</span></li><li><span class="l" title="Acciaieria Arvedi">Acciaieria Arvedi</span><span class="v">0,8</span></li></ol><div class="rank-bars" data-chart="ranked"><script type="application/json">{"rows":[{"l":"Enel (con Enel Produzione)","v":18.0583,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Lazio","Partecipata pubblica"]},{"l":"Stellantis Europe (ex FCA Italy)","v":6.3834,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Piemonte","Non è tra le partecipate pubbliche"]},{"l":"Open Fiber","v":3.9845,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Lombardia","Partecipata pubblica"]},{"l":"Edison","v":3.2463,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lombardia","Non è tra le partecipate pubbliche"]},{"l":"FiberCop","v":3.0672,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lombardia","Non è tra le partecipate pubbliche"]},{"l":"STMicroelectronics","v":2.6279,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Lombardia","Partecipata pubblica"]},{"l":"TIM","v":2.3699,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Valle d’Aosta","Partecipata pubblica"]},{"l":"A2A","v":2.3065,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lombardia","Non è tra le partecipate pubbliche"]},{"l":"Fincantieri","v":2.0038,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Friuli-Venezia Giulia","Partecipata pubblica"]},{"l":"TTEP Ostiglia (ex EP)","v":1.8568,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lazio","Non è tra le partecipate pubbliche"]},{"l":"Snam","v":1.8134,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Emilia-Romagna","Partecipata pubblica"]},{"l":"Silicon Box","v":1.3225,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Piemonte","Non è tra le partecipate pubbliche"]},{"l":"Saipem","v":1.2408,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Lombardia","Partecipata pubblica"]},{"l":"Costa Crociere","v":1.2084,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Liguria","Non è tra le partecipate pubbliche"]},{"l":"Poste Italiane","v":1.0025,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Lazio","Partecipata pubblica"]},{"l":"EP Centrale Tavazzano","v":0.9991,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lazio","Non è tra le partecipate pubbliche"]},{"l":"Eni","v":0.9051,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Sicilia","Partecipata pubblica"]},{"l":"BYS Impianti (biometano)","v":0.8826,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lombardia","Non è tra le partecipate pubbliche"]},{"l":"Acciaierie d’Italia","v":0.8311,"c":"var(--s0)","tip":["Regione dell’ultimo aiuto: Lombardia","Partecipata pubblica"]},{"l":"Acciaieria Arvedi","v":0.8062,"c":"var(--s1)","tip":["Regione dell’ultimo aiuto: Lombardia","Non è tra le partecipate pubbliche"]}],"unit":"mld","dec":1}</script></div></div><div class="fig-foot"><p class="note">Vercelli srl (3,05 mld) e BAR.MA snc (2,41), con ogni probabilità errori di inserimento, sono escluse dalla classifica e restano nei totali. Le partecipate pubbliche sono quelle dell’elenco del MEF e sette aggiunte: non ne fanno parte le società dei comuni (A2A) né FiberCop, di cui il MEF ha una quota.</p><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="top20"><thead><tr><th scope=col>Beneficiario</th><th scope=col>Regione dell’ultimo aiuto</th><th scope=col>ATECO</th><th scope=col>Partecipata pubblica</th><th class=num scope=col>mld €</th></tr></thead><tbody><tr><td>Enel (con Enel Produzione)</td><td>Lazio</td><td>D.35</td><td>sì</td><td class="num" data-v="18.0583">18,058</td></tr><tr><td>Stellantis Europe (ex FCA Italy)</td><td>Piemonte</td><td>C.29</td><td>no</td><td class="num" data-v="6.3834">6,383</td></tr><tr><td>Open Fiber</td><td>Lombardia</td><td>J.61</td><td>sì</td><td class="num" data-v="3.9845">3,985</td></tr><tr><td>Edison</td><td>Lombardia</td><td>D.35</td><td>no</td><td class="num" data-v="3.2463">3,246</td></tr><tr><td>FiberCop</td><td>Lombardia</td><td>J.61</td><td>no</td><td class="num" data-v="3.0672">3,067</td></tr><tr><td>STMicroelectronics</td><td>Lombardia</td><td>C.26</td><td>sì</td><td class="num" data-v="2.6279">2,628</td></tr><tr><td>TIM</td><td>Valle d’Aosta</td><td>J.61</td><td>sì</td><td class="num" data-v="2.3699">2,370</td></tr><tr><td>A2A</td><td>Lombardia</td><td>M.72</td><td>no</td><td class="num" data-v="2.3065">2,307</td></tr><tr><td>Fincantieri</td><td>Friuli-Venezia Giulia</td><td>C.30</td><td>sì</td><td class="num" data-v="2.0038">2,004</td></tr><tr><td>TTEP Ostiglia (ex EP)</td><td>Lazio</td><td>D.35</td><td>no</td><td class="num" data-v="1.8568">1,857</td></tr><tr><td>Snam</td><td>Emilia-Romagna</td><td>M.70</td><td>sì</td><td class="num" data-v="1.8134">1,813</td></tr><tr><td>Silicon Box</td><td>Piemonte</td><td>C.26</td><td>no</td><td class="num" data-v="1.3225">1,323</td></tr><tr><td>Saipem</td><td>Lombardia</td><td>B.09</td><td>sì</td><td class="num" data-v="1.2408">1,241</td></tr><tr><td>Costa Crociere</td><td>Liguria</td><td>H.50</td><td>no</td><td class="num" data-v="1.2084">1,208</td></tr><tr><td>Poste Italiane</td><td>Lazio</td><td>D.35</td><td>sì</td><td class="num" data-v="1.0025">1,002</td></tr><tr><td>EP Centrale Tavazzano</td><td>Lazio</td><td>D.35</td><td>no</td><td class="num" data-v="0.9991">0,999</td></tr><tr><td>Eni</td><td>Sicilia</td><td>M.72</td><td>sì</td><td class="num" data-v="0.9051">0,905</td></tr><tr><td>BYS Impianti (biometano)</td><td>Lombardia</td><td>D.35</td><td>no</td><td class="num" data-v="0.8826">0,883</td></tr><tr><td>Acciaierie d’Italia</td><td>Lombardia</td><td>C.24</td><td>sì</td><td class="num" data-v="0.8311">0,831</td></tr><tr><td>Acciaieria Arvedi</td><td>Lombardia</td><td>C.24</td><td>no</td><td class="num" data-v="0.8062">0,806</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure></div>
+</section>
+
+
+
+
+<section class="sec chap c-panorama" id="settori-sez">
+  <div class="txt">
+    <h2>Dove vanno, settore per settore</h2>
+    <p>
+      La <strong>manifattura</strong> guida con 169 miliardi, ma per oltre due terzi è risposta a COVID e crisi energetica, non politica industriale ordinaria.
+      
+    </p>
+    <p>
+      Tra i sette settori maggiori l’<strong>energia</strong> è l’unico in cui prevalgono gli aiuti ordinari. È salita al terzo posto nel 2026 con il biometano del PNRR: 37,6 mld nell’anno, 40,7 in tutto, che a giudicare dagli importi includono l’intera tariffa di 15 anni.
+      
+    </p>
+  </div>
+  <div class="figs"><figure class="fig" id="settori"><div class="fig-head"><h3>Aiuti per settore</h3><p>Miliardi di euro, settore indicato in ogni concessione</p><div class="key"><span><i style="background:var(--red)"></i>Risposta alle crisi</span><span><i style="background:var(--s1)"></i>Aiuti ordinari</span></div></div><div class="rank" style="--rows:11"><ol><li><span class="l" title="Manifattura">Manifattura</span><span class="v">168,8</span></li><li><span class="l" title="Commercio">Commercio</span><span class="v">81,6</span></li><li><span class="l" title="Energia">Energia</span><span class="v">81,0</span></li><li><span class="l" title="Servizi">Servizi</span><span class="v">66,0</span></li><li><span class="l" title="Costruzioni">Costruzioni</span><span class="v">44,4</span></li><li><span class="l" title="Turismo">Turismo</span><span class="v">36,8</span></li><li><span class="l" title="Trasporti">Trasporti</span><span class="v">29,1</span></li><li><span class="l" title="ICT e media">ICT e media</span><span class="v">26,6</span></li><li><span class="l" title="Altri">Altri</span><span class="v">24,0</span></li><li><span class="l" title="Sanità">Sanità</span><span class="v">10,0</span></li><li><span class="l" title="Agricoltura">Agricoltura</span><span class="v">7,5</span></li></ol><div class="rank-bars" data-chart="ranked"><script type="application/json">{"rows":[{"l":"Manifattura","v":168.82,"parts":[114.96,53.86]},{"l":"Commercio","v":81.61,"parts":[69.51,12.1]},{"l":"Energia","v":81.04,"parts":[5.1,75.94]},{"l":"Servizi","v":65.97,"parts":[52.24,13.73]},{"l":"Costruzioni","v":44.44,"parts":[32.15,12.29]},{"l":"Turismo","v":36.79,"parts":[26.91,9.87]},{"l":"Trasporti","v":29.07,"parts":[16.55,12.52]},{"l":"ICT e media","v":26.64,"parts":[9.51,17.13]},{"l":"Altri","v":23.96,"parts":[15.19,8.78]},{"l":"Sanità","v":10.04,"parts":[6.82,3.22]},{"l":"Agricoltura","v":7.47,"parts":[3.16,4.31]}],"unit":"mld","dec":1,"series":[{"label":"Risposta alle crisi","c":"var(--red)"},{"label":"Aiuti ordinari","c":"var(--s1)"}]}</script></div></div><div class="fig-foot"><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="settori"><thead><tr><th scope=col>Settore</th><th class=num scope=col>crisi, mld €</th><th class=num scope=col>ordinari, mld €</th><th class=num scope=col>totale, mld €</th></tr></thead><tbody><tr><td>Manifattura</td><td class="num" data-v="114.96">114,96</td><td class="num" data-v="53.86">53,86</td><td class="num" data-v="168.82">168,82</td></tr><tr><td>Commercio</td><td class="num" data-v="69.51">69,51</td><td class="num" data-v="12.1">12,10</td><td class="num" data-v="81.61">81,61</td></tr><tr><td>Energia</td><td class="num" data-v="5.1">5,10</td><td class="num" data-v="75.94">75,94</td><td class="num" data-v="81.04">81,04</td></tr><tr><td>Servizi</td><td class="num" data-v="52.24">52,24</td><td class="num" data-v="13.73">13,73</td><td class="num" data-v="65.97">65,97</td></tr><tr><td>Costruzioni</td><td class="num" data-v="32.15">32,15</td><td class="num" data-v="12.29">12,29</td><td class="num" data-v="44.44">44,44</td></tr><tr><td>Turismo</td><td class="num" data-v="26.91">26,91</td><td class="num" data-v="9.87">9,87</td><td class="num" data-v="36.79">36,79</td></tr><tr><td>Trasporti</td><td class="num" data-v="16.55">16,55</td><td class="num" data-v="12.52">12,52</td><td class="num" data-v="29.07">29,07</td></tr><tr><td>ICT e media</td><td class="num" data-v="9.51">9,51</td><td class="num" data-v="17.13">17,13</td><td class="num" data-v="26.64">26,64</td></tr><tr><td>Altri</td><td class="num" data-v="15.19">15,19</td><td class="num" data-v="8.78">8,78</td><td class="num" data-v="23.96">23,96</td></tr><tr><td>Sanità</td><td class="num" data-v="6.82">6,82</td><td class="num" data-v="3.22">3,22</td><td class="num" data-v="10.04">10,04</td></tr><tr><td>Agricoltura</td><td class="num" data-v="3.16">3,16</td><td class="num" data-v="4.31">4,31</td><td class="num" data-v="7.47">7,47</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure><figure class="fig" id="ateco"><div class="fig-head"><h3>Le quindici divisioni ATECO più sostenute</h3><p>Miliardi di euro e quota del totale</p></div><div class="rank two" style="--rows:15;--lw:280px"><div class="rank-head"><span style="grid-column:3">mld €</span><span>quota</span></div><ol><li><span class="l" title="Energia elettrica e gas">Energia elettrica e gas<small>D.35</small></span><span class="v">81,0</span><span class="p">14%</span></li><li><span class="l" title="Commercio all’ingrosso">Commercio all’ingrosso<small>G.46</small></span><span class="v">42,2</span><span class="p">7%</span></li><li><span class="l" title="Commercio al dettaglio">Commercio al dettaglio<small>G.47</small></span><span class="v">28,9</span><span class="p">5%</span></li><li><span class="l" title="Prodotti in metallo">Prodotti in metallo<small>C.25</small></span><span class="v">24,1</span><span class="p">4%</span></li><li><span class="l" title="Holding e direzione aziendale">Holding e direzione aziendale<small>M.70</small></span><span class="v">22,6</span><span class="p">4%</span></li><li><span class="l" title="Ristorazione">Ristorazione<small>I.56</small></span><span class="v">21,4</span><span class="p">4%</span></li><li><span class="l" title="Costruzione di edifici">Costruzione di edifici<small>F.41</small></span><span class="v">20,7</span><span class="p">4%</span></li><li><span class="l" title="Industrie alimentari">Industrie alimentari<small>C.10</small></span><span class="v">20,1</span><span class="p">3%</span></li><li><span class="l" title="Costruzioni specializzate">Costruzioni specializzate<small>F.43</small></span><span class="v">17,2</span><span class="p">3%</span></li><li><span class="l" title="Macchinari e apparecchi">Macchinari e apparecchi<small>C.28</small></span><span class="v">15,7</span><span class="p">3%</span></li><li><span class="l" title="Alberghi e alloggio">Alberghi e alloggio<small>I.55</small></span><span class="v">15,4</span><span class="p">3%</span></li><li><span class="l" title="Trasporto terrestre">Trasporto terrestre<small>H.49</small></span><span class="v">14,7</span><span class="p">3%</span></li><li><span class="l" title="Metallurgia">Metallurgia<small>C.24</small></span><span class="v">12,1</span><span class="p">2%</span></li><li><span class="l" title="Commercio autoveicoli">Commercio autoveicoli<small>G.45</small></span><span class="v">10,5</span><span class="p">2%</span></li><li><span class="l" title="Attività immobiliari">Attività immobiliari<small>L.68</small></span><span class="v">10,5</span><span class="p">2%</span></li></ol><div class="rank-bars" data-chart="ranked"><script type="application/json">{"rows":[{"l":"Energia elettrica e gas","v":81.039},{"l":"Commercio all’ingrosso","v":42.233},{"l":"Commercio al dettaglio","v":28.88},{"l":"Prodotti in metallo","v":24.092},{"l":"Holding e direzione aziendale","v":22.648},{"l":"Ristorazione","v":21.353},{"l":"Costruzione di edifici","v":20.749},{"l":"Industrie alimentari","v":20.068},{"l":"Costruzioni specializzate","v":17.16},{"l":"Macchinari e apparecchi","v":15.747},{"l":"Alberghi e alloggio","v":15.434},{"l":"Trasporto terrestre","v":14.68},{"l":"Metallurgia","v":12.07},{"l":"Commercio autoveicoli","v":10.5},{"l":"Attività immobiliari","v":10.482}],"unit":"mld","dec":1}</script></div></div><div class="fig-foot"><p class="note">La ristorazione comprende i 2,41 mld di BAR.MA snc, un probabile errore di inserimento: senza, vale 18,9 mld e passa dal sesto all’ottavo posto.</p><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="ateco"><thead><tr><th scope=col>Divisione</th><th scope=col>ATECO</th><th class=num scope=col>mld €</th><th class=num scope=col>quota %</th></tr></thead><tbody><tr><td>Energia elettrica e gas</td><td>D.35</td><td class="num" data-v="81.039">81,04</td><td class="num" data-v="14.0731">14,1</td></tr><tr><td>Commercio all’ingrosso</td><td>G.46</td><td class="num" data-v="42.233">42,23</td><td class="num" data-v="7.33412">7,3</td></tr><tr><td>Commercio al dettaglio</td><td>G.47</td><td class="num" data-v="28.88">28,88</td><td class="num" data-v="5.01526">5,0</td></tr><tr><td>Prodotti in metallo</td><td>C.25</td><td class="num" data-v="24.092">24,09</td><td class="num" data-v="4.18378">4,2</td></tr><tr><td>Holding e direzione aziendale</td><td>M.70</td><td class="num" data-v="22.648">22,65</td><td class="num" data-v="3.93302">3,9</td></tr><tr><td>Ristorazione</td><td>I.56</td><td class="num" data-v="21.353">21,35</td><td class="num" data-v="3.70813">3,7</td></tr><tr><td>Costruzione di edifici</td><td>F.41</td><td class="num" data-v="20.749">20,75</td><td class="num" data-v="3.60324">3,6</td></tr><tr><td>Industrie alimentari</td><td>C.10</td><td class="num" data-v="20.068">20,07</td><td class="num" data-v="3.48498">3,5</td></tr><tr><td>Costruzioni specializzate</td><td>F.43</td><td class="num" data-v="17.16">17,16</td><td class="num" data-v="2.97998">3,0</td></tr><tr><td>Macchinari e apparecchi</td><td>C.28</td><td class="num" data-v="15.747">15,75</td><td class="num" data-v="2.7346">2,7</td></tr><tr><td>Alberghi e alloggio</td><td>I.55</td><td class="num" data-v="15.434">15,43</td><td class="num" data-v="2.68024">2,7</td></tr><tr><td>Trasporto terrestre</td><td>H.49</td><td class="num" data-v="14.68">14,68</td><td class="num" data-v="2.54931">2,5</td></tr><tr><td>Metallurgia</td><td>C.24</td><td class="num" data-v="12.07">12,07</td><td class="num" data-v="2.09606">2,1</td></tr><tr><td>Commercio autoveicoli</td><td>G.45</td><td class="num" data-v="10.5">10,50</td><td class="num" data-v="1.82341">1,8</td></tr><tr><td>Attività immobiliari</td><td>L.68</td><td class="num" data-v="10.482">10,48</td><td class="num" data-v="1.82029">1,8</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure></div>
+  <figure class="fig wide" id="flusso-settori"><div class="fig-head"><h3>Dalla regola europea allo strumento, fino al settore</h3><p>Lo spessore è in miliardi di euro. A sinistra i colori sono quelli delle regole, in rosso chiaro i quadri COVID-19 e Ucraina; a destra quelli degli strumenti</p></div><p class="note narrow" style="margin-bottom:8px">Scorri di lato per vedere strumenti e settori</p><div class="plot scroll-x" data-chart="flow" style="--h:560px" role="img" aria-label="Diagramma di flusso: dalla base giuridica allo strumento al settore"><script type="application/json">{"nodes":[{"name":"De minimis","col":0,"c":"var(--violet)"},{"name":"GBER","col":0,"c":"var(--yellow)"},{"name":"Quadro COVID","col":0,"c":"var(--red)"},{"name":"Quadro Ucraina","col":0,"c":"var(--red)"},{"name":"Altri notificati","col":0,"c":"var(--blue)"},{"name":"SIEG","col":0,"c":"var(--orange)"},{"name":"Garanzie","col":1,"c":"var(--yellow)"},{"name":"Sovvenzioni","col":1,"c":"var(--blue)"},{"name":"Crediti d’imposta","col":1,"c":"var(--violet)"},{"name":"Finanziamento del rischio","col":1,"c":"var(--orange)"},{"name":"Prestiti","col":1,"c":"var(--sky)"},{"name":"Manifattura","col":2,"c":"var(--slate)"},{"name":"Commercio","col":2,"c":"var(--slate)"},{"name":"Energia","col":2,"c":"var(--slate)"},{"name":"Servizi","col":2,"c":"var(--slate)"},{"name":"Costruzioni","col":2,"c":"var(--slate)"},{"name":"Turismo","col":2,"c":"var(--slate)"},{"name":"Trasporti","col":2,"c":"var(--slate)"},{"name":"ICT e media","col":2,"c":"var(--slate)"},{"name":"Altri","col":2,"c":"var(--slate)"},{"name":"Sanità","col":2,"c":"var(--slate)"},{"name":"Agricoltura","col":2,"c":"var(--slate)"}],"links":[{"source":2,"target":6,"value":221.71},{"source":4,"target":7,"value":94.82},{"source":3,"target":6,"value":60.53},{"source":1,"target":7,"value":39.7},{"source":2,"target":7,"value":25.78},{"source":4,"target":8,"value":23.73},{"source":2,"target":8,"value":22.24},{"source":1,"target":8,"value":19.94},{"source":0,"target":7,"value":18.46},{"source":3,"target":8,"value":11.89},{"source":0,"target":6,"value":11.63},{"source":2,"target":9,"value":6.44},{"source":0,"target":8,"value":6.34},{"source":5,"target":7,"value":3.0},{"source":0,"target":10,"value":1.86},{"source":3,"target":7,"value":1.74},{"source":1,"target":6,"value":1.66},{"source":1,"target":10,"value":1.41},{"source":2,"target":10,"value":1.39},{"source":0,"target":9,"value":1.0},{"source":6,"target":11,"value":105.12},{"source":7,"target":13,"value":75.86},{"source":6,"target":12,"value":60.97},{"source":6,"target":14,"value":44.67},{"source":7,"target":11,"value":31.45},{"source":8,"target":11,"value":28.4},{"source":6,"target":15,"value":27.69},{"source":6,"target":16,"value":14.36},{"source":7,"target":14,"value":13.13},{"source":6,"target":17,"value":13.06},{"source":7,"target":16,"value":12.32},{"source":7,"target":18,"value":11.05},{"source":8,"target":12,"value":10.33},{"source":6,"target":19,"value":9.44},{"source":7,"target":19,"value":9.2},{"source":8,"target":16,"value":8.7},{"source":7,"target":15,"value":8.37},{"source":6,"target":18,"value":8.13},{"source":8,"target":17,"value":8.08},{"source":7,"target":12,"value":7.84},{"source":7,"target":17,"value":7.56},{"source":8,"target":14,"value":7.09},{"source":8,"target":18,"value":7.06},{"source":8,"target":15,"value":6.9},{"source":6,"target":13,"value":4.96},{"source":6,"target":20,"value":4.72},{"source":7,"target":21,"value":4.56},{"source":8,"target":19,"value":4.31},{"source":8,"target":20,"value":2.96},{"source":6,"target":21,"value":2.51},{"source":10,"target":11,"value":2.34},{"source":7,"target":20,"value":2.16},{"source":9,"target":12,"value":1.97},{"source":9,"target":11,"value":1.51},{"source":9,"target":15,"value":1.14},{"source":9,"target":16,"value":0.83},{"source":9,"target":14,"value":0.79},{"source":9,"target":19,"value":0.71},{"source":10,"target":16,"value":0.58},{"source":10,"target":12,"value":0.51},{"source":10,"target":15,"value":0.34},{"source":10,"target":19,"value":0.32}],"pad":14,"left":140,"right":150}</script></div><div class="fig-foot"><p class="note">Sono omessi i flussi sotto 0,3 mld, 2,4 mld in tutto: i totali accanto ai nomi contano solo quelli visibili.</p><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="flusso-settori"><thead><tr><th scope=col>Da</th><th scope=col>A</th><th class=num scope=col>mld €</th></tr></thead><tbody><tr><td>Quadro COVID</td><td>Garanzie</td><td class="num" data-v="221.71">221,71</td></tr><tr><td>Garanzie</td><td>Manifattura</td><td class="num" data-v="105.12">105,12</td></tr><tr><td>Altri notificati</td><td>Sovvenzioni</td><td class="num" data-v="94.82">94,82</td></tr><tr><td>Sovvenzioni</td><td>Energia</td><td class="num" data-v="75.86">75,86</td></tr><tr><td>Garanzie</td><td>Commercio</td><td class="num" data-v="60.97">60,97</td></tr><tr><td>Quadro Ucraina</td><td>Garanzie</td><td class="num" data-v="60.53">60,53</td></tr><tr><td>Garanzie</td><td>Servizi</td><td class="num" data-v="44.67">44,67</td></tr><tr><td>GBER</td><td>Sovvenzioni</td><td class="num" data-v="39.7">39,70</td></tr><tr><td>Sovvenzioni</td><td>Manifattura</td><td class="num" data-v="31.45">31,45</td></tr><tr><td>Crediti d’imposta</td><td>Manifattura</td><td class="num" data-v="28.4">28,40</td></tr><tr><td>Garanzie</td><td>Costruzioni</td><td class="num" data-v="27.69">27,69</td></tr><tr><td>Quadro COVID</td><td>Sovvenzioni</td><td class="num" data-v="25.78">25,78</td></tr><tr><td>Altri notificati</td><td>Crediti d’imposta</td><td class="num" data-v="23.73">23,73</td></tr><tr><td>Quadro COVID</td><td>Crediti d’imposta</td><td class="num" data-v="22.24">22,24</td></tr><tr><td>GBER</td><td>Crediti d’imposta</td><td class="num" data-v="19.94">19,94</td></tr><tr><td>De minimis</td><td>Sovvenzioni</td><td class="num" data-v="18.46">18,46</td></tr><tr><td>Garanzie</td><td>Turismo</td><td class="num" data-v="14.36">14,36</td></tr><tr><td>Sovvenzioni</td><td>Servizi</td><td class="num" data-v="13.13">13,13</td></tr><tr><td>Garanzie</td><td>Trasporti</td><td class="num" data-v="13.06">13,06</td></tr><tr><td>Sovvenzioni</td><td>Turismo</td><td class="num" data-v="12.32">12,32</td></tr><tr><td>Quadro Ucraina</td><td>Crediti d’imposta</td><td class="num" data-v="11.89">11,89</td></tr><tr><td>De minimis</td><td>Garanzie</td><td class="num" data-v="11.63">11,63</td></tr><tr><td>Sovvenzioni</td><td>ICT e media</td><td class="num" data-v="11.05">11,05</td></tr><tr><td>Crediti d’imposta</td><td>Commercio</td><td class="num" data-v="10.33">10,33</td></tr><tr><td>Garanzie</td><td>Altri</td><td class="num" data-v="9.44">9,44</td></tr><tr><td>Sovvenzioni</td><td>Altri</td><td class="num" data-v="9.2">9,20</td></tr><tr><td>Crediti d’imposta</td><td>Turismo</td><td class="num" data-v="8.7">8,70</td></tr><tr><td>Sovvenzioni</td><td>Costruzioni</td><td class="num" data-v="8.37">8,37</td></tr><tr><td>Garanzie</td><td>ICT e media</td><td class="num" data-v="8.13">8,13</td></tr><tr><td>Crediti d’imposta</td><td>Trasporti</td><td class="num" data-v="8.08">8,08</td></tr><tr><td>Sovvenzioni</td><td>Commercio</td><td class="num" data-v="7.84">7,84</td></tr><tr><td>Sovvenzioni</td><td>Trasporti</td><td class="num" data-v="7.56">7,56</td></tr><tr><td>Crediti d’imposta</td><td>Servizi</td><td class="num" data-v="7.09">7,09</td></tr><tr><td>Crediti d’imposta</td><td>ICT e media</td><td class="num" data-v="7.06">7,06</td></tr><tr><td>Crediti d’imposta</td><td>Costruzioni</td><td class="num" data-v="6.9">6,90</td></tr><tr><td>Quadro COVID</td><td>Finanziamento del rischio</td><td class="num" data-v="6.44">6,44</td></tr><tr><td>De minimis</td><td>Crediti d’imposta</td><td class="num" data-v="6.34">6,34</td></tr><tr><td>Garanzie</td><td>Energia</td><td class="num" data-v="4.96">4,96</td></tr><tr><td>Garanzie</td><td>Sanità</td><td class="num" data-v="4.72">4,72</td></tr><tr><td>Sovvenzioni</td><td>Agricoltura</td><td class="num" data-v="4.56">4,56</td></tr><tr><td>Crediti d’imposta</td><td>Altri</td><td class="num" data-v="4.31">4,31</td></tr><tr><td>SIEG</td><td>Sovvenzioni</td><td class="num" data-v="3">3,00</td></tr><tr><td>Crediti d’imposta</td><td>Sanità</td><td class="num" data-v="2.96">2,96</td></tr><tr><td>Garanzie</td><td>Agricoltura</td><td class="num" data-v="2.51">2,51</td></tr><tr><td>Prestiti</td><td>Manifattura</td><td class="num" data-v="2.34">2,34</td></tr><tr><td>Sovvenzioni</td><td>Sanità</td><td class="num" data-v="2.16">2,16</td></tr><tr><td>Finanziamento del rischio</td><td>Commercio</td><td class="num" data-v="1.97">1,97</td></tr><tr><td>De minimis</td><td>Prestiti</td><td class="num" data-v="1.86">1,86</td></tr><tr><td>Quadro Ucraina</td><td>Sovvenzioni</td><td class="num" data-v="1.74">1,74</td></tr><tr><td>GBER</td><td>Garanzie</td><td class="num" data-v="1.66">1,66</td></tr><tr><td>Finanziamento del rischio</td><td>Manifattura</td><td class="num" data-v="1.51">1,51</td></tr><tr><td>GBER</td><td>Prestiti</td><td class="num" data-v="1.41">1,41</td></tr><tr><td>Quadro COVID</td><td>Prestiti</td><td class="num" data-v="1.39">1,39</td></tr><tr><td>Finanziamento del rischio</td><td>Costruzioni</td><td class="num" data-v="1.14">1,14</td></tr><tr><td>De minimis</td><td>Finanziamento del rischio</td><td class="num" data-v="1">1,00</td></tr><tr><td>Finanziamento del rischio</td><td>Turismo</td><td class="num" data-v="0.83">0,83</td></tr><tr><td>Finanziamento del rischio</td><td>Servizi</td><td class="num" data-v="0.79">0,79</td></tr><tr><td>Finanziamento del rischio</td><td>Altri</td><td class="num" data-v="0.71">0,71</td></tr><tr><td>Prestiti</td><td>Turismo</td><td class="num" data-v="0.58">0,58</td></tr><tr><td>Prestiti</td><td>Commercio</td><td class="num" data-v="0.51">0,51</td></tr><tr><td>Prestiti</td><td>Costruzioni</td><td class="num" data-v="0.34">0,34</td></tr><tr><td>Prestiti</td><td>Altri</td><td class="num" data-v="0.32">0,32</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure>
+</section>
+
+
+
+
+<section class="sec chap c-panorama" id="obiettivi-sez">
+  <div class="txt">
+    <h2>Per quali obiettivi</h2>
+    <p>
+      Una voce domina tutte le altre: la <strong>risposta alle crisi</strong>, quasi tutta COVID e Ucraina, vale 354 miliardi, il 61% del totale. Per quattro quinti sono garanzie, registrate per l’intero importo nominale. L’altro 39% del totale è fatto di aiuti ordinari: energia, imprese, territorio, lavoro, cultura.
+      
+    </p>
+    <p>
+      Il quadro temporaneo COVID-19 vale 278 miliardi, quello per l’Ucraina 74. Fuori dall’energia, gli aiuti ordinari passano soprattutto da <abbr title="General Block Exemption Regulation, Reg. UE 651/2014: esonera certe categorie di aiuto dalla notifica preventiva">GBER</abbr> e de minimis, distribuiti tra imprese, coesione e lavoro.
+      
+    </p>
+  </div>
+  <div class="figs"><figure class="fig" id="obiettivi"><div class="fig-head"><h3>Aiuti per obiettivo</h3><p>Miliardi di euro, gli obiettivi del registro riuniti in sette gruppi</p></div><div class="rank two" style="--rows:7;--lw:280px"><div class="rank-head"><span style="grid-column:3">mld €</span><span>quota</span></div><ol><li><span class="l" title="Risposta alle crisi">Risposta alle crisi</span><span class="v">353,7</span><span class="p">61%</span></li><li><span class="l" title="Ambiente ed energia">Ambiente ed energia</span><span class="v">96,9</span><span class="p">17%</span></li><li><span class="l" title="Imprese, innovazione, digitale">Imprese, innovazione, digitale</span><span class="v">53,2</span><span class="p">9%</span></li><li><span class="l" title="Coesione territoriale e calamità">Coesione territoriale e calamità</span><span class="v">30,3</span><span class="p">5%</span></li><li><span class="l" title="Settoriale e residuo">Settoriale e residuo</span><span class="v">19,4</span><span class="p">3%</span></li><li><span class="l" title="Lavoro e capitale umano">Lavoro e capitale umano</span><span class="v">11,4</span><span class="p">2%</span></li><li><span class="l" title="Cultura, sport e servizi (SIEG)">Cultura, sport e servizi (SIEG)</span><span class="v">10,9</span><span class="p">2%</span></li></ol><div class="rank-bars" data-chart="ranked"><script type="application/json">{"rows":[{"l":"Risposta alle crisi","v":353.74,"c":"var(--red)"},{"l":"Ambiente ed energia","v":96.88,"c":"var(--green)"},{"l":"Imprese, innovazione, digitale","v":53.16,"c":"var(--blue)"},{"l":"Coesione territoriale e calamità","v":30.33,"c":"var(--yellow)"},{"l":"Settoriale e residuo","v":19.43,"c":"var(--violet)"},{"l":"Lavoro e capitale umano","v":11.41,"c":"var(--orange)"},{"l":"Cultura, sport e servizi (SIEG)","v":10.88,"c":"var(--sky)"}],"unit":"mld","dec":1}</script></div></div><div class="fig-foot"><p class="note">Il registro assegna il mercato della capacità (16,8 mld) e gli accumuli MACSE (1,9 mld) all’obiettivo «importante progetto di comune interesse europeo». Qui sono contati in ambiente ed energia, perché servono alla sicurezza del sistema elettrico.</p><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="obiettivi"><thead><tr><th scope=col>Obiettivo</th><th class=num scope=col>mld €</th><th class=num scope=col>quota %</th></tr></thead><tbody><tr><td>Risposta alle crisi</td><td class="num" data-v="353.74">353,74</td><td class="num" data-v="61.4299">61,4</td></tr><tr><td>Ambiente ed energia</td><td class="num" data-v="96.88">96,88</td><td class="num" data-v="16.824">16,8</td></tr><tr><td>Imprese, innovazione, digitale</td><td class="num" data-v="53.16">53,16</td><td class="num" data-v="9.23168">9,2</td></tr><tr><td>Coesione territoriale e calamità</td><td class="num" data-v="30.33">30,33</td><td class="num" data-v="5.26706">5,3</td></tr><tr><td>Settoriale e residuo</td><td class="num" data-v="19.43">19,43</td><td class="num" data-v="3.37418">3,4</td></tr><tr><td>Lavoro e capitale umano</td><td class="num" data-v="11.41">11,41</td><td class="num" data-v="1.98144">2,0</td></tr><tr><td>Cultura, sport e servizi (SIEG)</td><td class="num" data-v="10.88">10,88</td><td class="num" data-v="1.8894">1,9</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure><figure class="fig" id="obiettivi-anni"><div class="fig-head"><h3>Gli stessi obiettivi, anno per anno</h3><p>Miliardi di euro, con gli stessi colori dell’elenco qui sopra. Nel 2026 il verde è in gran parte biometano del PNRR</p></div><div class="plot" data-chart="years" style="--h:400px;--hm:300px" role="img" aria-label="Colonne per anno, divise per obiettivo"><script type="application/json">{"years":["2017","2018","2019","2020","2021","2022","2023","2024","2025","2026"],"partial":"2026","v":{"Risposta alle crisi":[0.008,0.0,0.025,94.669,101.117,53.407,64.357,24.358,12.38,3.423],"Imprese, innovazione, digitale":[2.812,3.497,2.936,4.084,4.124,9.424,5.125,6.008,6.862,8.17],"Coesione territoriale e calamità":[0.462,0.929,1.053,3.525,2.708,3.542,3.422,4.894,5.547,4.206],"Cultura, sport e servizi (SIEG)":[0.184,0.323,0.294,0.476,0.454,2.893,2.164,1.378,1.014,1.665],"Lavoro e capitale umano":[0.39,1.146,0.873,0.527,0.612,1.023,1.592,2.159,1.54,1.536],"Settoriale e residuo":[0.178,0.451,0.448,1.082,1.003,1.568,2.622,2.344,5.279,4.441],"Ambiente ed energia":[0.554,2.38,1.872,2.046,13.353,8.177,3.883,3.961,10.412,50.243]},"series":[{"k":"Risposta alle crisi","label":"Risposta alle crisi","c":"var(--red)"},{"k":"Imprese, innovazione, digitale","label":"Imprese, innovazione, digitale","c":"var(--blue)"},{"k":"Coesione territoriale e calamità","label":"Coesione territoriale e calamità","c":"var(--yellow)"},{"k":"Cultura, sport e servizi (SIEG)","label":"Cultura, sport e servizi (SIEG)","c":"var(--sky)"},{"k":"Lavoro e capitale umano","label":"Lavoro e capitale umano","c":"var(--orange)"},{"k":"Settoriale e residuo","label":"Settoriale e residuo","c":"var(--violet)"},{"k":"Ambiente ed energia","label":"Ambiente ed energia","c":"var(--green)"}]}</script></div><div class="fig-foot"><p class="note">Il 2016, 0,2 mld, è omesso e il 2017 è incompleto: il registro è operativo da agosto 2017. Due probabili errori pesano sulle colonne: Vercelli srl, 3,05 mld di ambiente ed energia nel 2021, e BAR.MA snc, 2,41 di risposta alle crisi nel 2025. L’anno è quello della data nel registro: 18,1 mld di aiuti COVID risultano nel 2024.</p><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="obiettivi-anni"><thead><tr><th scope=col>Obiettivo</th><th class=num scope=col>2017</th><th class=num scope=col>2018</th><th class=num scope=col>2019</th><th class=num scope=col>2020</th><th class=num scope=col>2021</th><th class=num scope=col>2022</th><th class=num scope=col>2023</th><th class=num scope=col>2024</th><th class=num scope=col>2025</th><th class=num scope=col>2026</th></tr></thead><tbody><tr><td>Risposta alle crisi</td><td class="num" data-v="0.008">0,01</td><td class="num" data-v="0">0,00</td><td class="num" data-v="0.025">0,03</td><td class="num" data-v="94.669">94,67</td><td class="num" data-v="101.117">101,12</td><td class="num" data-v="53.407">53,41</td><td class="num" data-v="64.357">64,36</td><td class="num" data-v="24.358">24,36</td><td class="num" data-v="12.38">12,38</td><td class="num" data-v="3.423">3,42</td></tr><tr><td>Ambiente ed energia</td><td class="num" data-v="0.554">0,55</td><td class="num" data-v="2.38">2,38</td><td class="num" data-v="1.872">1,87</td><td class="num" data-v="2.046">2,05</td><td class="num" data-v="13.353">13,35</td><td class="num" data-v="8.177">8,18</td><td class="num" data-v="3.883">3,88</td><td class="num" data-v="3.961">3,96</td><td class="num" data-v="10.412">10,41</td><td class="num" data-v="50.243">50,24</td></tr><tr><td>Imprese, innovazione, digitale</td><td class="num" data-v="2.812">2,81</td><td class="num" data-v="3.497">3,50</td><td class="num" data-v="2.936">2,94</td><td class="num" data-v="4.084">4,08</td><td class="num" data-v="4.124">4,12</td><td class="num" data-v="9.424">9,42</td><td class="num" data-v="5.125">5,12</td><td class="num" data-v="6.008">6,01</td><td class="num" data-v="6.862">6,86</td><td class="num" data-v="8.17">8,17</td></tr><tr><td>Coesione territoriale e calamità</td><td class="num" data-v="0.462">0,46</td><td class="num" data-v="0.929">0,93</td><td class="num" data-v="1.053">1,05</td><td class="num" data-v="3.525">3,52</td><td class="num" data-v="2.708">2,71</td><td class="num" data-v="3.542">3,54</td><td class="num" data-v="3.422">3,42</td><td class="num" data-v="4.894">4,89</td><td class="num" data-v="5.547">5,55</td><td class="num" data-v="4.206">4,21</td></tr><tr><td>Settoriale e residuo</td><td class="num" data-v="0.178">0,18</td><td class="num" data-v="0.451">0,45</td><td class="num" data-v="0.448">0,45</td><td class="num" data-v="1.082">1,08</td><td class="num" data-v="1.003">1,00</td><td class="num" data-v="1.568">1,57</td><td class="num" data-v="2.622">2,62</td><td class="num" data-v="2.344">2,34</td><td class="num" data-v="5.279">5,28</td><td class="num" data-v="4.441">4,44</td></tr><tr><td>Lavoro e capitale umano</td><td class="num" data-v="0.39">0,39</td><td class="num" data-v="1.146">1,15</td><td class="num" data-v="0.873">0,87</td><td class="num" data-v="0.527">0,53</td><td class="num" data-v="0.612">0,61</td><td class="num" data-v="1.023">1,02</td><td class="num" data-v="1.592">1,59</td><td class="num" data-v="2.159">2,16</td><td class="num" data-v="1.54">1,54</td><td class="num" data-v="1.536">1,54</td></tr><tr><td>Cultura, sport e servizi (SIEG)</td><td class="num" data-v="0.184">0,18</td><td class="num" data-v="0.323">0,32</td><td class="num" data-v="0.294">0,29</td><td class="num" data-v="0.476">0,48</td><td class="num" data-v="0.454">0,45</td><td class="num" data-v="2.893">2,89</td><td class="num" data-v="2.164">2,16</td><td class="num" data-v="1.378">1,38</td><td class="num" data-v="1.014">1,01</td><td class="num" data-v="1.665">1,67</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure></div>
+  <figure class="fig wide" id="flusso-obiettivi"><div class="fig-head"><h3>Quale regola per quale obiettivo</h3><p>Lo spessore è in miliardi di euro</p></div><p class="note narrow" style="margin-bottom:8px">Scorri di lato per vedere gli obiettivi</p><div class="plot scroll-x" data-chart="flow" style="--h:440px" role="img" aria-label="Diagramma di flusso dalla base giuridica all’obiettivo"><script type="application/json">{"nodes":[{"name":"Quadro COVID","col":0,"c":"var(--red)"},{"name":"Altri notificati","col":0,"c":"var(--blue)"},{"name":"Quadro Ucraina","col":0,"c":"var(--red)"},{"name":"GBER","col":0,"c":"var(--yellow)"},{"name":"De minimis","col":0,"c":"var(--violet)"},{"name":"SIEG","col":0,"c":"var(--orange)"},{"name":"Risposta alle crisi","col":1,"c":"var(--red)"},{"name":"Ambiente ed energia","col":1,"c":"var(--green)"},{"name":"Imprese, innovazione, digitale","col":1,"c":"var(--blue)"},{"name":"Coesione territoriale e calamità","col":1,"c":"var(--yellow)"},{"name":"Settoriale e residuo","col":1,"c":"var(--violet)"},{"name":"Lavoro e capitale umano","col":1,"c":"var(--orange)"},{"name":"Cultura, sport e servizi (SIEG)","col":1,"c":"var(--sky)"}],"links":[{"source":0,"target":6,"value":277.558},{"source":1,"target":7,"value":91.458},{"source":2,"target":6,"value":74.236},{"source":3,"target":9,"value":23.445},{"source":3,"target":8,"value":23.336},{"source":4,"target":8,"value":21.016},{"source":1,"target":10,"value":11.124},{"source":1,"target":8,"value":8.804},{"source":4,"target":10,"value":6.897},{"source":3,"target":11,"value":6.403},{"source":4,"target":11,"value":4.878},{"source":3,"target":7,"value":4.87},{"source":4,"target":9,"value":4.346},{"source":1,"target":12,"value":3.86},{"source":3,"target":12,"value":3.388},{"source":5,"target":12,"value":3.025},{"source":1,"target":9,"value":2.543},{"source":3,"target":10,"value":1.413},{"source":4,"target":6,"value":1.001},{"source":1,"target":6,"value":0.948},{"source":4,"target":12,"value":0.605},{"source":4,"target":7,"value":0.553},{"source":1,"target":11,"value":0.134}],"pad":16,"left":150,"right":290}</script></div><div class="fig-foot"><details class="data"><summary>Dati</summary><div class="scroll"><table data-name="flusso-obiettivi"><thead><tr><th scope=col>Base giuridica</th><th scope=col>Obiettivo</th><th class=num scope=col>mld €</th></tr></thead><tbody><tr><td>Quadro COVID</td><td>Risposta alle crisi</td><td class="num" data-v="277.558">277,56</td></tr><tr><td>Altri notificati</td><td>Ambiente ed energia</td><td class="num" data-v="91.458">91,46</td></tr><tr><td>Quadro Ucraina</td><td>Risposta alle crisi</td><td class="num" data-v="74.236">74,24</td></tr><tr><td>GBER</td><td>Coesione territoriale e calamità</td><td class="num" data-v="23.445">23,45</td></tr><tr><td>GBER</td><td>Imprese, innovazione, digitale</td><td class="num" data-v="23.336">23,34</td></tr><tr><td>De minimis</td><td>Imprese, innovazione, digitale</td><td class="num" data-v="21.016">21,02</td></tr><tr><td>Altri notificati</td><td>Settoriale e residuo</td><td class="num" data-v="11.124">11,12</td></tr><tr><td>Altri notificati</td><td>Imprese, innovazione, digitale</td><td class="num" data-v="8.804">8,80</td></tr><tr><td>De minimis</td><td>Settoriale e residuo</td><td class="num" data-v="6.897">6,90</td></tr><tr><td>GBER</td><td>Lavoro e capitale umano</td><td class="num" data-v="6.403">6,40</td></tr><tr><td>De minimis</td><td>Lavoro e capitale umano</td><td class="num" data-v="4.878">4,88</td></tr><tr><td>GBER</td><td>Ambiente ed energia</td><td class="num" data-v="4.87">4,87</td></tr><tr><td>De minimis</td><td>Coesione territoriale e calamità</td><td class="num" data-v="4.346">4,35</td></tr><tr><td>Altri notificati</td><td>Cultura, sport e servizi (SIEG)</td><td class="num" data-v="3.86">3,86</td></tr><tr><td>GBER</td><td>Cultura, sport e servizi (SIEG)</td><td class="num" data-v="3.388">3,39</td></tr><tr><td>SIEG</td><td>Cultura, sport e servizi (SIEG)</td><td class="num" data-v="3.025">3,02</td></tr><tr><td>Altri notificati</td><td>Coesione territoriale e calamità</td><td class="num" data-v="2.543">2,54</td></tr><tr><td>GBER</td><td>Settoriale e residuo</td><td class="num" data-v="1.413">1,41</td></tr><tr><td>De minimis</td><td>Risposta alle crisi</td><td class="num" data-v="1.001">1,00</td></tr><tr><td>Altri notificati</td><td>Risposta alle crisi</td><td class="num" data-v="0.948">0,95</td></tr><tr><td>De minimis</td><td>Cultura, sport e servizi (SIEG)</td><td class="num" data-v="0.605">0,60</td></tr><tr><td>De minimis</td><td>Ambiente ed energia</td><td class="num" data-v="0.553">0,55</td></tr><tr><td>Altri notificati</td><td>Lavoro e capitale umano</td><td class="num" data-v="0.134">0,13</td></tr></tbody></table></div></details><button class="csv" type="button">Scarica CSV</button></div></figure>
+</section>
+
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>
+      Elaborazione propria sui dati aperti del <a href="https://www.rna.gov.it/open-data/aiuti">Registro Nazionale Aiuti di Stato</a>, da maggio 2016 al 2 dicembre 2026. Dati e contenuti sono riutilizzabili con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>.
+      
+    </p>
+    <nav aria-label="Altre pagine">
+      <a href="dashboard.html">In una sola pagina</a>
+      <a href="dashboard.html#metodo">Metodo e fonti</a>
+      <a href="https://github.com/SalvatoreFinizio/aiuti-stato-rna">Codice su GitHub</a>
+    </nav>
   </div>
 </footer>
 
-<script>
-/* ── Chart.js defaults ───────────────────────────── */
-Chart.defaults.color          = '#9A938A';
-Chart.defaults.font.family    = "'DM Sans', system-ui, sans-serif";
-Chart.defaults.font.size      = 11;
-Chart.defaults.plugins.tooltip.backgroundColor = '#FBFAF6';
-Chart.defaults.plugins.tooltip.borderColor     = '#E4E0D7';
-Chart.defaults.plugins.tooltip.borderWidth     = 1;
-Chart.defaults.plugins.tooltip.padding         = 10;
-Chart.defaults.plugins.tooltip.cornerRadius    = 4;
-Chart.defaults.plugins.tooltip.titleColor      = '#1A1A17';
-Chart.defaults.plugins.tooltip.bodyColor       = '#56524C';
-const GRID = 'rgba(205,199,188,.7)';
-
-/* ════════ ① AZIENDE ════════ */
-const D_BENE = {
-  labels:['ENEL SPA','FCA ITALY (FIAT/STELLANTIS)','ENEL PRODUZIONE','OPEN FIBER SPA','EDISON SPA','VERCELLI SRL *','STMicroelectronics','TIM SPA','FIBERCOP SPA','A2A SPA','FINCANTIERI SPA','SNAM SPA','SAIPEM SPA','COSTA CROCIERE','EPP 2 SRL','EP CENTRALE TAVAZZANO','POSTE ITALIANE','ACCIAIERIE D\'ITALIA','ENI SPA','ACCIAIERIA ARVEDI'],
-  vals: [12.001,6.378,4.559,3.984,3.064,3.049,2.598,2.370,2.355,2.095,1.980,1.811,1.241,1.129,1.035,0.999,0.997,0.831,0.732,0.713]
-};
-const PUBLIC_IDX = new Set([0,2,3,6,10,11,12,16,18]);
-(function(){
-  const TOT_ESL = 509.728;   // ESL totale (mld €) — denominatore sul totale, non sul solo top 20
-  let pub = 0; PUBLIC_IDX.forEach(i => pub += D_BENE.vals[i]);
-  document.getElementById('kpi-pub').textContent = (pub/TOT_ESL*100).toFixed(1).replace('.',',') + ' %';
-  document.getElementById('kpi-cnt').textContent = PUBLIC_IDX.size + ' / 20';
-})();
-new Chart(document.getElementById('beneficiariChart'), {
-  type: 'bar',
-  data: { labels: D_BENE.labels, datasets: [{ data: D_BENE.vals,
-    backgroundColor: D_BENE.vals.map((_,i) => PUBLIC_IDX.has(i) ? 'rgba(31,86,115,.85)' : 'rgba(185,178,166,.85)'),
-    borderRadius: 2, borderSkipped: false }] },
-  options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, animation: { duration: 700 },
-    plugins: { legend: { display: false },
-      tooltip: { callbacks: {
-        label: c => `€ ${c.parsed.x.toFixed(3)} mld`,
-        afterLabel: c => PUBLIC_IDX.has(c.dataIndex) ? 'Società a controllo pubblico (MEF/CDP)' : 'Società privata' } } },
-    scales: {
-      x: { grid: { color: GRID }, ticks: { color: '#9A938A', callback: v => `€${v}` }, border: { display: false } },
-      y: { grid: { display: false }, ticks: { color: '#56524C', font: { size: 10 } }, border: { display: false } } } }
-});
-
-/* ════════ ② SETTORI ════════ */
-const D_SECT = {"sect":[{"name":"Manifattura","esl":159.72,"crisis":114.8,"struct":44.91},{"name":"Commercio","esl":80.08,"crisis":69.36,"struct":10.72},{"name":"Servizi","esl":64.05,"crisis":51.99,"struct":12.05},{"name":"Costruzioni","esl":43.18,"crisis":32.08,"struct":11.11},{"name":"Energia","esl":36.88,"crisis":5.08,"struct":31.79},{"name":"Turismo","esl":35.48,"crisis":26.81,"struct":8.66},{"name":"Trasporti","esl":27.16,"crisis":16.04,"struct":11.12},{"name":"ICT/Media","esl":23.96,"crisis":9.23,"struct":14.73},{"name":"Altri","esl":23.76,"crisis":15.75,"struct":8.01},{"name":"Sanità","esl":9.13,"crisis":6.43,"struct":2.7},{"name":"Agricoltura","esl":6.35,"crisis":3.15,"struct":3.2}],"ateco":[{"div":"G.46","name":"Commercio all'ingrosso","esl":41.53},{"div":"D.35","name":"Energia elettrica e gas","esl":36.88},{"div":"G.47","name":"Commercio al dettaglio","esl":28.06},{"div":"C.25","name":"Prodotti in metallo","esl":23.27},{"div":"M.70","name":"Holding e direzione aziendale","esl":22.43},{"div":"I.56","name":"Ristorazione","esl":20.88},{"div":"F.41","name":"Costruzione di edifici","esl":20.34},{"div":"C.10","name":"Industrie alimentari","esl":18.82},{"div":"F.43","name":"Costruzioni specializzate","esl":16.5},{"div":"C.28","name":"Macchinari e apparecchi","esl":15.33},{"div":"I.55","name":"Alberghi e alloggio","esl":14.6},{"div":"H.49","name":"Trasporto terrestre","esl":13.62},{"div":"C.24","name":"Metallurgia","esl":11.01},{"div":"G.45","name":"Commercio autoveicoli","esl":10.48},{"div":"L.68","name":"Attività immobiliari","esl":10.16}]};
-const D_SANKEY = {"nodes":[{"name":"De minimis","col":0},{"name":"Prestito","col":1},{"name":"GBER","col":0},{"name":"Sovvenzione","col":1},{"name":"Quadro COVID","col":0},{"name":"Credito d'imposta","col":1},{"name":"Garanzia","col":1},{"name":"Altri notificati","col":0},{"name":"SIEG","col":0},{"name":"Finanz. rischio","col":1},{"name":"Quadro Ucraina","col":0},{"name":"Turismo","col":2},{"name":"Manifattura","col":2},{"name":"Altri","col":2},{"name":"Commercio","col":2},{"name":"Trasporti","col":2},{"name":"Costruzioni","col":2},{"name":"Sanità","col":2},{"name":"Servizi","col":2},{"name":"ICT/Media","col":2},{"name":"Agricoltura","col":2},{"name":"Energia","col":2}],"links":[{"source":0,"target":1,"value":1.39},{"source":2,"target":3,"value":34.27},{"source":0,"target":3,"value":16.16},{"source":4,"target":5,"value":22.06},{"source":0,"target":6,"value":10.25},{"source":7,"target":3,"value":47.03},{"source":4,"target":3,"value":25.78},{"source":2,"target":1,"value":1.22},{"source":8,"target":3,"value":2.91},{"source":0,"target":5,"value":4.75},{"source":0,"target":9,"value":1.26},{"source":4,"target":6,"value":221.71},{"source":2,"target":6,"value":1.42},{"source":10,"target":6,"value":60.53},{"source":2,"target":5,"value":17.64},{"source":7,"target":5,"value":20.16},{"source":4,"target":9,"value":6.44},{"source":4,"target":1,"value":1.39},{"source":10,"target":5,"value":11.05},{"source":10,"target":3,"value":1.7},{"source":1,"target":11,"value":0.54},{"source":3,"target":12,"value":26.56},{"source":3,"target":13,"value":8.81},{"source":3,"target":14,"value":7.41},{"source":3,"target":15,"value":7.01},{"source":5,"target":12,"value":24.96},{"source":5,"target":13,"value":4.57},{"source":5,"target":11,"value":8.36},{"source":5,"target":16,"value":6.26},{"source":5,"target":14,"value":9.59},{"source":5,"target":17,"value":2.36},{"source":5,"target":18,"value":6.32},{"source":5,"target":15,"value":6.84},{"source":5,"target":19,"value":6.11},{"source":3,"target":18,"value":12.19},{"source":3,"target":11,"value":11.39},{"source":3,"target":20,"value":3.46},{"source":3,"target":16,"value":7.96},{"source":1,"target":12,"value":1.9},{"source":6,"target":12,"value":104.72},{"source":3,"target":19,"value":9.42},{"source":6,"target":19,"value":8.1},{"source":6,"target":15,"value":12.97},{"source":6,"target":14,"value":60.62},{"source":3,"target":17,"value":1.91},{"source":6,"target":16,"value":27.49},{"source":1,"target":14,"value":0.46},{"source":6,"target":13,"value":9.35},{"source":1,"target":16,"value":0.33},{"source":6,"target":20,"value":2.5},{"source":6,"target":18,"value":44.45},{"source":9,"target":11,"value":0.98},{"source":3,"target":21,"value":31.74},{"source":6,"target":17,"value":4.68},{"source":6,"target":11,"value":14.2},{"source":9,"target":18,"value":0.8},{"source":9,"target":16,"value":1.15},{"source":9,"target":14,"value":1.99},{"source":6,"target":21,"value":4.92},{"source":9,"target":12,"value":1.57},{"source":9,"target":13,"value":0.74}]};
-(function(){
-  const S = D_SECT.sect;
-  new Chart(document.getElementById('settChart'), {
-    type: 'bar',
-    data: { labels: S.map(s=>s.name), datasets: [
-      { label:'Risposta alle crisi', data:S.map(s=>s.crisis), backgroundColor:'rgba(192,98,46,.85)', borderRadius:2, stack:'s' },
-      { label:'Aiuti strutturali', data:S.map(s=>s.struct), backgroundColor:'rgba(31,86,115,.85)', borderRadius:2, stack:'s' } ] },
-    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, animation:{duration:600},
-      plugins:{ legend:{display:false},
-        tooltip:{ callbacks:{ label:c=>`${c.dataset.label}: € ${c.parsed.x.toFixed(1)} mld`,
-          footer:items=>`Totale: € ${S[items[0].dataIndex].esl.toFixed(1)} mld` } } },
-      scales:{ x:{stacked:true,grid:{color:GRID},ticks:{color:'#9A938A',callback:v=>`€${v}`},border:{display:false}},
-        y:{stacked:true,grid:{display:false},ticks:{color:'#56524C',font:{size:11}},border:{display:false}} } }
-  });
-  document.getElementById('ateco-list').innerHTML = D_SECT.ateco.map(a=>
-    `<li class="ob-item"><span class="ob-name">${a.name} <span style="font-family:var(--mono);font-size:10px;color:var(--dim);">${a.div}</span></span><span class="ob-val">€ ${a.esl.toFixed(1)}</span></li>`).join('');
-})();
-(function(){
-  const svg = d3.select('#sankey-sett'); if (!svg.node() || !window.d3 || !d3.sankey) return;
-  const W = 1120, H = 520, COL=['#1F5673','#C0622E','#4E8A6B'];
-  svg.attr('width', W).attr('viewBox', `0 0 ${W} ${H}`);
-  const sankey = d3.sankey().nodeWidth(13).nodePadding(11).extent([[8,14],[W-8,H-8]]);
-  const graph = sankey({ nodes: D_SANKEY.nodes.map(d=>({...d})), links: D_SANKEY.links.map(d=>({...d})) });
-  const g = svg.append('g');
-  const link = g.append('g').attr('fill','none').selectAll('path').data(graph.links).join('path')
-    .attr('d', d3.sankeyLinkHorizontal())
-    .attr('stroke', d=>COL[d.source.col]).attr('stroke-opacity',.30)
-    .attr('stroke-width', d=>Math.max(1,d.width)).style('transition','stroke-opacity .15s');
-  link.append('title').text(d=>`${d.source.name} → ${d.target.name}: € ${d.value.toFixed(1)} mld`);
-  const node = g.append('g').selectAll('g').data(graph.nodes).join('g');
-  node.append('rect').attr('x',d=>d.x0).attr('y',d=>d.y0).attr('height',d=>Math.max(1,d.y1-d.y0)).attr('width',d=>d.x1-d.x0)
-    .attr('fill',d=>COL[d.col]).attr('rx',2).append('title').text(d=>`${d.name}: € ${d.value.toFixed(1)} mld`);
-  node.append('text').attr('x',d=>d.col===2?d.x0-6:d.x1+6).attr('y',d=>(d.y0+d.y1)/2)
-    .attr('dy','0.35em').attr('text-anchor',d=>d.col===2?'end':'start')
-    .attr('font-size','11px').attr('fill','#1A1A17').attr('font-family',"'DM Sans',sans-serif").text(d=>d.name);
-  node.on('mouseenter',(e,n)=>{ link.attr('stroke-opacity',l=>(l.source===n||l.target===n)?.6:.06); })
-      .on('mouseleave',()=>link.attr('stroke-opacity',.30));
-  link.on('mouseenter',function(){d3.select(this).attr('stroke-opacity',.65);})
-      .on('mouseleave',function(){d3.select(this).attr('stroke-opacity',.30);});
-})();
-
-/* ════════ ③ OBIETTIVI ════════ */
-const MACRO = {
-  "Risposta alle crisi":            {tot:352.18, col:'rgba(31,86,115,.85)'},
-  "Ambiente ed energia":            {tot:48.78,  col:'rgba(78,138,107,.82)'},
-  "Imprese, innovazione, digitale": {tot:42.01,  col:'rgba(127,151,166,.82)'},
-  "Coesione territoriale e calamità":{tot:26.73, col:'rgba(192,98,46,.78)'},
-  "Lavoro e capitale umano":        {tot:16.46,  col:'rgba(123,90,166,.70)'},
-  "Settoriale e residuo":           {tot:12.0,   col:'rgba(150,144,134,.62)'},
-  "Cultura, sport e servizi (SIEG)":{tot:11.56,  col:'rgba(166,58,80,.66)'}
-};
-const MACRO_YEAR = {
- "Risposta alle crisi":{"2017":0.008,"2018":0.0,"2019":0.025,"2020":94.669,"2021":101.117,"2022":53.407,"2023":64.357,"2024":24.358,"2025":12.38,"2026":1.864},
- "Ambiente ed energia":{"2017":0.554,"2018":2.38,"2019":1.872,"2020":2.046,"2021":13.353,"2022":8.177,"2023":3.887,"2024":3.961,"2025":10.413,"2026":2.139},
- "Imprese, innovazione, digitale":{"2017":2.636,"2018":3.138,"2019":2.668,"2020":3.794,"2021":3.499,"2022":8.632,"2023":4.552,"2024":5.468,"2025":6.181,"2026":1.328},
- "Coesione territoriale e calamità":{"2017":0.462,"2018":0.929,"2019":1.053,"2020":3.525,"2021":2.708,"2022":3.542,"2023":3.422,"2024":4.894,"2025":5.547,"2026":0.603},
- "Lavoro e capitale umano":{"2017":0.566,"2018":1.605,"2019":1.22,"2020":0.912,"2021":1.296,"2022":2.062,"2023":2.494,"2024":3.085,"2025":2.711,"2026":0.49},
- "Settoriale e residuo":{"2017":0.158,"2018":0.274,"2019":0.312,"2020":0.795,"2021":0.791,"2022":1.214,"2023":2.041,"2024":1.66,"2025":4.419,"2026":0.321},
- "Cultura, sport e servizi (SIEG)":{"2017":0.204,"2018":0.399,"2019":0.35,"2020":0.669,"2021":0.607,"2022":3.002,"2023":2.411,"2024":1.677,"2025":1.384,"2026":0.824}
-};
-const YEARS = ['2017','2018','2019','2020','2021','2022','2023','2024','2025'];
-const D_LEGAL_OBJ = {"DE_MINIMIS|Imprese, innovazione, digitale":17.642,"GBER|Coesione territoriale e calamità":20.427,"GBER|Imprese, innovazione, digitale":20.995,"DE_MINIMIS|Coesione territoriale e calamità":4.07,"GBER|Lavoro e capitale umano":5.703,"DE_MINIMIS|Risposta alle crisi":0.964,"COVID_TF|Risposta alle crisi":277.374,"DE_MINIMIS|Settoriale e residuo":5.665,"OTHER_NOTIFIED|Imprese, innovazione, digitale":7.846,"SIEG|Cultura, sport e servizi (SIEG)":2.945,"DE_MINIMIS|Lavoro e capitale umano":4.435,"DE_MINIMIS|Cultura, sport e servizi (SIEG)":0.539,"GBER|Ambiente ed energia":3.636,"OTHER_NOTIFIED|Ambiente ed energia":44.671,"GBER|Settoriale e residuo":1.036,"DE_MINIMIS|Ambiente ed energia":0.499,"GBER|Cultura, sport e servizi (SIEG)":2.948,"UKRAINE_TF|Risposta alle crisi":73.353,"OTHER_NOTIFIED|Settoriale e residuo":6.632,"OTHER_NOTIFIED|Lavoro e capitale umano":1.846,"OTHER_NOTIFIED|Coesione territoriale e calamità":2.54,"OTHER_NOTIFIED|Cultura, sport e servizi (SIEG)":3.481,"OTHER_NOTIFIED|Risposta alle crisi":0.482};
-const LEGAL_LABELS = {DE_MINIMIS:'De minimis', GBER:'GBER', COVID_TF:'Quadro COVID', UKRAINE_TF:'Quadro Ucraina', OTHER_NOTIFIED:'Altri notificati', SIEG:'SIEG'};
-const LEGAL_COL = {COVID_TF:'#C0622E', UKRAINE_TF:'#1F5673', OTHER_NOTIFIED:'#4E8A6B', GBER:'#7F97A6', DE_MINIMIS:'#7B5AA6', SIEG:'#A63A50'};
-(function(){
-  const names = Object.keys(MACRO);
-  const tot = names.reduce((a,n)=>a+MACRO[n].tot,0);
-  new Chart(document.getElementById('macroChart'), {
-    type:'bar',
-    data:{ labels:names.map(n=>n.length>26?n.slice(0,25)+'…':n),
-      datasets:[{ data:names.map(n=>MACRO[n].tot), backgroundColor:names.map(n=>MACRO[n].col), borderRadius:2, borderSkipped:false }] },
-    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false, animation:{duration:700},
-      plugins:{ legend:{display:false}, tooltip:{ callbacks:{
-        title:items=>names[items[0].dataIndex],
-        label:c=>`€ ${c.parsed.x.toFixed(1)} mld · ${(c.parsed.x/tot*100).toFixed(1)} %` } } },
-      scales:{ x:{grid:{color:GRID},ticks:{color:'#9A938A',callback:v=>`€${v}`},border:{display:false}},
-        y:{grid:{display:false},ticks:{color:'#56524C',font:{size:10.5}},border:{display:false}} } }
-  });
-})();
-(function(){
-  const names = Object.keys(MACRO);
-  new Chart(document.getElementById('macroYearChart'), {
-    type:'bar',
-    data:{ labels:YEARS, datasets:names.map(n=>({
-      label:n, data:YEARS.map(y=>MACRO_YEAR[n][y]||0), backgroundColor:MACRO[n].col, stack:'s', borderWidth:0 })) },
-    options:{ responsive:true, maintainAspectRatio:false, animation:{duration:700},
-      plugins:{ legend:{display:false}, tooltip:{ callbacks:{ label:c=>`${c.dataset.label}: € ${c.parsed.y.toFixed(1)} mld` } } },
-      scales:{ x:{stacked:true,grid:{display:false},ticks:{color:'#56524C',font:{size:10}},border:{display:false}},
-        y:{stacked:true,grid:{color:GRID},ticks:{color:'#9A938A',callback:v=>`€${v}`},border:{display:false}} } }
-  });
-})();
-(function(){
-  const svg = d3.select('#sankey-obj'); if (!svg.node() || !window.d3 || !d3.sankey) return;
-  const legTot={}, objTot={};
-  Object.entries(D_LEGAL_OBJ).forEach(([k,v])=>{ const i=k.indexOf('|'); const l=k.slice(0,i), o=k.slice(i+1); legTot[l]=(legTot[l]||0)+v; objTot[o]=(objTot[o]||0)+v; });
-  const legals = Object.keys(legTot).sort((a,b)=>legTot[b]-legTot[a]);
-  const objs   = Object.keys(objTot).sort((a,b)=>objTot[b]-objTot[a]);
-  const idxL={};
-  const nodes = [];
-  legals.forEach((l)=>{ idxL[l]=nodes.length; nodes.push({name:LEGAL_LABELS[l]||l, col:0, key:l}); });
-  const idxO={};
-  objs.forEach((o)=>{ idxO[o]=nodes.length; nodes.push({name:o, col:1, key:o}); });
-  const links = Object.entries(D_LEGAL_OBJ).map(([k,v])=>{ const i=k.indexOf('|'); const l=k.slice(0,i), o=k.slice(i+1); return {source:idxL[l], target:idxO[o], value:v, lkey:l}; });
-  const W=1080, H=470;
-  svg.attr('width', W).attr('viewBox', `0 0 ${W} ${H}`);
-  const sankey = d3.sankey().nodeWidth(14).nodePadding(13).nodeSort(null).extent([[150,12],[W-250,H-12]]);
-  const graph = sankey({ nodes: nodes.map(d=>({...d})), links: links.map(d=>({...d})) });
-  const g = svg.append('g');
-  const link = g.append('g').attr('fill','none').selectAll('path').data(graph.links).join('path')
-    .attr('d', d3.sankeyLinkHorizontal())
-    .attr('stroke', d=>LEGAL_COL[d.lkey]||'#7F97A6').attr('stroke-opacity',.34)
-    .attr('stroke-width', d=>Math.max(1,d.width)).style('transition','stroke-opacity .15s');
-  link.append('title').text(d=>`${d.source.name} → ${d.target.name}: € ${d.value.toFixed(1)} mld`);
-  const node = g.append('g').selectAll('g').data(graph.nodes).join('g');
-  node.append('rect').attr('x',d=>d.x0).attr('y',d=>d.y0).attr('height',d=>Math.max(1,d.y1-d.y0)).attr('width',d=>d.x1-d.x0)
-    .attr('fill',d=>d.col===0?(LEGAL_COL[d.key]||'#7F97A6'):'#3A4A55').attr('rx',2)
-    .append('title').text(d=>`${d.name}: € ${d.value.toFixed(1)} mld`);
-  node.append('text').attr('x',d=>d.col===0?d.x0-7:d.x1+7).attr('y',d=>(d.y0+d.y1)/2)
-    .attr('dy','0.35em').attr('text-anchor',d=>d.col===0?'end':'start')
-    .attr('font-size','11.5px').attr('fill','#1A1A17').attr('font-family',"'DM Sans',sans-serif").text(d=>d.name);
-  node.on('mouseenter',(e,n)=>{ link.attr('stroke-opacity',l=>(l.source===n||l.target===n)?.62:.06); })
-      .on('mouseleave',()=>link.attr('stroke-opacity',.34));
-  link.on('mouseenter',function(){d3.select(this).attr('stroke-opacity',.68);})
-      .on('mouseleave',function(){d3.select(this).attr('stroke-opacity',.34);});
-})();
-</script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!--I18N--><script src="assets/i18n_dict.js"></script><script src="assets/i18n.js"></script><!--/I18N-->
-<!--DOWNLOAD--><script src="assets/download.js"></script><!--/DOWNLOAD-->
+<script src="assets/charts.js"></script><script src="assets/site.js"></script>
 </body>
 </html>
