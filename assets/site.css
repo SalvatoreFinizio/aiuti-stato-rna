@@ -1,7 +1,8 @@
 /* Aiuti di Stato — site stylesheet. Plain CSS, edit it directly: no build step.
    (charts.css and charts.js are compiled from web/; see scripts/README.md)
 
-   The idea: a plain statistical yearbook in pastel colours, one colour per chapter, on white paper.
+   The idea: a plain statistical yearbook on white paper, for readers in policy work. Colour is for the data: each
+   chapter has one for its charts, and the page around them stays navy on white.
    Red always means crisis aid, green always means energy and environment.
    No cards: charts sit on the page. Spacing sits on a 4px grid; type uses one family, weights 400 / 500 / 600. */
 
@@ -43,15 +44,15 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 /* ── one colour per chapter ──
-   --theme colours the marks, --band the button on the homepage and the opening of the page, --deep is the dark end of the maps. */
-:root, .c-panorama { --theme: var(--blue); --band: #d3e0ff; --deep: #4d66a5; }
-.c-geografia { --theme: var(--orange); --band: #ffdbc3; --deep: #a95f2f; }
-.c-controllate { --theme: var(--violet); --band: #e1dbff; --deep: #6c5ca0; }
-.c-quadro-giuridico { --theme: var(--yellow); --band: #f9e6b3; --deep: #826404; }
-.c-green-digitale { --theme: var(--green); --band: #c5eed9; --deep: #177b57; }
-.c-digitale, .c-esploratore { --theme: var(--sky); --band: #bfebf9; --deep: #02758c; }
-.c-innovazione { --theme: var(--pink); --band: #ffd6e3; --deep: #984d6a; }
-.c-dashboard { --theme: var(--blue); --band: #dfebbb; --deep: #4d66a5; }
+   --theme colours the marks, --deep is the dark end of the maps. Neither is used outside the charts. */
+:root, .c-panorama { --theme: var(--blue); --deep: #4d66a5; }
+.c-geografia { --theme: var(--orange); --deep: #a95f2f; }
+.c-controllate { --theme: var(--violet); --deep: #6c5ca0; }
+.c-quadro-giuridico { --theme: var(--yellow); --deep: #826404; }
+.c-green-digitale { --theme: var(--green); --deep: #177b57; }
+.c-digitale, .c-esploratore { --theme: var(--sky); --deep: #02758c; }
+.c-innovazione { --theme: var(--pink); --deep: #984d6a; }
+.c-dashboard { --theme: var(--blue); --deep: #4d66a5; }
 :root, .chap {                     /* steps of the chapter colour: what is highlighted, parts and complements of one thing, map classes */
   --s0: color-mix(in oklab, var(--theme) 45%, var(--deep));
   --s1: var(--theme);
@@ -95,9 +96,9 @@ a.vh:focus { z-index: 50; top: 8px; left: 16px; width: auto; height: auto; paddi
 .top a { text-decoration: none; }
 .mark { font-size: 17px; font-weight: 600; white-space: nowrap; }
 .nav { display: flex; gap: 24px; margin-left: auto; font-size: 15px; color: var(--ink-2); height: 100%; }
-.nav a { display: flex; align-items: center; white-space: nowrap; border-bottom: 4px solid transparent; border-top: 4px solid transparent; transition: color 140ms var(--ease); }
+.nav a { display: flex; align-items: center; white-space: nowrap; border-bottom: 2px solid transparent; border-top: 2px solid transparent; transition: color 140ms var(--ease); }
 .nav a:hover { color: var(--ink); }
-.nav a[aria-current] { color: var(--ink); font-weight: 600; border-bottom-color: var(--theme); }
+.nav a[aria-current] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
 .lang { font-size: 15px; color: var(--ink-2); padding-left: 24px; border-left: 1px solid var(--line); line-height: 24px; }
 .lang:hover { color: var(--ink); }
 .menu { display: none; }
@@ -119,25 +120,25 @@ a.vh:focus { z-index: 50; top: 8px; left: 16px; width: auto; height: auto; paddi
 .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px 48px; margin-top: 24px; }
 .notes .note { max-width: none; }
 
-/* the menu: eight large buttons, each in the colour of the page it opens */
+/* the menu: eight large buttons, white, with a line on top in the colour of the charts of the page each opens */
 .menu8 { margin-top: 88px; }
-.menu8 h2 { font-size: 34px; line-height: 40px; letter-spacing: -0.02em; }
+.menu8 h2 { font-size: 28px; line-height: 32px; letter-spacing: -0.015em; }
 .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
-.tile { position: relative; display: flex; flex-direction: column; min-height: 248px; padding: 24px; border-radius: 6px; background: var(--band); color: var(--ink); text-decoration: none; transition: background-color 140ms var(--ease); }
-.tile:hover { background: color-mix(in oklab, var(--band) 88%, var(--ink)); }
-.tile:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
-.tile .t { font-size: 28px; line-height: 32px; font-weight: 600; letter-spacing: -0.02em; }
-.tile .d { margin-top: 12px; font-size: 16px; line-height: 24px; }
-.tile .m { margin-top: auto; padding-top: 24px; font-size: 15px; line-height: 20px; }
-.tile .m b { display: block; font-size: 22px; line-height: 28px; white-space: nowrap; }
+.tile { position: relative; display: flex; flex-direction: column; min-height: 216px; padding: 20px 24px 24px; border: 1px solid var(--line-2); border-top: 4px solid var(--theme); border-radius: 2px; background: var(--sheet); color: var(--ink); text-decoration: none; transition: background-color 140ms var(--ease); }
+.tile:hover { background: var(--sheet-2); }
+.tile.c-dashboard { border-top-color: transparent; }                 /* the one-page version holds every chapter: all their colours */
+.tile.c-dashboard::before { content: ""; position: absolute; top: -4px; left: -1px; right: -1px; height: 4px; background: linear-gradient(90deg, var(--blue) 0 14.3%, var(--orange) 0 28.6%, var(--violet) 0 42.9%, var(--yellow) 0 57.1%, var(--green) 0 71.4%, var(--pink) 0 85.7%, var(--sky) 0); }
+.tile:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.tile .t { font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -0.01em; }
+.tile .d { margin-top: 8px; font-size: 15px; line-height: 22px; color: var(--ink-2); }
+.tile .m { margin-top: auto; padding-top: 24px; font-size: 14px; line-height: 20px; color: var(--ink-3); }
+.tile .m b { display: block; font-size: 22px; line-height: 28px; font-weight: 500; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .tile svg { position: absolute; right: 20px; bottom: 22px; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 180ms var(--ease); }
 .tile:hover svg { transform: translateX(4px); }
 .tile .m { padding-right: 40px; }
-.tile .all { display: flex; gap: 4px; height: 28px; margin-right: 40px; }          /* the one-page version holds every chapter */
-.tile .all i { flex: 1; border-radius: 2px; background: var(--theme); }
 
 /* ── topic page head ────────────────────────────────────── */
-.band { padding: 56px 0 48px; background: var(--band); color: var(--ink); }
+.band { padding: 56px 0 8px; background: var(--sheet); color: var(--ink); }
 .band h1 { font-size: 48px; line-height: 52px; letter-spacing: -0.024em; max-width: 880px; }
 .band .deck { margin-top: 16px; max-width: 760px; font-size: 20px; line-height: 30px; }
 
@@ -166,9 +167,9 @@ a.vh:focus { z-index: 50; top: 8px; left: 16px; width: auto; height: auto; paddi
 .toc { position: sticky; top: 56px; z-index: 30; margin-top: 48px; background: var(--sheet); border-bottom: 1px solid var(--line); }
 .toc .wrap { display: flex; gap: 24px; overflow-x: auto; scrollbar-width: none; font-size: 15px; color: var(--ink-2); }
 .toc .wrap::-webkit-scrollbar { display: none; }
-.toc a { flex: none; line-height: 24px; padding: 10px 0 8px; text-decoration: none; border-bottom: 4px solid transparent; transition: color 140ms var(--ease); }
+.toc a { flex: none; line-height: 24px; padding: 10px 0; text-decoration: none; border-bottom: 2px solid transparent; transition: color 140ms var(--ease); }
 .toc a:hover { color: var(--ink); }
-.toc a[aria-current] { color: var(--ink); font-weight: 600; border-bottom-color: var(--theme); }
+.toc a[aria-current] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
 
 /* ── sections: text on the left third, figures on the right ── */
 .sec { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 64px; padding-top: 96px; }
@@ -191,7 +192,7 @@ a.vh:focus { z-index: 50; top: 8px; left: 16px; width: auto; height: auto; paddi
 .swipe { display: none; margin-bottom: 8px; }
 @media (max-width: 944px) { .swipe { display: block; } }
 .txt .note { font-size: 15px; line-height: 24px; color: var(--ink-3); }
-.more { display: inline-block; margin-top: 24px; font-size: 17px; font-weight: 500; text-decoration-color: var(--theme); text-decoration-thickness: 3px; }
+.more { display: inline-block; margin-top: 24px; font-size: 17px; font-weight: 500; text-decoration-color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
 .facts { margin-top: 32px; border-top: 1px solid var(--line); }
 .facts > div { padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; align-items: baseline; }
@@ -201,7 +202,7 @@ a.vh:focus { z-index: 50; top: 8px; left: 16px; width: auto; height: auto; paddi
 
 /* ── figures ────────────────────────────────────────────── */
 .fig { min-width: 0; }
-.fig-head { padding-top: 12px; border-top: 4px solid var(--theme); margin-bottom: 16px; }
+.fig-head { padding-top: 12px; border-top: 1px solid var(--ink); margin-bottom: 16px; }
 .fig-head h3 { font-size: 17px; line-height: 24px; font-weight: 600; text-wrap: pretty; }
 .fig-head p { font-size: 15px; line-height: 24px; color: var(--ink-3); }
 .fig-head .key { margin-top: 8px; }
@@ -266,9 +267,9 @@ a.vh:focus { z-index: 50; top: 8px; left: 16px; width: auto; height: auto; paddi
 .ctl { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center; margin-bottom: 16px; font-size: 15px; line-height: 24px; }
 .seg { display: flex; flex-wrap: wrap; gap: 0 20px; overflow-x: auto; scrollbar-width: none; }
 .seg::-webkit-scrollbar { display: none; }
-.seg button { flex: none; padding: 4px 0 2px; color: var(--ink-2); border-bottom: 4px solid transparent; font-variant-numeric: tabular-nums; transition: color 140ms var(--ease); }
+.seg button { flex: none; padding: 4px 0; color: var(--ink-2); border-bottom: 2px solid transparent; font-variant-numeric: tabular-nums; transition: color 140ms var(--ease); }
 .seg button:hover { color: var(--ink); }
-.seg button[aria-pressed="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--theme); }
+.seg button[aria-pressed="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
 .seg .play { display: inline-flex; align-items: center; gap: 8px; }
 .seg .play svg { width: 16px; height: 16px; }
 
@@ -315,6 +316,11 @@ tr.extra { display: none; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 48px; }
 .foot p { max-width: 620px; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.foot .priv { flex-basis: 100%; max-width: 860px; font-size: 14px; line-height: 22px; color: var(--ink-3); }
+.foot .priv strong { font-weight: 600; color: var(--ink-2); }
+.xp-priv { flex: none; font-size: 13px; line-height: 20px; color: var(--ink-2); text-decoration-color: var(--line-2); text-underline-offset: 3px; }      /* the explorer has no footer: a link to the note on the home page */
+.xp-priv:hover { color: var(--ink); text-decoration-color: currentColor; }
+.xp-end { flex-wrap: wrap; row-gap: 4px; }                       /* the privacy link moves to its own line before the other labels wrap */
 
 /* ── smaller screens ────────────────────────────────────── */
 @media (max-width: 1180px) {
@@ -353,22 +359,21 @@ tr.extra { display: none; }
   .hero-text { padding-top: 40px; }
   .hero h1 { font-size: 38px; line-height: 40px; }
   .hero-chart { height: 400px; }
-  .band { padding: 36px 0 32px; }
+  .band { padding: 36px 0 4px; }
   .band h1 { font-size: 34px; line-height: 38px; }
   .band .deck { font-size: 18px; line-height: 27px; }
   .figures { gap: 24px 16px; }
   .figures b { font-size: 28px; line-height: 32px; }
   .menu8 { margin-top: 56px; }
-  .menu8 h2 { font-size: 28px; line-height: 32px; }
+  .menu8 h2 { font-size: 24px; line-height: 28px; }
   .tiles { gap: 12px; }
-  .tile { min-height: 172px; padding: 16px; }
-  .tile .t { font-size: 21px; line-height: 24px; }
+  .tile { min-height: 148px; padding: 14px 16px 16px; }
+  .tile .t { font-size: 19px; line-height: 24px; }
   .tile .d { display: none; }
   .tile .m { font-size: 14px; line-height: 18px; padding: 16px 0 0; }
   .tile .m b { font-size: 18px; line-height: 24px; }
   .tile svg { right: 14px; bottom: auto; top: 18px; width: 20px; height: 20px; }
   .tile .t { padding-right: 24px; }
-  .tile .all { margin-right: 0; height: 22px; }
   .ruler { margin-top: 32px; }
   .gloss dl { grid-template-columns: 1fr; }
   .txt h2 { font-size: 26px; }
