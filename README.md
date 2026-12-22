@@ -31,7 +31,7 @@ Python pipeline that produces the data and the pages, `web/` the source of the c
 | [`dashboard.html`](site/dashboard.html) | Le sezioni principali in una sola pagina, con metodo e fonti |
 
 Ogni pagina esiste anche in inglese, in `site/en/`. Sotto ogni grafico ci sono i dati in tabella e il
-download in CSV. Ogni capitolo ha un colore pastello. Due colori hanno un significato fisso in tutto il
+download in CSV. Ogni capitolo ha un colore pastello per i suoi grafici; fuori dai grafici le pagine sono blu notte su bianco. Due colori hanno un significato fisso in tutto il
 sito: rosso chiaro per gli aiuti di crisi, verde per energia e ambiente.
 
 ## I dati

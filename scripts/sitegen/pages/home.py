@@ -67,7 +67,7 @@ def figures(D, L, B):
             f"<strong>Dates are those of the register.</strong> Of the {L.bn(dec)} in December 2020, {L.bn(D.same_days)} is SME Fund guarantees, all dated 10, 20 or 31 December: in all likelihood they were recorded in batches, not granted on those days. Before August 2017, when the register came into operation, there are few awards.") + "</p>"
 
     def menu():
-        """Eight large buttons, one per page, each in the colour of its page."""
+        """Eight large buttons, one per page: white, with a line on top in the colour of the page's charts."""
         n, k = len(D.graph["nodes"]), len(D.graph["links"])
         items = [
             ("panorama", t("Panorama", "Overview"), t("Chi riceve gli aiuti, in quali settori e per quali obiettivi", "Who receives aid, in which sectors and for what purpose"), L.mld(D.crisis), t("per rispondere alle crisi", "for crisis response")),
@@ -80,11 +80,10 @@ def figures(D, L, B):
             ("dashboard", t("In una sola pagina", "On a single page"), t("Le sezioni principali una dopo l’altra, con il metodo e le fonti", "The main sections in sequence, with method and sources"), None, None),
         ]
         go = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
-        stripes = "".join(f'<i class="c-{slug}"></i>' for slug, *_ in items[:-1])
         out = []
         for slug, name, desc, value, lab in items:
-            foot = f"<b>{value}</b>{lab}" if value else f'<span class="all" aria-hidden="true">{stripes}</span>'
-            out.append(f'<a class="tile chap c-{slug}" href="{slug}.html"><span class="t">{name}</span><span class="d">{desc}</span><span class="m">{foot}</span>{go}</a>')
+            foot = f"<b>{value}</b>{lab}" if value else ""
+            out.append(f'<a class="tile c-{slug}" href="{slug}.html"><span class="t">{name}</span><span class="d">{desc}</span><span class="m">{foot}</span>{go}</a>')
         return f'<nav class="tiles" aria-labelledby="temi">{"".join(out)}</nav>'
 
     return dict(skyline=skyline, caveat_2026=caveat_2026, dates_note=dates_note, months_data=months_data, menu=menu)

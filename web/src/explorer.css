@@ -2,7 +2,7 @@
    Wide windows have two columns, text and lists on the left and the graph on the right.
    Below 900px the same blocks follow one another and the page scrolls. */
 .xp { --pad: max(32px, calc((100vw - 1344px) / 2 + 32px)); --col: 288px; }
-.xp-head { background: var(--band); }
+.xp-head { background: var(--sheet); }
 .xp-head h1 { font-size: 28px; line-height: 32px; letter-spacing: -0.015em; }
 .xp-head p { margin-top: 12px; font-size: 15px; line-height: 24px; color: var(--ink-2); }
 .xp-sums { display: flex; justify-content: space-between; margin-top: 16px; }
@@ -36,7 +36,7 @@
 .xp-ctl { display: flex; gap: 24px; font-size: 15px; line-height: 24px; }
 .xp-ctl button { padding: 2px 0 0; color: var(--ink-2); border-bottom: 4px solid transparent; transition: color 140ms var(--ease); }
 .xp-ctl button:hover { color: var(--ink); }
-.xp-ctl [aria-pressed="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--theme); }
+.xp-ctl [aria-pressed="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
 .xp-key { display: flex; justify-content: space-between; align-items: start; margin-top: 12px; font-size: 13px; line-height: 20px; color: var(--ink-2); }
 .xp-key li { display: flex; gap: 8px; }
 .xp-key li svg { flex: none; width: 24px; height: 20px; }
@@ -115,7 +115,7 @@
   #xp-groups li { flex: none; border: 0; }
   #xp-groups button { display: flex; gap: 6px; width: auto; padding: 8px 0 6px; line-height: 24px; border-bottom: 4px solid transparent; }
   #xp-groups button > :last-child { display: none; }
-  #xp-groups [aria-pressed="true"] { border-bottom-color: var(--theme); }
+  #xp-groups [aria-pressed="true"] { border-bottom-color: var(--ink); }
   /* the card lies at the foot of the graph, in two columns */
   .xp-tip { top: auto; bottom: 0; right: 0; width: auto; max-width: none; border-width: 1px 0 0; border-radius: 0; box-shadow: none; padding: 12px 32px; pointer-events: auto; }
   .xp-tip:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; }

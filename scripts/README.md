@@ -44,8 +44,10 @@ mixes old and new numbers.
    and `innovazione.py`, each with its origin. When the date of the last award changes the build
    stops: redo them, reread the sentences that use them, then update `CHECKED_WITH` in `data.py`.
 
-Each chapter has a pastel colour, set once in `site/assets/site.css`. Two colours have a fixed meaning
-across the site: light red is crisis aid, green is energy and environment. Category colours and the
+Each chapter has a pastel colour for its charts, set once in `site/assets/site.css`. Outside the charts
+the pages stay navy on white, so colour almost always means data. The one exception is the line on top of
+each homepage button, in the colour of the charts of the page it opens.
+Two colours have a fixed meaning across the site: light red is crisis aid, green is energy and environment. Category colours and the
 order of stacked columns are in `sitegen/terms.py`, with the rule to check before changing them.
 
 ## External data inputs
